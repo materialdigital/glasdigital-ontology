@@ -199,7 +199,7 @@
     "id" : "190",
     "type" : "owl:Class"
   }, {
-    "id" : "192",
+    "id" : "191",
     "type" : "owl:Class"
   }, {
     "id" : "75",
@@ -274,10 +274,10 @@
     "id" : "305",
     "type" : "owl:Class"
   }, {
-    "id" : "73",
+    "id" : "72",
     "type" : "owl:Class"
   }, {
-    "id" : "72",
+    "id" : "73",
     "type" : "owl:Class"
   }, {
     "id" : "320",
@@ -448,10 +448,10 @@
     "id" : "68",
     "type" : "owl:Class"
   }, {
-    "id" : "451",
+    "id" : "587",
     "type" : "owl:Class"
   }, {
-    "id" : "587",
+    "id" : "451",
     "type" : "owl:Class"
   }, {
     "id" : "122",
@@ -475,7 +475,7 @@
     "id" : "544",
     "type" : "owl:Class"
   }, {
-    "id" : "191",
+    "id" : "192",
     "type" : "owl:Class"
   }, {
     "id" : "61",
@@ -526,7 +526,7 @@
     "id" : "56",
     "type" : "owl:Class"
   }, {
-    "id" : "245",
+    "id" : "247",
     "type" : "rdfs:Datatype"
   }, {
     "id" : "97",
@@ -556,7 +556,7 @@
     "id" : "70",
     "type" : "owl:Class"
   }, {
-    "id" : "247",
+    "id" : "245",
     "type" : "rdfs:Datatype"
   }, {
     "id" : "413",
@@ -625,10 +625,10 @@
     "id" : "8",
     "type" : "owl:Class"
   }, {
-    "id" : "655",
+    "id" : "195",
     "type" : "owl:Class"
   }, {
-    "id" : "195",
+    "id" : "655",
     "type" : "owl:Class"
   }, {
     "id" : "376",
@@ -682,7 +682,7 @@
     "id" : "573",
     "type" : "owl:Class"
   }, {
-    "id" : "660",
+    "id" : "659",
     "type" : "owl:Class"
   }, {
     "id" : "69",
@@ -721,10 +721,10 @@
     "id" : "399",
     "type" : "owl:Class"
   }, {
-    "id" : "434",
+    "id" : "378",
     "type" : "owl:Class"
   }, {
-    "id" : "378",
+    "id" : "434",
     "type" : "owl:Class"
   }, {
     "id" : "397",
@@ -1039,13 +1039,13 @@
     "id" : "502",
     "type" : "owl:Class"
   }, {
-    "id" : "21",
-    "type" : "owl:Class"
-  }, {
     "id" : "541",
     "type" : "owl:Class"
   }, {
     "id" : "527",
+    "type" : "owl:Class"
+  }, {
+    "id" : "21",
     "type" : "owl:Class"
   }, {
     "id" : "494",
@@ -1167,7 +1167,7 @@
     },
     "subClasses" : [ "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "41", "42", "43", "44", "45", "46", "47", "48", "49", "50", "51", "52", "53", "54", "55", "56", "57", "58", "59", "60", "61", "62", "63", "64", "65", "66", "67", "68", "69", "70", "71", "72", "73", "74", "75", "25", "76", "77", "78", "79", "80", "81", "82", "83", "84" ],
     "comment" : {
-      "en" : "Modified: Physical and chemical properties of a material"
+      "en" : "In Glass ontology, 'MaterialProperty' is also associated with quantityAmount.\nThis term is mainly used for storing the data properties of the Sciglass database."
     },
     "attributes" : [ "external" ],
     "id" : "26"
@@ -1204,7 +1204,7 @@
       "en" : "strain point"
     },
     "comment" : {
-      "en" : "The strain point is the maximum temperature at which a glass can be used for structural applications without undergoing creep."
+      "en" : "strain point or lower annealing temperature point is the temperature corresponding to the viscosity of 10^14.5 P. It is the temperature at which the stress in a glass is substantially removed in about 4 h. (Volf, 1961)\nunit = °C"
     },
     "attributes" : [ "external" ],
     "id" : "39",
@@ -1218,7 +1218,7 @@
       "en" : "cooling rate"
     },
     "comment" : {
-      "en" : "Cooling at a constant rate."
+      "en" : "It contains two values in the raw melting json data of BAM, and it is displayed as a list."
     },
     "attributes" : [ "external" ],
     "id" : "85",
@@ -1538,17 +1538,6 @@
       "undefined" : "Literal"
     }
   }, {
-    "iri" : "https://glasdigi.cms.uni-jena.de/glass/microscopy",
-    "baseIri" : "https://glasdigi.cms.uni-jena.de/glass",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "microscopy",
-      "en" : "microscopy"
-    },
-    "attributes" : [ "external" ],
-    "id" : "190",
-    "superClasses" : [ "191" ]
-  }, {
     "iri" : "https://glasdigi.cms.uni-jena.de/glass/ViscosityT10",
     "baseIri" : "https://glasdigi.cms.uni-jena.de/glass",
     "instances" : 0,
@@ -1557,8 +1546,19 @@
       "en" : "viscosity T10"
     },
     "attributes" : [ "external" ],
-    "id" : "192",
+    "id" : "190",
     "superClasses" : [ "48" ]
+  }, {
+    "iri" : "https://glasdigi.cms.uni-jena.de/glass/microscopy",
+    "baseIri" : "https://glasdigi.cms.uni-jena.de/glass",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "microscopy",
+      "en" : "microscopy"
+    },
+    "attributes" : [ "external" ],
+    "id" : "191",
+    "superClasses" : [ "192" ]
   }, {
     "iri" : "https://glasdigi.cms.uni-jena.de/glass/AnnealingRange",
     "baseIri" : "https://glasdigi.cms.uni-jena.de/glass",
@@ -1891,7 +1891,7 @@
       "en" : "Pochettino viscometer"
     },
     "comment" : {
-      "en" : "The device based on the method of measuring high viscosity values at conditions of pure shear. The investigated glass is introduced into a ring-shaped space between two concentric cylinders; the shearing force is applied axially, and the axial displacement of the inner cylinder towards the outer cylinder is measured by interferometry."
+      "en" : "seems to be a pretty old device. Not much information about it"
     },
     "attributes" : [ "external" ],
     "id" : "300",
@@ -1907,6 +1907,20 @@
     "attributes" : [ "external" ],
     "id" : "305",
     "superClasses" : [ "163" ]
+  }, {
+    "iri" : "https://glasdigi.cms.uni-jena.de/glass/BendingRate",
+    "baseIri" : "https://glasdigi.cms.uni-jena.de/glass",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "BendingRate",
+      "en" : "bending rate"
+    },
+    "comment" : {
+      "en" : "bending rate from parallel plate & beam bending viscometry (viscometer)"
+    },
+    "attributes" : [ "external" ],
+    "id" : "72",
+    "superClasses" : [ "26" ]
   }, {
     "iri" : "https://glasdigi.cms.uni-jena.de/glass/ExtinctionCoefficient",
     "baseIri" : "https://glasdigi.cms.uni-jena.de/glass",
@@ -1928,20 +1942,6 @@
     },
     "attributes" : [ "external" ],
     "id" : "73",
-    "superClasses" : [ "26" ]
-  }, {
-    "iri" : "https://glasdigi.cms.uni-jena.de/glass/BendingRate",
-    "baseIri" : "https://glasdigi.cms.uni-jena.de/glass",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "BendingRate",
-      "en" : "bending rate"
-    },
-    "comment" : {
-      "en" : "bending rate from parallel plate & beam bending viscometry (viscometer)"
-    },
-    "attributes" : [ "external" ],
-    "id" : "72",
     "superClasses" : [ "26" ]
   }, {
     "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
@@ -2083,12 +2083,12 @@
       "IAO_0000119" : [ {
         "identifier" : "IAO_0000119",
         "language" : "en",
-        "value" : "SciGlass 7.0",
+        "value" : "https://en.wikipedia.org/wiki/Thermal_conductivity",
         "type" : "label"
       }, {
         "identifier" : "IAO_0000119",
         "language" : "en",
-        "value" : "https://en.wikipedia.org/wiki/Thermal_conductivity",
+        "value" : "SciGlass 7.0",
         "type" : "label"
       } ]
     },
@@ -2097,7 +2097,7 @@
       "en" : "thermal conductivity"
     },
     "comment" : {
-      "en" : "Thermal conductivity is the amount of heat transmitted per unit cross-sectional area of a body per unit time under the influence of a unit temperature gradient. In an opaque body the process of heat transmittance is obeyed to Fourier's first law.\n\nIn Sciglass databse, unit = W/(m*K)"
+      "en" : "The thermal conductivity of a material is a measure of its ability to conduct heat."
     },
     "attributes" : [ "external" ],
     "id" : "40",
@@ -2250,12 +2250,12 @@
       "IAO_0000119" : [ {
         "identifier" : "IAO_0000119",
         "language" : "en",
-        "value" : "https://en.wikipedia.org/wiki/Shear_modulus",
+        "value" : "Sciglass 7.0",
         "type" : "label"
       }, {
         "identifier" : "IAO_0000119",
         "language" : "en",
-        "value" : "Sciglass 7.0",
+        "value" : "https://en.wikipedia.org/wiki/Shear_modulus",
         "type" : "label"
       } ],
       "IAO_0000118" : [ {
@@ -2504,12 +2504,12 @@
       "IAO_0000119" : [ {
         "identifier" : "IAO_0000119",
         "language" : "en",
-        "value" : "SciGlass 7.0",
+        "value" : "https://en.wikipedia.org/wiki/Specific_heat_capacity",
         "type" : "label"
       }, {
         "identifier" : "IAO_0000119",
         "language" : "en",
-        "value" : "https://en.wikipedia.org/wiki/Specific_heat_capacity",
+        "value" : "SciGlass 7.0",
         "type" : "label"
       } ]
     },
@@ -2519,7 +2519,7 @@
     },
     "subClasses" : [ "234", "256", "230", "226", "233", "227", "236" ],
     "comment" : {
-      "en" : "In thermodynamics, the specific heat capacity (symbol c_p) of a substance is the heat capacity of a sample of the substance divided by the mass of the sample."
+      "en" : "In thermodynamics, the specific heat capacity (symbol cp) of a substance is the heat capacity of a sample of the substance divided by the mass of the sample. \n\nSpecific heat capacity (Cp) at constant pressure, unit = J/(Kg*K)"
     },
     "attributes" : [ "external" ],
     "id" : "46",
@@ -2710,6 +2710,18 @@
     "id" : "68",
     "superClasses" : [ "26" ]
   }, {
+    "iri" : "https://glasdigi.cms.uni-jena.de/glass/coolingProcess",
+    "baseIri" : "https://glasdigi.cms.uni-jena.de/glass",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "coolingProcess",
+      "en" : "cooling process"
+    },
+    "subClasses" : [ "586" ],
+    "attributes" : [ "external" ],
+    "id" : "587",
+    "superClasses" : [ "553" ]
+  }, {
     "iri" : "https://glasdigi.cms.uni-jena.de/glass/MeltTemperature",
     "baseIri" : "https://glasdigi.cms.uni-jena.de/glass",
     "instances" : 0,
@@ -2723,22 +2735,22 @@
       "IAO_0000118" : [ {
         "identifier" : "IAO_0000118",
         "language" : "en",
-        "value" : "melt point",
-        "type" : "label"
-      }, {
-        "identifier" : "IAO_0000118",
-        "language" : "en",
-        "value" : "melting temperature",
-        "type" : "label"
-      }, {
-        "identifier" : "IAO_0000118",
-        "language" : "en",
         "value" : "melting point",
         "type" : "label"
       }, {
         "identifier" : "IAO_0000118",
         "language" : "en",
+        "value" : "melt point",
+        "type" : "label"
+      }, {
+        "identifier" : "IAO_0000118",
+        "language" : "en",
         "value" : "liquefaction point",
+        "type" : "label"
+      }, {
+        "identifier" : "IAO_0000118",
+        "language" : "en",
+        "value" : "melting temperature",
         "type" : "label"
       }, {
         "identifier" : "IAO_0000118",
@@ -2752,23 +2764,11 @@
       "en" : "melt temperature"
     },
     "comment" : {
-      "en" : "The range of furnace temperatures at which melting takes place at a commercially desirable rate, and at which the resulting glass generally has a viscosity between 10^1.5 to 10^2.5 poises. For purposes of comparing glasses, it is assumed that a glass at melting temperature has a viscosity of 10^2 poises. [Standard definition (ASTM; C162-52)]\n\nunit = °C"
+      "en" : "If time series values are contained, they are displayed as a list."
     },
     "attributes" : [ "external" ],
     "id" : "451",
     "superClasses" : [ "452" ]
-  }, {
-    "iri" : "https://glasdigi.cms.uni-jena.de/glass/coolingProcess",
-    "baseIri" : "https://glasdigi.cms.uni-jena.de/glass",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "coolingProcess",
-      "en" : "cooling process"
-    },
-    "subClasses" : [ "586" ],
-    "attributes" : [ "external" ],
-    "id" : "587",
-    "superClasses" : [ "553" ]
   }, {
     "iri" : "https://glasdigi.cms.uni-jena.de/glass/meltingProcess",
     "baseIri" : "https://glasdigi.cms.uni-jena.de/glass",
@@ -2842,12 +2842,12 @@
       "IAO_0000119" : [ {
         "identifier" : "IAO_0000119",
         "language" : "en",
-        "value" : "https://en.wikipedia.org/wiki/Thermal_diffusivity",
+        "value" : "SciGlass 7.0",
         "type" : "label"
       }, {
         "identifier" : "IAO_0000119",
         "language" : "en",
-        "value" : "SciGlass 7.0",
+        "value" : "https://en.wikipedia.org/wiki/Thermal_diffusivity",
         "type" : "label"
       } ]
     },
@@ -2856,7 +2856,7 @@
       "en" : "thermal diffusivity"
     },
     "comment" : {
-      "en" : "For solution of problems of non-stationary heat transfer it is more convenient to use instead of thermal conductivity values."
+      "en" : "In heat transfer analysis, thermal diffusivity is the thermal conductivity divided by density and specific heat capacity at constant pressure."
     },
     "attributes" : [ "external" ],
     "id" : "33",
@@ -2903,12 +2903,12 @@
       "IRI-based" : "AnalysisProcess",
       "en" : "Analysis Process"
     },
-    "subClasses" : [ "547", "190", "219", "179", "527", "134", "494" ],
+    "subClasses" : [ "547", "191", "219", "179", "527", "134", "494" ],
     "comment" : {
       "en" : "A process that is driven by the primary intent to gain new measurements\nAn analysis process is either a transformative process or a non-transformative process."
     },
     "attributes" : [ "external" ],
-    "id" : "191",
+    "id" : "192",
     "superClasses" : [ "119" ]
   }, {
     "iri" : "https://glasdigi.cms.uni-jena.de/glass/NucleationTemperature",
@@ -3151,7 +3151,7 @@
       "IRI-based" : "Process",
       "en" : "Process"
     },
-    "subClasses" : [ "511", "191" ],
+    "subClasses" : [ "511", "192" ],
     "comment" : {
       "en" : "A series of actions or operations conducing to an end\nIn PMD, a process is conducted via process nodes and has a discernable duration as part of a workflow. A process consumes objects and parameters. A process potentially generates new objects and measurements. A process is either a transformative process or a non-transformative process with respect to objects processed via a process node. There are primarily two types of distinguishable processes: manufacture process, analysis process. A process is a series of operations that are subordinate processes."
     },
@@ -3182,7 +3182,7 @@
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#integer",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "245",
+    "id" : "247",
     "label" : {
       "IRI-based" : "integer"
     }
@@ -3277,7 +3277,7 @@
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#integer",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "247",
+    "id" : "245",
     "label" : {
       "IRI-based" : "integer"
     }
@@ -3500,7 +3500,7 @@
     "subClasses" : [ "363", "218" ],
     "attributes" : [ "external" ],
     "id" : "219",
-    "superClasses" : [ "191" ]
+    "superClasses" : [ "192" ]
   }, {
     "iri" : "https://glasdigi.cms.uni-jena.de/glass/LogViscosityAt800C",
     "baseIri" : "https://glasdigi.cms.uni-jena.de/glass",
@@ -3512,15 +3512,6 @@
     "attributes" : [ "external" ],
     "id" : "8",
     "superClasses" : [ "59" ]
-  }, {
-    "iri" : "http://wikiba.se/ontology#Item",
-    "baseIri" : "http://wikiba.se/ontology",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "Item"
-    },
-    "attributes" : [ "external" ],
-    "id" : "655"
   }, {
     "iri" : "https://glasdigi.cms.uni-jena.de/glass/DosingSpeed",
     "baseIri" : "https://glasdigi.cms.uni-jena.de/glass",
@@ -3535,6 +3526,15 @@
     "attributes" : [ "external" ],
     "id" : "195",
     "superClasses" : [ "86" ]
+  }, {
+    "iri" : "http://wikiba.se/ontology#Item",
+    "baseIri" : "http://wikiba.se/ontology",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Item"
+    },
+    "attributes" : [ "external" ],
+    "id" : "655"
   }, {
     "iri" : "https://glasdigi.cms.uni-jena.de/glass/LogSpecificElectricalResistivityAt100C",
     "baseIri" : "https://glasdigi.cms.uni-jena.de/glass",
@@ -3569,7 +3569,7 @@
       "en" : "weight"
     },
     "comment" : {
-      "en" : "P.S. When it contain time series values, it will be displayed as a list."
+      "en" : "The actual weight of each raw material or filling step"
     },
     "attributes" : [ "external" ],
     "id" : "460",
@@ -3614,7 +3614,7 @@
     },
     "attributes" : [ "external" ],
     "id" : "86",
-    "superClasses" : [ "660" ]
+    "superClasses" : [ "659" ]
   }, {
     "iri" : "http://wikiba.se/ontology#QuantityValue",
     "baseIri" : "http://wikiba.se/ontology",
@@ -3662,7 +3662,7 @@
     },
     "attributes" : [ "external" ],
     "id" : "134",
-    "superClasses" : [ "191" ]
+    "superClasses" : [ "192" ]
   }, {
     "iri" : "https://material-digital.de/pmdco/MaterialStructure",
     "baseIri" : "https://material-digital.de/pmdco",
@@ -3809,7 +3809,7 @@
       "en" : "Glass process parameters from BAM"
     },
     "attributes" : [ "external" ],
-    "id" : "660"
+    "id" : "659"
   }, {
     "iri" : "https://glasdigi.cms.uni-jena.de/glass/CriticalCoolingRate",
     "baseIri" : "https://glasdigi.cms.uni-jena.de/glass",
@@ -3888,7 +3888,7 @@
       "en" : "target weight"
     },
     "comment" : {
-      "en" : "If time series values are contained, they are displayed as a list."
+      "en" : "The target weight of each raw material or filling step"
     },
     "attributes" : [ "external" ],
     "id" : "172",
@@ -3968,6 +3968,20 @@
     "id" : "399",
     "superClasses" : [ "274" ]
   }, {
+    "iri" : "https://glasdigi.cms.uni-jena.de/glass/LinearThermalExpansionCoefficientAt210C",
+    "baseIri" : "https://glasdigi.cms.uni-jena.de/glass",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "LinearThermalExpansionCoefficientAt210C",
+      "en" : "linear thermal expansion coefficient at 210C"
+    },
+    "comment" : {
+      "en" : "α*1e7  at 210°C"
+    },
+    "attributes" : [ "external" ],
+    "id" : "378",
+    "superClasses" : [ "210" ]
+  }, {
     "iri" : "https://glasdigi.cms.uni-jena.de/glass/RefractiveIndex",
     "baseIri" : "https://glasdigi.cms.uni-jena.de/glass",
     "instances" : 0,
@@ -3981,12 +3995,12 @@
       "IAO_0000118" : [ {
         "identifier" : "IAO_0000118",
         "language" : "en",
-        "value" : "index of refraction",
+        "value" : "refraction index",
         "type" : "label"
       }, {
         "identifier" : "IAO_0000118",
         "language" : "en",
-        "value" : "refraction index",
+        "value" : "index of refraction",
         "type" : "label"
       } ]
     },
@@ -4001,20 +4015,6 @@
     "attributes" : [ "external" ],
     "id" : "434",
     "superClasses" : [ "25" ]
-  }, {
-    "iri" : "https://glasdigi.cms.uni-jena.de/glass/LinearThermalExpansionCoefficientAt210C",
-    "baseIri" : "https://glasdigi.cms.uni-jena.de/glass",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "LinearThermalExpansionCoefficientAt210C",
-      "en" : "linear thermal expansion coefficient at 210C"
-    },
-    "comment" : {
-      "en" : "α*1e7  at 210°C"
-    },
-    "attributes" : [ "external" ],
-    "id" : "378",
-    "superClasses" : [ "210" ]
   }, {
     "iri" : "https://glasdigi.cms.uni-jena.de/glass/beamBendingViscometer",
     "baseIri" : "https://glasdigi.cms.uni-jena.de/glass",
@@ -4122,12 +4122,12 @@
       "IAO_0000119" : [ {
         "identifier" : "IAO_0000119",
         "language" : "en",
-        "value" : "Sciglass 7.0",
+        "value" : "https://www.materials.unsw.edu.au/study-us/high-school-students-and-teachers/online-tutorials/ceramics/glass/properties",
         "type" : "label"
       }, {
         "identifier" : "IAO_0000119",
         "language" : "en",
-        "value" : "https://www.materials.unsw.edu.au/study-us/high-school-students-and-teachers/online-tutorials/ceramics/glass/properties",
+        "value" : "Sciglass 7.0",
         "type" : "label"
       } ]
     },
@@ -4249,23 +4249,23 @@
       "IAO_0000119" : [ {
         "identifier" : "IAO_0000119",
         "language" : "en",
-        "value" : "https://en.wikipedia.org/wiki/Softening_point",
+        "value" : "https://www.manufacturingterms.com/Softening-point-(glass).html",
         "type" : "label"
       }, {
         "identifier" : "IAO_0000119",
         "language" : "en",
-        "value" : "https://www.manufacturingterms.com/Softening-point-(glass).html",
+        "value" : "https://en.wikipedia.org/wiki/Softening_point",
         "type" : "label"
       } ],
       "IAO_0000118" : [ {
         "identifier" : "IAO_0000118",
         "language" : "en",
-        "value" : "softening temperature",
+        "value" : "Littleton softening point",
         "type" : "label"
       }, {
         "identifier" : "IAO_0000118",
         "language" : "en",
-        "value" : "Littleton softening temperature",
+        "value" : "softening temperature",
         "type" : "label"
       }, {
         "identifier" : "IAO_0000118",
@@ -4275,7 +4275,7 @@
       }, {
         "identifier" : "IAO_0000118",
         "language" : "en",
-        "value" : "Littleton softening point",
+        "value" : "Littleton softening temperature",
         "type" : "label"
       }, {
         "identifier" : "IAO_0000118",
@@ -4638,7 +4638,7 @@
     "instances" : 0,
     "label" : {
       "IRI-based" : "CoolingStartHoldingTime",
-      "en" : "duration of the first few lines of \"CoolingStartTemperature\" from melting json data of BAM"
+      "en" : "cooling start holding time"
     },
     "attributes" : [ "external" ],
     "id" : "126",
@@ -4762,12 +4762,12 @@
       "IAO_0000119" : [ {
         "identifier" : "IAO_0000119",
         "language" : "en",
-        "value" : "Sciglass 7.0",
+        "value" : "https://www.sciencedirect.com/topics/chemistry/glass-transition-temperature",
         "type" : "label"
       }, {
         "identifier" : "IAO_0000119",
         "language" : "en",
-        "value" : "https://www.sciencedirect.com/topics/chemistry/glass-transition-temperature",
+        "value" : "Sciglass 7.0",
         "type" : "label"
       } ]
     },
@@ -4987,7 +4987,7 @@
       "IRI-based" : "ViscosityTemperature",
       "en" : "viscosity temperature"
     },
-    "subClasses" : [ "192", "196", "200", "204", "352", "354", "356", "358", "360", "362", "565", "568", "571" ],
+    "subClasses" : [ "190", "196", "200", "204", "352", "354", "356", "358", "360", "362", "565", "568", "571" ],
     "comment" : {
       "en" : "Ti (log η = i)\ntemperature (°C) corresponding to viscosity (η) logarithm value equal to i.\nWhich means viscosity is equal to 10^i Pa"
     },
@@ -5058,7 +5058,7 @@
       "en" : "optical density"
     },
     "comment" : {
-      "en" : "Though optical density and absorbance both measure the absorption of light when that light passes through an optical component, these two terms are not the same. Optical density measures the amount of attenuation, or intensity lost, when light passes through an optical component. It also tracks attenuation based on the scattering of light, whereas absorbance considers only the absorption of light within the optical component. Both optical density and absorbance can be tracked through the use of a spectrometer.\nsee https://sciencing.com/difference-between-optical-density-absorbance-7842652.html"
+      "en" : "A measure of the transmittance through an optical medium. Optical density equals the log to the base 10 of the reciprocal of the transmittance"
     },
     "attributes" : [ "external" ],
     "id" : "574",
@@ -5367,12 +5367,12 @@
       "IAO_0000118" : [ {
         "identifier" : "IAO_0000118",
         "language" : "en",
-        "value" : "critical state",
+        "value" : "critical point",
         "type" : "label"
       }, {
         "identifier" : "IAO_0000118",
         "language" : "en",
-        "value" : "critical point",
+        "value" : "critical state",
         "type" : "label"
       } ]
     },
@@ -5511,23 +5511,23 @@
       "IAO_0000119" : [ {
         "identifier" : "IAO_0000119",
         "language" : "en",
-        "value" : "https://en.wikipedia.org/wiki/Abbe_number",
+        "value" : "Sciglass 7.0",
         "type" : "label"
       }, {
         "identifier" : "IAO_0000119",
         "language" : "en",
-        "value" : "Sciglass 7.0",
+        "value" : "https://en.wikipedia.org/wiki/Abbe_number",
         "type" : "label"
       } ],
       "IAO_0000118" : [ {
         "identifier" : "IAO_0000118",
         "language" : "en",
-        "value" : "nu-value",
+        "value" : "V-number",
         "type" : "label"
       }, {
         "identifier" : "IAO_0000118",
         "language" : "en",
-        "value" : "V-number",
+        "value" : "nu-value",
         "type" : "label"
       } ]
     },
@@ -5624,17 +5624,6 @@
     "id" : "502",
     "superClasses" : [ "503" ]
   }, {
-    "iri" : "https://glasdigi.cms.uni-jena.de/glass/LogViscosityAt2200C",
-    "baseIri" : "https://glasdigi.cms.uni-jena.de/glass",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "LogViscosityAt2200C",
-      "en" : "log viscosity at 2200C"
-    },
-    "attributes" : [ "external" ],
-    "id" : "21",
-    "superClasses" : [ "59" ]
-  }, {
     "iri" : "https://glasdigi.cms.uni-jena.de/glass/VickersHardnessNumber",
     "baseIri" : "https://glasdigi.cms.uni-jena.de/glass",
     "instances" : 0,
@@ -5661,7 +5650,18 @@
     },
     "attributes" : [ "external" ],
     "id" : "527",
-    "superClasses" : [ "191" ]
+    "superClasses" : [ "192" ]
+  }, {
+    "iri" : "https://glasdigi.cms.uni-jena.de/glass/LogViscosityAt2200C",
+    "baseIri" : "https://glasdigi.cms.uni-jena.de/glass",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "LogViscosityAt2200C",
+      "en" : "log viscosity at 2200C"
+    },
+    "attributes" : [ "external" ],
+    "id" : "21",
+    "superClasses" : [ "59" ]
   }, {
     "iri" : "https://glasdigi.cms.uni-jena.de/glass/ResonantFrequencyAndDampingAnalysis",
     "baseIri" : "https://glasdigi.cms.uni-jena.de/glass",
@@ -5683,7 +5683,7 @@
     },
     "attributes" : [ "external" ],
     "id" : "494",
-    "superClasses" : [ "191" ]
+    "superClasses" : [ "192" ]
   }, {
     "iri" : "https://glasdigi.cms.uni-jena.de/glass/oven",
     "baseIri" : "https://glasdigi.cms.uni-jena.de/glass",
@@ -5750,7 +5750,7 @@
     },
     "attributes" : [ "external" ],
     "id" : "452",
-    "superClasses" : [ "660" ]
+    "superClasses" : [ "659" ]
   }, {
     "iri" : "https://glasdigi.cms.uni-jena.de/glass/spectroscopy",
     "baseIri" : "https://glasdigi.cms.uni-jena.de/glass",
@@ -5761,7 +5761,7 @@
     },
     "attributes" : [ "external" ],
     "id" : "547",
-    "superClasses" : [ "191" ]
+    "superClasses" : [ "192" ]
   }, {
     "iri" : "https://glasdigi.cms.uni-jena.de/glass/LogViscosityAt2000C",
     "baseIri" : "https://glasdigi.cms.uni-jena.de/glass",
@@ -5784,7 +5784,7 @@
     "subClasses" : [ "221", "224", "178" ],
     "attributes" : [ "external" ],
     "id" : "179",
-    "superClasses" : [ "191" ]
+    "superClasses" : [ "192" ]
   }, {
     "iri" : "https://glasdigi.cms.uni-jena.de/glass/TotalWeight",
     "baseIri" : "https://glasdigi.cms.uni-jena.de/glass",
@@ -6861,7 +6861,7 @@
     "id" : "658",
     "type" : "owl:disjointWith"
   }, {
-    "id" : "659",
+    "id" : "660",
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "661",
@@ -7704,117 +7704,117 @@
   "propertyAttribute" : [ {
     "range" : "2",
     "domain" : "1",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "0"
   }, {
     "range" : "5",
     "domain" : "1",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "4"
   }, {
     "range" : "8",
     "domain" : "1",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "7"
   }, {
     "range" : "11",
     "domain" : "1",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "10"
   }, {
     "range" : "15",
     "domain" : "14",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "13"
   }, {
     "range" : "18",
     "domain" : "14",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "17"
   }, {
     "range" : "21",
     "domain" : "14",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "20"
   }, {
     "range" : "23",
     "domain" : "14",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "22"
   }, {
     "range" : "21",
     "domain" : "1",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "89"
   }, {
     "range" : "23",
     "domain" : "1",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "91"
   }, {
     "range" : "21",
     "domain" : "94",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "93"
   }, {
     "range" : "84",
     "domain" : "97",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "96"
   }, {
     "range" : "23",
     "domain" : "94",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "98"
   }, {
     "range" : "84",
     "domain" : "101",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "100"
   }, {
     "range" : "2",
     "domain" : "94",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "102"
   }, {
     "range" : "84",
     "domain" : "105",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "104"
   }, {
     "range" : "5",
     "domain" : "94",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "106"
   }, {
     "range" : "84",
     "domain" : "109",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "108"
   }, {
     "range" : "8",
     "domain" : "94",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "110"
   }, {
     "range" : "11",
     "domain" : "94",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "112"
   }, {
     "range" : "14",
     "domain" : "1",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "114"
   }, {
     "range" : "15",
     "domain" : "1",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "116"
   }, {
     "range" : "18",
     "domain" : "1",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "117"
   }, {
     "iri" : "https://material-digital.de/pmdco/hasInputObject",
@@ -7833,42 +7833,42 @@
   }, {
     "range" : "86",
     "domain" : "124",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "123"
   }, {
     "range" : "86",
     "domain" : "126",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "125"
   }, {
     "range" : "130",
     "domain" : "129",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "128"
   }, {
     "range" : "134",
     "domain" : "133",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "132"
   }, {
     "range" : "18",
     "domain" : "94",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "135"
   }, {
     "range" : "84",
     "domain" : "138",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "137"
   }, {
     "range" : "86",
     "domain" : "141",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "140"
   }, {
     "range" : "86",
     "domain" : "145",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "144"
   }, {
     "iri" : "https://material-digital.de/pmdco/hasNominalEndPosixTimestamp",
@@ -7880,29 +7880,29 @@
     },
     "domain" : "119",
     "comment" : {
-      "en" : "IRI modified typo: missing 'm', replaced with 'hasNominalEndPosixTimestamp'"
+      "en" : "The point in time a process node finished to conduct a process, represented in IEEE 1003 'Seconds since Epoch'"
     },
     "attributes" : [ "external", "datatype" ],
     "id" : "146"
   }, {
     "range" : "86",
     "domain" : "150",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "149"
   }, {
     "range" : "86",
     "domain" : "85",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "152"
   }, {
     "range" : "86",
     "domain" : "155",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "154"
   }, {
     "range" : "86",
     "domain" : "158",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "157"
   }, {
     "iri" : "https://material-digital.de/pmdco/compose",
@@ -7921,57 +7921,57 @@
   }, {
     "range" : "86",
     "domain" : "165",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "164"
   }, {
     "range" : "86",
     "domain" : "169",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "168"
   }, {
     "range" : "86",
     "domain" : "172",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "171"
   }, {
     "range" : "86",
     "domain" : "175",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "174"
   }, {
     "range" : "179",
     "domain" : "178",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "177"
   }, {
     "range" : "120",
     "domain" : "182",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "181"
   }, {
     "range" : "120",
     "domain" : "185",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "184"
   }, {
     "range" : "189",
     "domain" : "188",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "187"
   }, {
     "range" : "86",
     "domain" : "195",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "194"
   }, {
     "range" : "86",
     "domain" : "199",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "198"
   }, {
     "range" : "86",
     "domain" : "203",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "202"
   }, {
     "iri" : "https://material-digital.de/pmdco/hasUnitLabel",
@@ -7990,96 +7990,82 @@
   }, {
     "range" : "219",
     "domain" : "218",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "217"
   }, {
     "range" : "179",
     "domain" : "221",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "220"
   }, {
     "range" : "179",
     "domain" : "224",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "223"
   }, {
     "range" : "227",
     "domain" : "226",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "225"
   }, {
     "range" : "26",
     "domain" : "54",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "228"
   }, {
     "range" : "230",
     "domain" : "226",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "229"
   }, {
     "range" : "26",
     "domain" : "55",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "231"
   }, {
     "range" : "234",
     "domain" : "233",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "232"
   }, {
     "range" : "236",
     "domain" : "233",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "235"
   }, {
     "range" : "26",
     "domain" : "46",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "238"
   }, {
     "range" : "26",
     "domain" : "47",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "239"
   }, {
     "range" : "11",
     "domain" : "5",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "240"
   }, {
     "range" : "26",
     "domain" : "48",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "241"
   }, {
     "range" : "11",
     "domain" : "8",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "242"
   }, {
     "range" : "26",
     "domain" : "49",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "243"
-  }, {
-    "iri" : "https://glasdigi.cms.uni-jena.de/glass/hasOvenNumber",
-    "baseIri" : "https://glasdigi.cms.uni-jena.de/glass",
-    "range" : "245",
-    "label" : {
-      "IRI-based" : "hasOvenNumber",
-      "en" : "has oven number"
-    },
-    "domain" : "107",
-    "comment" : {
-      "en" : "The oven number is the reference of the oven where the melting process takes place."
-    },
-    "attributes" : [ "external", "datatype" ],
-    "id" : "244"
   }, {
     "iri" : "https://glasdigi.cms.uni-jena.de/glass/hasMeltNumber",
     "baseIri" : "https://glasdigi.cms.uni-jena.de/glass",
-    "range" : "247",
+    "range" : "245",
     "label" : {
       "IRI-based" : "hasMeltNumber",
       "en" : "has melt number"
@@ -8089,16 +8075,30 @@
       "en" : "correspond to/followed after the fill number"
     },
     "attributes" : [ "external", "datatype" ],
+    "id" : "244"
+  }, {
+    "iri" : "https://glasdigi.cms.uni-jena.de/glass/hasOvenNumber",
+    "baseIri" : "https://glasdigi.cms.uni-jena.de/glass",
+    "range" : "247",
+    "label" : {
+      "IRI-based" : "hasOvenNumber",
+      "en" : "has oven number"
+    },
+    "domain" : "107",
+    "comment" : {
+      "en" : "The oven number is the reference of the oven where the melting process takes place."
+    },
+    "attributes" : [ "external", "datatype" ],
     "id" : "246"
   }, {
     "range" : "233",
     "domain" : "226",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "248"
   }, {
     "range" : "26",
     "domain" : "50",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "249"
   }, {
     "iri" : "https://material-digital.de/pmdco/executedBy",
@@ -8117,52 +8117,52 @@
   }, {
     "range" : "234",
     "domain" : "226",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "251"
   }, {
     "range" : "26",
     "domain" : "51",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "252"
   }, {
     "range" : "236",
     "domain" : "226",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "253"
   }, {
     "range" : "26",
     "domain" : "52",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "254"
   }, {
     "range" : "256",
     "domain" : "226",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "255"
   }, {
     "range" : "26",
     "domain" : "53",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "257"
   }, {
     "range" : "11",
     "domain" : "23",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "258"
   }, {
     "range" : "26",
     "domain" : "43",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "259"
   }, {
     "range" : "5",
     "domain" : "2",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "260"
   }, {
     "range" : "26",
     "domain" : "44",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "261"
   }, {
     "iri" : "https://material-digital.de/pmdco/hasStartingTime",
@@ -8178,22 +8178,22 @@
   }, {
     "range" : "8",
     "domain" : "2",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "263"
   }, {
     "range" : "26",
     "domain" : "45",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "264"
   }, {
     "range" : "11",
     "domain" : "2",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "265"
   }, {
     "range" : "8",
     "domain" : "5",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "266"
   }, {
     "iri" : "https://material-digital.de/pmdco/hasInitialProcess",
@@ -8240,22 +8240,22 @@
   }, {
     "range" : "26",
     "domain" : "36",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "275"
   }, {
     "range" : "26",
     "domain" : "37",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "276"
   }, {
     "range" : "8",
     "domain" : "21",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "277"
   }, {
     "range" : "26",
     "domain" : "38",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "278"
   }, {
     "iri" : "https://material-digital.de/pmdco/hasQuantitativeMeasurement",
@@ -8276,92 +8276,92 @@
   }, {
     "range" : "11",
     "domain" : "21",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "286"
   }, {
     "range" : "26",
     "domain" : "39",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "287"
   }, {
     "range" : "2",
     "domain" : "23",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "288"
   }, {
     "range" : "26",
     "domain" : "40",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "289"
   }, {
     "range" : "5",
     "domain" : "23",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "290"
   }, {
     "range" : "26",
     "domain" : "41",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "291"
   }, {
     "range" : "8",
     "domain" : "23",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "292"
   }, {
     "range" : "26",
     "domain" : "42",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "293"
   }, {
     "range" : "5",
     "domain" : "18",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "294"
   }, {
     "range" : "26",
     "domain" : "32",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "295"
   }, {
     "range" : "8",
     "domain" : "18",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "296"
   }, {
     "range" : "26",
     "domain" : "33",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "297"
   }, {
     "range" : "11",
     "domain" : "18",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "298"
   }, {
     "range" : "26",
     "domain" : "34",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "299"
   }, {
     "range" : "23",
     "domain" : "21",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "301"
   }, {
     "range" : "26",
     "domain" : "35",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "302"
   }, {
     "range" : "2",
     "domain" : "21",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "303"
   }, {
     "range" : "5",
     "domain" : "21",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "304"
   }, {
     "iri" : "https://glasdigi.cms.uni-jena.de/glass/hasDataResourceDatetime",
@@ -8380,107 +8380,107 @@
   }, {
     "range" : "216",
     "domain" : "309",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "308"
   }, {
     "range" : "26",
     "domain" : "27",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "310"
   }, {
     "range" : "11",
     "domain" : "15",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "311"
   }, {
     "range" : "26",
     "domain" : "28",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "312"
   }, {
     "range" : "21",
     "domain" : "18",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "313"
   }, {
     "range" : "26",
     "domain" : "29",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "314"
   }, {
     "range" : "23",
     "domain" : "18",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "315"
   }, {
     "range" : "26",
     "domain" : "30",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "316"
   }, {
     "range" : "2",
     "domain" : "18",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "317"
   }, {
     "range" : "26",
     "domain" : "31",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "318"
   }, {
     "range" : "11",
     "domain" : "14",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "319"
   }, {
     "range" : "18",
     "domain" : "15",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "321"
   }, {
     "range" : "216",
     "domain" : "323",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "322"
   }, {
     "range" : "21",
     "domain" : "15",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "324"
   }, {
     "range" : "216",
     "domain" : "237",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "325"
   }, {
     "range" : "23",
     "domain" : "15",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "326"
   }, {
     "range" : "216",
     "domain" : "328",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "327"
   }, {
     "range" : "2",
     "domain" : "15",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "329"
   }, {
     "range" : "216",
     "domain" : "215",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "330"
   }, {
     "range" : "5",
     "domain" : "15",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "331"
   }, {
     "range" : "8",
     "domain" : "15",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "332"
   }, {
     "iri" : "https://material-digital.de/pmdco/hasPrimaryMeasurement",
@@ -8496,37 +8496,37 @@
   }, {
     "range" : "2",
     "domain" : "14",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "337"
   }, {
     "range" : "5",
     "domain" : "14",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "339"
   }, {
     "range" : "8",
     "domain" : "14",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "341"
   }, {
     "range" : "345",
     "domain" : "344",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "343"
   }, {
     "range" : "48",
-    "domain" : "192",
-    "attributes" : [ "object", "anonymous" ],
+    "domain" : "190",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "346"
   }, {
     "range" : "48",
     "domain" : "196",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "347"
   }, {
     "range" : "48",
     "domain" : "200",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "348"
   }, {
     "iri" : "https://glasdigi.cms.uni-jena.de/glass/hasDataResourceProvider",
@@ -8545,137 +8545,137 @@
   }, {
     "range" : "48",
     "domain" : "204",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "350"
   }, {
     "range" : "48",
     "domain" : "352",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "351"
   }, {
     "range" : "48",
     "domain" : "354",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "353"
   }, {
     "range" : "48",
     "domain" : "356",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "355"
   }, {
     "range" : "48",
     "domain" : "358",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "357"
   }, {
     "range" : "48",
     "domain" : "360",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "359"
   }, {
     "range" : "48",
     "domain" : "362",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "361"
   }, {
     "range" : "365",
     "domain" : "344",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "364"
   }, {
     "range" : "367",
     "domain" : "344",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "366"
   }, {
     "range" : "370",
     "domain" : "369",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "368"
   }, {
     "range" : "370",
     "domain" : "209",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "371"
   }, {
     "range" : "373",
     "domain" : "344",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "372"
   }, {
     "range" : "376",
     "domain" : "344",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "375"
   }, {
     "range" : "369",
     "domain" : "378",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "377"
   }, {
     "range" : "209",
     "domain" : "378",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "379"
   }, {
     "range" : "369",
     "domain" : "209",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "380"
   }, {
     "range" : "370",
     "domain" : "378",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "381"
   }, {
     "range" : "25",
     "domain" : "383",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "382"
   }, {
     "range" : "386",
     "domain" : "385",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "384"
   }, {
     "range" : "386",
     "domain" : "388",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "387"
   }, {
     "range" : "386",
     "domain" : "163",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "389"
   }, {
     "range" : "386",
     "domain" : "391",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "390"
   }, {
     "range" : "386",
     "domain" : "393",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "392"
   }, {
     "range" : "274",
     "domain" : "273",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "394"
   }, {
     "range" : "274",
     "domain" : "300",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "395"
   }, {
     "range" : "274",
     "domain" : "397",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "396"
   }, {
     "range" : "274",
     "domain" : "399",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "398"
   }, {
     "iri" : "https://glasdigi.cms.uni-jena.de/glass/hasValue",
@@ -8691,67 +8691,67 @@
   }, {
     "range" : "369",
     "domain" : "403",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "402"
   }, {
     "range" : "209",
     "domain" : "403",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "404"
   }, {
     "range" : "370",
     "domain" : "403",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "405"
   }, {
     "range" : "369",
     "domain" : "407",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "406"
   }, {
     "range" : "209",
     "domain" : "407",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "408"
   }, {
     "range" : "378",
     "domain" : "403",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "409"
   }, {
     "range" : "370",
     "domain" : "407",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "410"
   }, {
     "range" : "97",
     "domain" : "109",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "411"
   }, {
     "range" : "378",
     "domain" : "407",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "416"
   }, {
     "range" : "403",
     "domain" : "407",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "417"
   }, {
     "range" : "94",
     "domain" : "415",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "418"
   }, {
     "range" : "14",
     "domain" : "415",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "419"
   }, {
     "range" : "1",
     "domain" : "415",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "420"
   }, {
     "iri" : "https://glasdigi.cms.uni-jena.de/glass/hasFillNumber",
@@ -8767,147 +8767,147 @@
   }, {
     "range" : "413",
     "domain" : "415",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "423"
   }, {
     "range" : "400",
     "domain" : "345",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "424"
   }, {
     "range" : "412",
     "domain" : "415",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "425"
   }, {
     "range" : "414",
     "domain" : "415",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "426"
   }, {
     "range" : "400",
     "domain" : "367",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "427"
   }, {
     "range" : "345",
     "domain" : "367",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "428"
   }, {
     "range" : "400",
     "domain" : "365",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "429"
   }, {
     "range" : "345",
     "domain" : "365",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "430"
   }, {
     "range" : "365",
     "domain" : "367",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "431"
   }, {
     "range" : "400",
     "domain" : "373",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "432"
   }, {
     "range" : "345",
     "domain" : "373",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "435"
   }, {
     "range" : "400",
     "domain" : "376",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "436"
   }, {
     "range" : "345",
     "domain" : "376",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "437"
   }, {
     "range" : "365",
     "domain" : "373",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "438"
   }, {
     "range" : "367",
     "domain" : "373",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "439"
   }, {
     "range" : "373",
     "domain" : "376",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "440"
   }, {
     "range" : "400",
     "domain" : "344",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "441"
   }, {
     "range" : "365",
     "domain" : "376",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "442"
   }, {
     "range" : "367",
     "domain" : "376",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "443"
   }, {
     "range" : "8",
     "domain" : "413",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "444"
   }, {
     "range" : "79",
     "domain" : "447",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "446"
   }, {
     "range" : "5",
     "domain" : "413",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "448"
   }, {
     "range" : "452",
     "domain" : "451",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "450"
   }, {
     "range" : "412",
     "domain" : "414",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "453"
   }, {
     "range" : "452",
     "domain" : "456",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "455"
   }, {
     "range" : "11",
     "domain" : "413",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "457"
   }, {
     "range" : "452",
     "domain" : "460",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "459"
   }, {
     "range" : "452",
     "domain" : "463",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "462"
   }, {
     "range" : "452",
     "domain" : "467",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "466"
   }, {
     "iri" : "https://glasdigi.cms.uni-jena.de/glass/hasEndingTime",
@@ -8926,17 +8926,17 @@
   }, {
     "range" : "2",
     "domain" : "413",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "470"
   }, {
     "range" : "452",
     "domain" : "473",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "472"
   }, {
     "range" : "219",
     "domain" : "363",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "474"
   }, {
     "iri" : "https://glasdigi.cms.uni-jena.de/glass/isOvenDoorOpen",
@@ -8955,107 +8955,107 @@
   }, {
     "range" : "23",
     "domain" : "413",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "479"
   }, {
     "range" : "21",
     "domain" : "413",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "480"
   }, {
     "range" : "14",
     "domain" : "413",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "481"
   }, {
     "range" : "1",
     "domain" : "413",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "482"
   }, {
     "range" : "18",
     "domain" : "413",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "485"
   }, {
     "range" : "143",
     "domain" : "130",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "486"
   }, {
     "range" : "15",
     "domain" : "413",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "487"
   }, {
     "range" : "79",
     "domain" : "210",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "488"
   }, {
     "range" : "414",
     "domain" : "413",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "489"
   }, {
-    "range" : "191",
+    "range" : "192",
     "domain" : "134",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "490"
   }, {
     "range" : "11",
     "domain" : "415",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "491"
   }, {
-    "range" : "191",
+    "range" : "192",
     "domain" : "494",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "493"
   }, {
     "range" : "94",
     "domain" : "413",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "495"
   }, {
     "range" : "188",
     "domain" : "498",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "497"
   }, {
     "range" : "412",
     "domain" : "413",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "499"
   }, {
     "range" : "503",
     "domain" : "502",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "501"
   }, {
     "range" : "133",
     "domain" : "374",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "505"
   }, {
     "range" : "133",
     "domain" : "508",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "507"
   }, {
     "range" : "119",
     "domain" : "511",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "510"
   }, {
     "range" : "119",
-    "domain" : "191",
-    "attributes" : [ "object", "anonymous" ],
+    "domain" : "192",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "514"
   }, {
     "range" : "143",
     "domain" : "189",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "515"
   }, {
     "iri" : "https://glasdigi.cms.uni-jena.de/glass/hasPatentNumber",
@@ -9074,127 +9074,127 @@
   }, {
     "range" : "5",
     "domain" : "415",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "519"
   }, {
     "range" : "2",
     "domain" : "415",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "520"
   }, {
     "range" : "8",
     "domain" : "415",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "521"
   }, {
     "range" : "18",
     "domain" : "415",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "522"
   }, {
     "range" : "15",
     "domain" : "415",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "523"
   }, {
     "range" : "23",
     "domain" : "415",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "524"
   }, {
     "range" : "21",
     "domain" : "415",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "525"
   }, {
-    "range" : "191",
+    "range" : "192",
     "domain" : "527",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "526"
   }, {
     "range" : "5",
     "domain" : "412",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "528"
   }, {
     "range" : "122",
     "domain" : "121",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "529"
   }, {
     "range" : "2",
     "domain" : "412",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "531"
   }, {
     "range" : "214",
     "domain" : "533",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "532"
   }, {
     "range" : "11",
     "domain" : "412",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "534"
   }, {
     "range" : "214",
     "domain" : "213",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "535"
   }, {
     "range" : "8",
     "domain" : "412",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "536"
   }, {
     "range" : "35",
     "domain" : "538",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "537"
   }, {
     "range" : "18",
     "domain" : "412",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "539"
   }, {
     "range" : "35",
     "domain" : "541",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "540"
   }, {
     "range" : "544",
     "domain" : "543",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "542"
   }, {
     "range" : "23",
     "domain" : "412",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "545"
   }, {
-    "range" : "191",
+    "range" : "192",
     "domain" : "547",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "546"
   }, {
     "range" : "21",
     "domain" : "412",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "548"
   }, {
-    "range" : "191",
-    "domain" : "190",
-    "attributes" : [ "object", "anonymous" ],
+    "range" : "192",
+    "domain" : "191",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "549"
   }, {
-    "range" : "191",
+    "range" : "192",
     "domain" : "219",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "550"
   }, {
-    "range" : "191",
+    "range" : "192",
     "domain" : "179",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "551"
   }, {
     "iri" : "https://glasdigi.cms.uni-jena.de/glass/hasNumberOfComponent",
@@ -9241,102 +9241,102 @@
   }, {
     "range" : "1",
     "domain" : "412",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "558"
   }, {
     "range" : "94",
     "domain" : "412",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "559"
   }, {
     "range" : "15",
     "domain" : "412",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "560"
   }, {
     "range" : "14",
     "domain" : "412",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "561"
   }, {
     "range" : "5",
     "domain" : "414",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "562"
   }, {
     "range" : "2",
     "domain" : "414",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "563"
   }, {
     "range" : "48",
     "domain" : "565",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "564"
   }, {
     "range" : "11",
     "domain" : "414",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "566"
   }, {
     "range" : "48",
     "domain" : "568",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "567"
   }, {
     "range" : "8",
     "domain" : "414",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "569"
   }, {
     "range" : "48",
     "domain" : "571",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "570"
   }, {
     "range" : "53",
     "domain" : "573",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "572"
   }, {
     "range" : "53",
     "domain" : "576",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "575"
   }, {
     "range" : "23",
     "domain" : "414",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "577"
   }, {
     "range" : "53",
     "domain" : "579",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "578"
   }, {
     "range" : "21",
     "domain" : "414",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "580"
   }, {
     "range" : "53",
     "domain" : "582",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "581"
   }, {
     "range" : "53",
     "domain" : "584",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "583"
   }, {
     "range" : "587",
     "domain" : "586",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "585"
   }, {
     "range" : "122",
     "domain" : "589",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "588"
   }, {
     "iri" : "https://material-digital.de/pmdco/hasQualifyingProcessAnnotation",
@@ -9352,27 +9352,27 @@
   }, {
     "range" : "18",
     "domain" : "414",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "591"
   }, {
     "range" : "1",
     "domain" : "414",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "593"
   }, {
     "range" : "94",
     "domain" : "414",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "594"
   }, {
     "range" : "15",
     "domain" : "414",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "595"
   }, {
     "range" : "14",
     "domain" : "414",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "596"
   }, {
     "iri" : "https://glasdigi.cms.uni-jena.de/glass/hasPatentCharacteristic",
@@ -9426,17 +9426,17 @@
   }, {
     "range" : "14",
     "domain" : "94",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "603"
   }, {
     "range" : "1",
     "domain" : "94",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "604"
   }, {
     "range" : "15",
     "domain" : "94",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "605"
   }, {
     "iri" : "https://material-digital.de/pmdco/hasProcessNodeVersion",
@@ -9654,7 +9654,7 @@
     },
     "domain" : "143",
     "comment" : {
-      "en" : "Description for Process Node's utility, e.g. \"Rear Vacuum Furnace Oil Quenching\""
+      "en" : "In pre-release of heat-treatment ontology, \"hasTypeDescription\" has been moved to the \"Annotation properties\" section.\nReplaced by type description, and moved under \"heattreatmentProcessNodeParameter\"\nNot included in pre-release of pmd core ontology."
     },
     "attributes" : [ "external", "datatype" ],
     "id" : "639"
@@ -9731,12 +9731,12 @@
   }, {
     "range" : "101",
     "domain" : "105",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "657"
   }, {
     "range" : "109",
     "domain" : "105",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "658"
   }, {
     "iri" : "https://material-digital.de/pmdco/hasProcessNodeName",
@@ -9751,21 +9751,21 @@
       "en" : "A human-generated identifier associated with a discernible, tangible or simulated entity intended to be unique in a given scope"
     },
     "attributes" : [ "external", "datatype" ],
-    "id" : "659"
+    "id" : "660"
   }, {
     "range" : "97",
     "domain" : "105",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "661"
   }, {
     "range" : "101",
     "domain" : "138",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "662"
   }, {
     "range" : "109",
     "domain" : "138",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "663"
   }, {
     "iri" : "http://wikiba.se/ontology/quantityAmount",
@@ -9777,34 +9777,34 @@
     },
     "domain" : "648",
     "comment" : {
-      "en" : "Amount of quantity."
+      "en" : "In Glass ontology, 'MaterialProperty' is also associated with quantityAmount."
     },
     "attributes" : [ "external", "datatype" ],
     "id" : "664"
   }, {
     "range" : "97",
     "domain" : "138",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "665"
   }, {
     "range" : "109",
     "domain" : "101",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "666"
   }, {
     "range" : "97",
     "domain" : "101",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "667"
   }, {
     "range" : "512",
     "domain" : "592",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "668"
   }, {
     "range" : "138",
     "domain" : "105",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "669"
   }, {
     "iri" : "https://material-digital.de/pmdco/hasHeaderFieldDescription",
@@ -9823,62 +9823,62 @@
   }, {
     "range" : "354",
     "domain" : "356",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "673"
   }, {
     "range" : "210",
     "domain" : "403",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "674"
   }, {
     "range" : "352",
     "domain" : "356",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "675"
   }, {
     "range" : "210",
     "domain" : "407",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "676"
   }, {
     "range" : "568",
     "domain" : "356",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "677"
   }, {
     "range" : "210",
     "domain" : "378",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "678"
   }, {
     "range" : "565",
     "domain" : "356",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "679"
   }, {
     "range" : "210",
     "domain" : "370",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "680"
   }, {
     "range" : "362",
     "domain" : "356",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "682"
   }, {
     "range" : "210",
     "domain" : "369",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "683"
   }, {
     "range" : "360",
     "domain" : "356",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "684"
   }, {
     "range" : "571",
     "domain" : "356",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "685"
   }, {
     "iri" : "https://material-digital.de/pmdco/hasNominalStartPosixTimestamp",
@@ -9911,112 +9911,112 @@
   }, {
     "range" : "32",
     "domain" : "365",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "688"
   }, {
     "range" : "32",
     "domain" : "367",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "689"
   }, {
     "range" : "362",
     "domain" : "204",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "690"
   }, {
     "range" : "32",
     "domain" : "344",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "691"
   }, {
     "range" : "360",
     "domain" : "204",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "692"
   }, {
     "range" : "32",
     "domain" : "400",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "693"
   }, {
     "range" : "571",
     "domain" : "204",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "694"
   }, {
     "range" : "210",
     "domain" : "209",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "695"
   }, {
     "range" : "362",
     "domain" : "200",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "696"
   }, {
     "range" : "59",
     "domain" : "413",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "697"
   }, {
     "range" : "360",
     "domain" : "200",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "698"
   }, {
     "range" : "59",
     "domain" : "414",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "699"
   }, {
     "range" : "571",
     "domain" : "200",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "700"
   }, {
     "range" : "59",
     "domain" : "415",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "701"
   }, {
     "range" : "356",
     "domain" : "204",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "702"
   }, {
     "range" : "32",
     "domain" : "345",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "703"
   }, {
     "range" : "354",
     "domain" : "204",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "704"
   }, {
     "range" : "32",
     "domain" : "376",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "705"
   }, {
     "range" : "352",
     "domain" : "204",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "706"
   }, {
     "range" : "32",
     "domain" : "373",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "707"
   }, {
     "range" : "568",
     "domain" : "204",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "708"
   }, {
     "range" : "565",
     "domain" : "204",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "709"
   }, {
     "iri" : "https://material-digital.de/pmdco/hasNextProcess",
@@ -10035,112 +10035,112 @@
   }, {
     "range" : "59",
     "domain" : "8",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "711"
   }, {
     "range" : "59",
     "domain" : "21",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "712"
   }, {
     "range" : "568",
     "domain" : "200",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "713"
   }, {
     "range" : "59",
     "domain" : "2",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "714"
   }, {
     "range" : "565",
     "domain" : "200",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "715"
   }, {
     "range" : "59",
     "domain" : "5",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "716"
   }, {
     "range" : "568",
     "domain" : "196",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "717"
   }, {
     "range" : "59",
     "domain" : "14",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "718"
   }, {
     "range" : "565",
     "domain" : "196",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "719"
   }, {
     "range" : "59",
     "domain" : "23",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "720"
   }, {
     "range" : "362",
     "domain" : "196",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "721"
   }, {
     "range" : "59",
     "domain" : "94",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "722"
   }, {
     "range" : "360",
     "domain" : "196",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "723"
   }, {
     "range" : "59",
     "domain" : "1",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "724"
   }, {
     "range" : "571",
     "domain" : "196",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "725"
   }, {
     "range" : "59",
     "domain" : "15",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "726"
   }, {
     "range" : "204",
     "domain" : "200",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "727"
   }, {
     "range" : "59",
     "domain" : "11",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "728"
   }, {
     "range" : "356",
     "domain" : "200",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "729"
   }, {
     "range" : "59",
     "domain" : "18",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "730"
   }, {
     "range" : "354",
     "domain" : "200",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "731"
   }, {
     "range" : "352",
     "domain" : "200",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "732"
   }, {
     "iri" : "https://material-digital.de/pmdco/hasNominalParameter",
@@ -10152,119 +10152,119 @@
     },
     "domain" : "107",
     "comment" : {
-      "en" : "This property is used to describe nominal parameters that are not associated to a quantity value."
+      "en" : "A qualitative nominal variable is a qualitative variable where no ordering is possible or implied in the levels. For example, the variable gender is nominal because there is no order in the levels female/male. Eye color is another example of a nominal variable because there is no order among blue, brown or green eyes.\nhttps://statsandr.com/blog/variable-types-and-examples/"
     },
     "attributes" : [ "external", "datatype" ],
     "id" : "733"
   }, {
     "range" : "51",
     "domain" : "735",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "734"
   }, {
     "range" : "51",
     "domain" : "737",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "736"
   }, {
     "range" : "352",
     "domain" : "196",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "738"
   }, {
     "range" : "59",
     "domain" : "412",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "739"
   }, {
     "range" : "352",
-    "domain" : "192",
-    "attributes" : [ "object", "anonymous" ],
+    "domain" : "190",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "740"
   }, {
     "range" : "434",
     "domain" : "433",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "741"
   }, {
     "range" : "568",
-    "domain" : "192",
-    "attributes" : [ "object", "anonymous" ],
+    "domain" : "190",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "742"
   }, {
     "range" : "434",
     "domain" : "592",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "743"
   }, {
     "range" : "565",
-    "domain" : "192",
-    "attributes" : [ "object", "anonymous" ],
+    "domain" : "190",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "744"
   }, {
     "range" : "218",
     "domain" : "530",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "745"
   }, {
     "range" : "362",
-    "domain" : "192",
-    "attributes" : [ "object", "anonymous" ],
+    "domain" : "190",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "746"
   }, {
     "range" : "511",
     "domain" : "553",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "747"
   }, {
     "range" : "360",
-    "domain" : "192",
-    "attributes" : [ "object", "anonymous" ],
+    "domain" : "190",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "748"
   }, {
     "range" : "28",
     "domain" : "626",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "749"
   }, {
     "range" : "571",
-    "domain" : "192",
-    "attributes" : [ "object", "anonymous" ],
+    "domain" : "190",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "750"
   }, {
     "range" : "670",
     "domain" : "269",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "751"
   }, {
     "range" : "200",
     "domain" : "196",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "752"
   }, {
     "range" : "51",
     "domain" : "464",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "753"
   }, {
     "range" : "204",
     "domain" : "196",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "754"
   }, {
     "range" : "51",
     "domain" : "756",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "755"
   }, {
     "range" : "356",
     "domain" : "196",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "757"
   }, {
     "range" : "354",
     "domain" : "196",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "758"
   }, {
     "iri" : "https://glasdigi.cms.uni-jena.de/glass/hasTotalMolePercent",
@@ -10291,12 +10291,12 @@
   }, {
     "range" : "163",
     "domain" : "762",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "761"
   }, {
     "range" : "434",
     "domain" : "512",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "763"
   }, {
     "iri" : "https://glasdigi.cms.uni-jena.de/glass/hasPatentTitle",
@@ -10341,47 +10341,47 @@
   }, {
     "range" : "571",
     "domain" : "360",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "774"
   }, {
     "range" : "362",
     "domain" : "565",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "776"
   }, {
     "range" : "25",
     "domain" : "574",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "777"
   }, {
     "range" : "360",
     "domain" : "565",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "778"
   }, {
     "range" : "25",
     "domain" : "434",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "779"
   }, {
     "range" : "571",
     "domain" : "565",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "780"
   }, {
     "range" : "25",
     "domain" : "211",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "781"
   }, {
     "range" : "360",
     "domain" : "362",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "782"
   }, {
     "range" : "571",
     "domain" : "362",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "783"
   }, {
     "iri" : "https://material-digital.de/pmdco/hasMaterialStructure",
@@ -10400,112 +10400,112 @@
   }, {
     "range" : "46",
     "domain" : "230",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "785"
   }, {
     "range" : "46",
     "domain" : "226",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "786"
   }, {
     "range" : "571",
     "domain" : "352",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "787"
   }, {
     "range" : "46",
     "domain" : "233",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "788"
   }, {
     "range" : "565",
     "domain" : "568",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "789"
   }, {
     "range" : "46",
     "domain" : "227",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "790"
   }, {
     "range" : "362",
     "domain" : "568",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "791"
   }, {
     "range" : "46",
     "domain" : "236",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "792"
   }, {
     "range" : "360",
     "domain" : "568",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "793"
   }, {
     "range" : "167",
     "domain" : "166",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "794"
   }, {
     "range" : "571",
     "domain" : "568",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "795"
   }, {
     "range" : "25",
     "domain" : "24",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "796"
   }, {
     "range" : "360",
     "domain" : "354",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "797"
   }, {
     "range" : "553",
     "domain" : "214",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "798"
   }, {
     "range" : "571",
     "domain" : "354",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "799"
   }, {
     "range" : "553",
     "domain" : "167",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "800"
   }, {
     "range" : "568",
     "domain" : "352",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "801"
   }, {
     "range" : "46",
     "domain" : "234",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "802"
   }, {
     "range" : "565",
     "domain" : "352",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "803"
   }, {
     "range" : "46",
     "domain" : "256",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "804"
   }, {
     "range" : "362",
     "domain" : "352",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "805"
   }, {
     "range" : "360",
     "domain" : "352",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "806"
   }, {
     "iri" : "https://material-digital.de/pmdco/nominalProcessDuration",
@@ -10525,32 +10525,32 @@
   }, {
     "range" : "41",
     "domain" : "483",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "807"
   }, {
     "range" : "41",
     "domain" : "484",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "808"
   }, {
     "range" : "352",
     "domain" : "354",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "809"
   }, {
     "range" : "553",
     "domain" : "587",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "810"
   }, {
     "range" : "568",
     "domain" : "354",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "811"
   }, {
     "range" : "553",
     "domain" : "621",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "812"
   }, {
     "iri" : "https://glasdigi.cms.uni-jena.de/glass/hasDataResourcePosixTimestamp",
@@ -10566,22 +10566,22 @@
   }, {
     "range" : "565",
     "domain" : "354",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "814"
   }, {
     "range" : "553",
     "domain" : "122",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "815"
   }, {
     "range" : "362",
     "domain" : "354",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "816"
   }, {
     "range" : "553",
     "domain" : "552",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "817"
   }, {
     "iri" : "https://glasdigi.cms.uni-jena.de/glass/hasDataResourceTime",
@@ -10711,17 +10711,17 @@
   }, {
     "range" : "50",
     "domain" : "687",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "827"
   }, {
-    "range" : "660",
+    "range" : "659",
     "domain" : "86",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "828"
   }, {
-    "range" : "660",
+    "range" : "659",
     "domain" : "452",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "829"
   }, {
     "iri" : "https://material-digital.de/pmdco/hasSequenceNumber",
@@ -10737,7 +10737,7 @@
   }, {
     "range" : "211",
     "domain" : "212",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "831"
   }, {
     "iri" : "https://glasdigi.cms.uni-jena.de/glass/hasGlassComponent",
@@ -10756,27 +10756,27 @@
   }, {
     "range" : "163",
     "domain" : "544",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "833"
   }, {
     "range" : "163",
     "domain" : "274",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "834"
   }, {
     "range" : "163",
     "domain" : "305",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "835"
   }, {
     "range" : "163",
     "domain" : "672",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "836"
   }, {
     "range" : "163",
     "domain" : "162",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "837"
   }, {
     "iri" : "https://glasdigi.cms.uni-jena.de/hasProcessName",
@@ -10821,57 +10821,57 @@
   }, {
     "range" : "50",
     "domain" : "612",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "841"
   }, {
     "range" : "26",
     "domain" : "25",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "842"
   }, {
     "range" : "26",
     "domain" : "76",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "843"
   }, {
     "range" : "26",
     "domain" : "77",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "844"
   }, {
     "range" : "26",
     "domain" : "78",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "845"
   }, {
     "range" : "26",
     "domain" : "79",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "846"
   }, {
     "range" : "26",
     "domain" : "80",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "847"
   }, {
     "range" : "26",
     "domain" : "81",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "848"
   }, {
     "range" : "26",
     "domain" : "82",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "849"
   }, {
     "range" : "26",
     "domain" : "83",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "850"
   }, {
     "range" : "26",
     "domain" : "84",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "851"
   }, {
     "iri" : "https://material-digital.de/pmdco/hasUcumCode",
@@ -10904,37 +10904,37 @@
   }, {
     "range" : "26",
     "domain" : "66",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "854"
   }, {
     "range" : "26",
     "domain" : "67",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "855"
   }, {
     "range" : "26",
     "domain" : "68",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "856"
   }, {
     "range" : "26",
     "domain" : "69",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "857"
   }, {
     "range" : "26",
     "domain" : "70",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "858"
   }, {
     "range" : "26",
     "domain" : "71",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "859"
   }, {
     "range" : "26",
     "domain" : "72",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "860"
   }, {
     "iri" : "https://material-digital.de/pmdco/hasQualifyingProcessNodeAnnotation",
@@ -10953,17 +10953,17 @@
   }, {
     "range" : "26",
     "domain" : "73",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "862"
   }, {
     "range" : "26",
     "domain" : "74",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "863"
   }, {
     "range" : "26",
     "domain" : "75",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "864"
   }, {
     "iri" : "https://material-digital.de/pmdco/headerFieldCharacteristic",
@@ -10990,52 +10990,52 @@
   }, {
     "range" : "26",
     "domain" : "56",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "867"
   }, {
     "range" : "26",
     "domain" : "57",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "868"
   }, {
     "range" : "26",
     "domain" : "58",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "869"
   }, {
     "range" : "26",
     "domain" : "59",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "870"
   }, {
     "range" : "26",
     "domain" : "60",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "871"
   }, {
     "range" : "26",
     "domain" : "61",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "872"
   }, {
     "range" : "26",
     "domain" : "62",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "873"
   }, {
     "range" : "26",
     "domain" : "63",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "874"
   }, {
     "range" : "26",
     "domain" : "64",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "875"
   }, {
     "range" : "26",
     "domain" : "65",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "876"
   }, {
     "iri" : "https://material-digital.de/pmdco/hasQuantitativeNominalParameter",
@@ -11078,7 +11078,7 @@
     },
     "domain" : "775",
     "comment" : {
-      "en" : "The association of a higher concept with a unit of measurement from Wikidata"
+      "en" : "label modified: replace 'has pmd quantity unit' with 'has pmd unit'"
     },
     "attributes" : [ "object", "external" ],
     "id" : "879"
@@ -11355,112 +11355,112 @@
   }, {
     "range" : "568",
     "domain" : "358",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "896"
   }, {
     "range" : "565",
     "domain" : "358",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "897"
   }, {
     "range" : "362",
     "domain" : "358",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "898"
   }, {
     "range" : "360",
     "domain" : "358",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "899"
   }, {
     "range" : "571",
     "domain" : "358",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "900"
   }, {
     "range" : "196",
-    "domain" : "192",
-    "attributes" : [ "object", "anonymous" ],
+    "domain" : "190",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "901"
   }, {
     "range" : "200",
-    "domain" : "192",
-    "attributes" : [ "object", "anonymous" ],
+    "domain" : "190",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "902"
   }, {
     "range" : "204",
-    "domain" : "192",
-    "attributes" : [ "object", "anonymous" ],
+    "domain" : "190",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "903"
   }, {
     "range" : "356",
-    "domain" : "192",
-    "attributes" : [ "object", "anonymous" ],
+    "domain" : "190",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "904"
   }, {
     "range" : "354",
-    "domain" : "192",
-    "attributes" : [ "object", "anonymous" ],
+    "domain" : "190",
+    "attributes" : [ "anonymous", "object" ],
     "id" : "905"
   }, {
     "range" : "352",
     "domain" : "358",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "906"
   }, {
     "range" : "582",
     "domain" : "579",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "907"
   }, {
     "range" : "584",
     "domain" : "579",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "908"
   }, {
     "range" : "584",
     "domain" : "582",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "909"
   }, {
-    "range" : "192",
+    "range" : "190",
     "domain" : "358",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "910"
   }, {
     "range" : "196",
     "domain" : "358",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "911"
   }, {
     "range" : "200",
     "domain" : "358",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "912"
   }, {
     "range" : "204",
     "domain" : "358",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "913"
   }, {
     "range" : "356",
     "domain" : "358",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "914"
   }, {
     "range" : "354",
     "domain" : "358",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "915"
   }, {
     "range" : "582",
     "domain" : "576",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "916"
   }, {
     "range" : "584",
     "domain" : "576",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "917"
   }, {
     "iri" : "https://material-digital.de/pmdco/hasProcessNodeIdentifier",
@@ -11493,7 +11493,7 @@
   }, {
     "range" : "227",
     "domain" : "256",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "920"
   }, {
     "iri" : "https://material-digital.de/pmdco/@hasNominalMetadataParameter",
@@ -11509,17 +11509,17 @@
   }, {
     "range" : "230",
     "domain" : "256",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "922"
   }, {
     "range" : "230",
     "domain" : "227",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "923"
   }, {
     "range" : "576",
     "domain" : "573",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "924"
   }, {
     "iri" : "https://material-digital.de/pmdco/hasProcessNodeManufacturer",
@@ -11531,44 +11531,44 @@
     },
     "domain" : "107",
     "comment" : {
-      "en" : "Newly added in pre-release pmd ontology"
+      "en" : "Process Node's manufacturer name, e.g.: \"Ipsen\" or \"UPC\""
     },
     "attributes" : [ "external", "datatype" ],
     "id" : "925"
   }, {
     "range" : "579",
     "domain" : "573",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "926"
   }, {
     "range" : "582",
     "domain" : "573",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "927"
   }, {
     "range" : "584",
     "domain" : "573",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "928"
   }, {
     "range" : "579",
     "domain" : "576",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "929"
   }, {
     "range" : "256",
     "domain" : "236",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "930"
   }, {
     "range" : "227",
     "domain" : "236",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "931"
   }, {
     "range" : "230",
     "domain" : "236",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "932"
   }, {
     "iri" : "https://glasdigi.cms.uni-jena.de/glass/hasCrucible",
@@ -11585,22 +11585,22 @@
   }, {
     "range" : "256",
     "domain" : "233",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "933"
   }, {
     "range" : "227",
     "domain" : "233",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "934"
   }, {
     "range" : "230",
     "domain" : "233",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "935"
   }, {
     "range" : "236",
     "domain" : "234",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "936"
   }, {
     "iri" : "https://w3id.org/pmd/glass-ontology/@chamberType",
@@ -11619,17 +11619,17 @@
   }, {
     "range" : "256",
     "domain" : "234",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "938"
   }, {
     "range" : "227",
     "domain" : "234",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "939"
   }, {
     "range" : "230",
     "domain" : "234",
-    "attributes" : [ "object", "anonymous" ],
+    "attributes" : [ "anonymous", "object" ],
     "id" : "940"
   }, {
     "iri" : "https://glasdigi.cms.uni-jena.de/hasRawMaterialName",

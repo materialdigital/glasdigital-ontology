@@ -1,0 +1,28 @@
+# PURL configuration for http://purl.obolibrary.org/obo/glasso
+
+idspace: GLASSO
+base_url: /obo/glasso
+
+products:
+- glasso.owl: https://raw.githubusercontent.com/materialdigital/glasdigital-ontology/main/glasso.owl
+- glasso.obo: https://raw.githubusercontent.com/materialdigital/glasdigital-ontology/main/glasso.obo
+
+term_browser: ontobee
+example_terms:
+- GLASSO_0000000
+
+entries:
+
+- prefix: /releases/
+  replacement: https://raw.githubusercontent.com/materialdigital/glasdigital-ontology/v
+
+- prefix: /tracker/
+  replacement: https://github.com/materialdigital/glasdigital-ontology/issues
+
+- prefix: /about/
+  replacement: http://www.ontobee.org/ontology/GLASSO?iri=http://purl.obolibrary.org/obo/
+
+## generic fall-through, serve direct from github by default
+- prefix: /
+  replacement: https://raw.githubusercontent.com/materialdigital/glasdigital-ontology/main/
+

@@ -1,0 +1,31 @@
+?cls	?replCls	?consCls
+<http://purl.obolibrary.org/obo/OBI_0000011>	<http://purl.obolibrary.org/obo/COB_0000035>	
+<https://w3id.org/pmd/co/PMD_0000503>		
+<https://w3id.org/pmd/co/PMD_0000512>		
+<https://w3id.org/pmd/co/PMD_0000591>	"Obsolete by Kamilla: replaced with defines crystal lattices with fancy axioms an SWRL rules in CryO https://github.com/materialdigital/crystallography-subdomain-ontology"@en	
+<https://w3id.org/pmd/co/PMD_0000621>		
+<https://w3id.org/pmd/co/PMD_0000825>		
+<https://w3id.org/pmd/co/PMD_0000848>		
+<https://w3id.org/pmd/co/PMD_0000950>		
+<https://w3id.org/pmd/co/PMD_0000975>		
+<https://w3id.org/pmd/co/PMD_0001044>		
+<https://w3id.org/pmd/co/PMD_0020023>		
+<https://w3id.org/pmd/co/PMD_0020099>		
+<https://w3id.org/pmd/co/PMD_0020112>	<http://purl.obolibrary.org/obo/STATO_0000225>	
+<https://w3id.org/pmd/co/PMD_0020116>		
+<https://w3id.org/pmd/co/PMD_0020131>		
+<https://w3id.org/pmd/co/PMD_0020134>		
+<https://w3id.org/pmd/co/PMD_0020135>		
+<https://w3id.org/pmd/co/PMD_0020148>		
+<https://w3id.org/pmd/co/PMD_0020207>		
+<https://w3id.org/pmd/co/PMD_0020216>		
+<https://w3id.org/pmd/co/PMD_0020220>		
+<https://w3id.org/pmd/co/PMD_0025003>	"Obsoleted by Kamilla: rplaced with sublcasses of microconstituent  and phase py Philipp, and further axiomatized by Kamilla in the microsructure fork https://github.com/materialdigital/core-ontology-microstructure-module"@en	
+<https://w3id.org/pmd/co/PMD_0080010>		
+<https://w3id.org/pmd/co/PMD_0080069>		
+<https://w3id.org/pmd/co/PMD_0080098>		
+<https://w3id.org/pmd/co/PMD_0080100>		
+<https://w3id.org/pmd/co/PMD_0080103>		
+<https://w3id.org/pmd/co/PMD_0080104>		
+<https://w3id.org/pmd/co/PMD_0080105>		
+<https://w3id.org/pmd/co/PMD_0080136>		

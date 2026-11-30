@@ -1,0 +1,835 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="https://w3id.org/pmd/glasso/glasso-simple.owl#"
+     xml:base="https://w3id.org/pmd/glasso/glasso-simple.owl"
+     xmlns:obo="http://purl.obolibrary.org/obo/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+     xmlns:terms="http://purl.org/dc/terms/">
+    <owl:Ontology rdf:about="https://w3id.org/pmd/glasso/glasso-simple.owl">
+        <owl:versionIRI rdf:resource="https://w3id.org/pmd/glasso/releases/2026-11-30/glasso-simple.owl"/>
+        <obo:IAO_0000116>The initial terminology and definitions were derived mainly from the SciGlass database(https://github.com/epam/SciGlass), the GlasDigital project,  Bundesanstalt für Materialforschung und -prüfung (BAM) robotic melting and analysis workflows, and Platform MaterialDigital (PMD) Core Ontology concepts.
+
+In the GlasAgent extension, additional terminology and relations are being curated from relevant DIN and ISO standards, accredited testing procedures, industrial glass manufacturing workflows, simulation methods, recycling processes, and SciGlass Next use cases. The ontology will be continuously updated through a curation process, including the addition of new concepts, refinement of existing definitions, removal of obsolete concepts, and alignment with future PMDco versions.
+
+Potential future alignments include QUDT for units and ChEBI or related chemical ontologies for the representation of chemical species and glass compositions.</obo:IAO_0000116>
+        <terms:creator>Azin Mazloom Jalali (https://orcid.org/0000-0003-4015-8905)</terms:creator>
+        <terms:creator>Hossein Beygi Nasrabadi (https://orcid.org/0000-0002-3092-0532)</terms:creator>
+        <terms:creator>Simon Stier (https://orcid.org/0000-0003-0410-3616)</terms:creator>
+        <terms:creator>Ya-Fan Chen (https://orcid.org/0000-0003-4295-7815)</terms:creator>
+        <terms:description>A domain ontology for glass materials and glass-related processes, developed to support semantic data integration, standardization, and interoperability in digital glass research. The ontology covers glass compositions, raw materials, material properties, process parameters, manufacturing and analysis workflows, and links to SciGlass-derived data.
+In the GlasAgent project, the ontology is extended with concepts for DIN and ISO standards, testing and characterization procedures, simulation workflows, industrial glass manufacturing, recycling processes, and life-cycle representation. It supports the development of a machine-readable knowledge structure for specification-driven, data-driven, and simulation-supported glass development.</terms:description>
+        <terms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+        <terms:title>Glass Ontology</terms:title>
+        <rdfs:comment>The Glass Ontology was originally developed in the GlasDigital project to provide an ontology-based digital infrastructure for data-driven glass development. It represents glass-related terminology, material properties, process parameters, manufacturing steps, analysis procedures, and SciGlass-derived data in a semantic and interoperable form.
+
+Within the GlasAgent project, the ontology is being extended to cover the full digital representation of glass development, including relevant DIN and ISO standards, raw materials, industrial glass manufacturing processes, analytical and testing methods, computer simulation workflows, recycling processes, and the life cycle of prototypical glass products.
+
+A practical use case of the ontology is its integration with the SciGlass Next platform and semantic data infrastructure, enabling structured search, data harmonization, metadata representation, and future connection to software-agent-based workflows for glass design and optimization.
+
+The ontology is based on PMD Core Ontology concepts and is intended to remain aligned with future PMDco developments.</rdfs:comment>
+        <owl:versionInfo>2026-11-30</owl:versionInfo>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/IAO_0000112 -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000112"/>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/IAO_0000114 -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000114"/>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/IAO_0000115 -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000115"/>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/IAO_0000116 -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000116">
+        <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000122"/>
+        <obo:IAO_0000115 xml:lang="en">An administrative note intended for its editor. It may not be included in the publication version of the ontology, so it should contain nothing necessary for end users to understand the ontology.</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">PERSON:Daniel Schober</obo:IAO_0000117>
+        <obo:IAO_0000119 xml:lang="en">GROUP:OBI:&lt;http://purl.obofoundry.org/obo/obi&gt;</obo:IAO_0000119>
+        <rdfs:label xml:lang="en">editor note</rdfs:label>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/IAO_0000117 -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000117"/>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/IAO_0000119 -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000119">
+        <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000122"/>
+        <obo:IAO_0000115 xml:lang="en">Formal citation, e.g. identifier in external database to indicate / attribute source(s) for the definition. Free text indicate / attribute source(s) for the definition. EXAMPLE: Author Name, URI, MeSH Term C04, PUBMED ID, Wiki uri on 31.01.2007</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">PERSON:Daniel Schober</obo:IAO_0000117>
+        <obo:IAO_0000119>Discussion on obo-discuss mailing-list, see http://bit.ly/hgm99w</obo:IAO_0000119>
+        <obo:IAO_0000119 xml:lang="en">Discussion on obo-discuss mailing-list, see http://bit.ly/hgm99w</obo:IAO_0000119>
+        <obo:IAO_0000119 xml:lang="en">GROUP:OBI:&lt;http://purl.obolibrary.org/obo/obi&gt;</obo:IAO_0000119>
+        <rdfs:label xml:lang="en">definition source</rdfs:label>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- http://purl.org/dc/terms/creator -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/creator"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/description -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/description">
+        <rdfs:label>description</rdfs:label>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- http://purl.org/dc/terms/license -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/license">
+        <obo:IAO_0000117>Mark Miller</obo:IAO_0000117>
+        <rdfs:label>dcterms:license</rdfs:label>
+        <rdfs:label>license</rdfs:label>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- http://purl.org/dc/terms/title -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/title">
+        <rdfs:label>title</rdfs:label>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#altLabel -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#altLabel"/>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#comment -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#comment"/>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#definition -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#definition"/>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#example -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#example"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/BFO_0000066 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/BFO_0000066">
+        <rdfs:label xml:lang="en">occurs in</rdfs:label>
+        <skos:definition xml:lang="en">b occurs in c =Def b is a process or a process boundary &amp; c is a material entity or site &amp; there exists a spatiotemporal region r &amp; b occupies spatiotemporal region r &amp; for all time t, if b exists at t then c exists at t &amp; there exist spatial regions s and s&apos; where b spatially projects onto s at t &amp; c occupies spatial region s&apos; at t &amp; s is a continuant part of s&apos; at t</skos:definition>
+        <skos:example xml:lang="en">A process of digestion occurs in the interior of an organism; a process of loading artillery rounds into a tank cannon occurs in the interior of the tank</skos:example>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/BFO_0000117 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/BFO_0000117">
+        <owl:inverseOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000132"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <rdfs:label xml:lang="en">has occurrent part</rdfs:label>
+        <skos:definition xml:lang="en">b has occurrent part c =Def c occurrent part of b</skos:definition>
+        <skos:example xml:lang="en">Mary&apos;s life has occurrent part Mary&apos;s 5th birthday</skos:example>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/BFO_0000132 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/BFO_0000132">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <rdfs:label xml:lang="en">occurrent part of</rdfs:label>
+        <skos:definition xml:lang="en">(Elucidation) occurrent part of is a relation between occurrents b and c when b is part of c</skos:definition>
+        <skos:example xml:lang="en">Mary&apos;s 5th birthday is an occurrent part of Mary&apos;s life; the first set of the tennis match is an occurrent part of the tennis match</skos:example>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/IAO_0000136 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000136">
+        <obo:IAO_0000112 xml:lang="en">This document is about information artifacts and their representations</obo:IAO_0000112>
+        <obo:IAO_0000115 xml:lang="en">A (currently) primitive relation that relates an information artifact to an entity.</obo:IAO_0000115>
+        <obo:IAO_0000116 xml:lang="en">7/6/2009 Alan Ruttenberg. Following discussion with Jonathan Rees, and introduction of &quot;mentions&quot; relation. Weaken the is_about relationship to be primitive. 
+
+We will try to build it back up by elaborating the various subproperties that are more precisely defined.
+
+Some currently missing phenomena that should be considered &quot;about&quot; are predications - &quot;The only person who knows the answer is sitting beside me&quot; , Allegory, Satire, and other literary forms that can be topical without explicitly mentioning the topic.</obo:IAO_0000116>
+        <obo:IAO_0000119 xml:lang="en">Smith, Ceusters, Ruttenberg, 2000 years of philosophy</obo:IAO_0000119>
+        <rdfs:label xml:lang="en">is about</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/OBI_0000293 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/OBI_0000293">
+        <obo:IAO_0000112 xml:lang="en">see is_input_of example_of_usage</obo:IAO_0000112>
+        <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000122"/>
+        <obo:IAO_0000115>The inverse property of is specified input of</obo:IAO_0000115>
+        <obo:IAO_0000116>8/17/09: specified inputs of one process are not necessarily specified inputs of a larger process that it is part of. This is in contrast to how &apos;has participant&apos; works.</obo:IAO_0000116>
+        <obo:IAO_0000117 xml:lang="en">PERSON: Alan Ruttenberg</obo:IAO_0000117>
+        <obo:IAO_0000117>PERSON: Bjoern Peters</obo:IAO_0000117>
+        <obo:IAO_0000117>PERSON: Larry Hunter</obo:IAO_0000117>
+        <obo:IAO_0000117>PERSON: Melanie Coutot</obo:IAO_0000117>
+        <rdfs:label xml:lang="en">has specified input</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/OBI_0000299 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/OBI_0000299">
+        <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000122"/>
+        <obo:IAO_0000115>The inverse property of is specified output of</obo:IAO_0000115>
+        <obo:IAO_0000117 xml:lang="en">PERSON: Alan Ruttenberg</obo:IAO_0000117>
+        <obo:IAO_0000117>PERSON: Bjoern Peters</obo:IAO_0000117>
+        <obo:IAO_0000117>PERSON: Larry Hunter</obo:IAO_0000117>
+        <obo:IAO_0000117>PERSON: Melanie Courtot</obo:IAO_0000117>
+        <rdfs:label xml:lang="en">has specified output</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/RO_0000052 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/RO_0000052">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <obo:IAO_0000112 xml:lang="en">this fragility is a characteristic of this vase</obo:IAO_0000112>
+        <obo:IAO_0000112 xml:lang="en">this red color is a characteristic of this apple</obo:IAO_0000112>
+        <obo:IAO_0000115 xml:lang="en">a relation between a specifically dependent continuant (the characteristic) and any other entity (the bearer), in which the characteristic depends on the bearer for its existence.</obo:IAO_0000115>
+        <rdfs:comment>Note that this relation was previously called &quot;inheres in&quot;, but was changed to be called &quot;characteristic of&quot; because BFO2 uses &quot;inheres in&quot; in a more restricted fashion. This relation differs from BFO2:inheres_in in two respects: (1) it does not impose a range constraint, and thus it allows qualities of processes, as well as of information entities, whereas BFO2 restricts inheres_in to only apply to independent continuants (2) it is declared functional, i.e. something can only be a characteristic of one thing.</rdfs:comment>
+        <rdfs:label xml:lang="en">characteristic of</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/RO_0009006 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/RO_0009006">
+        <obo:IAO_0000112 xml:lang="en">A mass measurement assay measures an material&apos;s mass characteristic. A radioactivity detection assay measures the amount of radiation (alpha, beta or gamma ray emmissions) coming from a material.</obo:IAO_0000112>
+        <obo:IAO_0000115 xml:lang="en">A relation between an assay and a characteristic, in which the assay generates a data item which is a measure of a characteristic.</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">assay measures characteristic</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/pmd/co/PMD_0025006 -->
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/pmd/co/PMD_0025006">
+        <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000122"/>
+        <obo:IAO_0000117>PERSON: Kamilla Zaripova</obo:IAO_0000117>
+        <rdfs:label xml:lang="en">process attribute of</rdfs:label>
+        <skos:definition xml:lang="en">A relation between a process attribute and a process, which &quot;bears&quot; the attribute.</skos:definition>
+        <skos:example xml:lang="en">Tensile rate is a process attribute of tensile test</skos:example>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000001 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000001">
+        <obo:IAO_0000119>https://en.wikipedia.org/wiki/Abbe_number</obo:IAO_0000119>
+        <rdfs:label xml:lang="en">Abbe number</rdfs:label>
+        <skos:altLabel xml:lang="en">Vd-number</skos:altLabel>
+        <skos:definition xml:lang="en">Abbe number is an approximate measure of the materials dispersion (change of refractive index versus wavelength), with high values of V indicating low dispersion. It is named after Ernst Abbe (1840–1905), the German physicist who defined it.  Expressed by the Greek letter ν or by the English letter V. Designates reciprocal dispersive power as follows:  ν = (n_D - 1)/ (n_F - n_C)  [Standard definition (ASTM; C162-52)]  In Sciglass database, Abbes number at 20°C</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000002 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000002">
+        <rdfs:label xml:lang="en">sound absorption</rdfs:label>
+        <skos:definition xml:lang="en">An acoustic quality that inheres in a material by virtue of its capacity to absorb sound energy and attenuate a propagating sound wave</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000003 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000003">
+        <obo:IAO_0000119>SciGlass 7.0</obo:IAO_0000119>
+        <rdfs:label xml:lang="en">compressibility</rdfs:label>
+        <skos:definition xml:lang="en">The inverse of bulk modulus</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000004 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000004">
+        <obo:IAO_0000119>SciGlass 7.0</obo:IAO_0000119>
+        <rdfs:label xml:lang="en">critical cooling rate</rdfs:label>
+        <skos:definition xml:lang="en">The minimal cooling rate of a substance initially existing in a liquid state which ensures obtaining this substance in a glassy state without visible signs of crystallization. The higher the tendency of the substance to crystallize, the higher its critical cooling rate</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000005 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000005">
+        <obo:IAO_0000119>SciGlass 7.0</obo:IAO_0000119>
+        <rdfs:label xml:lang="en">dilatometric softening temperature</rdfs:label>
+        <skos:definition xml:lang="en">The temperature at which the length of a sample in a dilatometer, with considerable external force applied to the sample in the course of heating at constant rate, reaches a maximal value and begins to decrease with further increases in temperature. The appearance of the maximum on the dilatometric curve is connected with the parallel influence of sample dilatation with increasing temperature and sample deformation due to the viscous flow. The position of the maximum can correspond approximately to a certain viscosity of the studied glass. Usually this viscosity is assumed to be equal to 10^11 P. However this value depends a great deal on the external load applied to the sample (the greater the load the higher corresponding viscosity), on the area of sample section (the greater the area the lower viscosity), on the value of TEC for the studied substance in its liquid state (the higher TEC the lower viscosity), on the rate of heating and on the previous thermal history of the sample (the higher the heating rate the lower viscosity; the lower the fictive temperature of the substance the lower viscosity). Thus the actual viscosity values at dilatometric softening temperatures could differ from the value stated above as greatly as one order of magnitude.  See also deformation point.  unit = °C, symbol = Mg</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000006 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000006">
+        <obo:IAO_0000119>https://en.wikipedia.org/wiki/Elastic_modulus</obo:IAO_0000119>
+        <rdfs:label xml:lang="en">elastic constant</rdfs:label>
+        <skos:altLabel xml:lang="en">elastic modulus</skos:altLabel>
+        <skos:altLabel xml:lang="en">modulus of elasticity</skos:altLabel>
+        <skos:definition xml:lang="en">a mechanical property that quantifies the linear relationship between stress and strain in a material, typically expressed as a component of the stiffness tensor or compliance tensor</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000007 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000007">
+        <obo:IAO_0000119>SciGlass 7.0</obo:IAO_0000119>
+        <rdfs:label xml:lang="en">fictive temperature</rdfs:label>
+        <skos:definition xml:lang="en">a temperature that characterises the structural state of a glass, defined as the temperature at which the glass would be in equilibrium with the supercooled liquid if it were cooled infinitely slowly</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000008 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000008">
+        <rdfs:label xml:lang="en">glass homogeneity</rdfs:label>
+        <skos:definition xml:lang="en">an intensive quality of a glass portion of matter that describes the uniformity of chemical composition and structural features (e.g., absence of cords, striae, or bubbles) throughout its volume</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000009 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000009">
+        <obo:IAO_0000119>SciGlass 7.0</obo:IAO_0000119>
+        <rdfs:label xml:lang="en">Internal friction</rdfs:label>
+        <skos:definition xml:lang="en">Characteristic of the loss of energy of sinusoidal vibrations in a substance due to its inelastic deformations. It is equal to 2*pi*tanδ, where tanδ is the loss tangent (see quality factor)</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000010 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000010">
+        <obo:IAO_0000119>SciGlass 7.0</obo:IAO_0000119>
+        <rdfs:label xml:lang="en">liquidus temperature</rdfs:label>
+        <skos:definition xml:lang="en">Liquidus temperature is a state of matter boundary realised by the transition from a mixture of solid crystals and liquid to a completely liquid state upon heating, or the inverse upon cooling, in a multi‑component system</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000011 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000011">
+        <obo:IAO_0000119>SciGlass 7.0</obo:IAO_0000119>
+        <rdfs:label xml:lang="en">loss angle</rdfs:label>
+        <skos:definition xml:lang="en">Loss angle is a mechanical property that quantifies the phase lag between applied stress and resulting strain in a viscoelastic material under cyclic loading, expressed as the angle δ where tan δ equals the ratio of loss modulus to storage modulus</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000012 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000012">
+        <obo:IAO_0000119>SciGlass 7.0</obo:IAO_0000119>
+        <rdfs:label xml:lang="en">crystal growth rate</rdfs:label>
+        <skos:definition xml:lang="en">crystal growth rate is a process attribute that specifies the linear growth velocity of crystals during a crystallisation process, typically expressed in micrometres per second, occurring at a characteristic temperature</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000013 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000013">
+        <obo:IAO_0000119>SciGlass 7.0</obo:IAO_0000119>
+        <rdfs:label xml:lang="en">microhardness</rdfs:label>
+        <skos:altLabel xml:lang="en">microindentation hardness</skos:altLabel>
+        <skos:definition xml:lang="en">Microhardness is a hardness measured under low indentation loads (typically 1‑1000 gf) using a diamond indenter, where the indentation size is measured microscopically</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000014 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000014">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/glass-ontology/GO_0000013"/>
+        <rdfs:label xml:lang="en">Knoop hardness</rdfs:label>
+        <skos:definition xml:lang="en">Knoop hardness is a microhardness value obtained with a rhombic‑based diamond pyramid indenter under a specified load, expressed as the ratio of load to the projected indentation area ;</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000015 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000015">
+        <obo:IAO_0000119>https://en.wikipedia.org/wiki/Molar_attenuation_coefficient</obo:IAO_0000119>
+        <rdfs:label xml:lang="en">molar extinction coefficient</rdfs:label>
+        <skos:altLabel xml:lang="en">molar absorptivity</skos:altLabel>
+        <skos:altLabel xml:lang="en">molar attenuation coefficient</skos:altLabel>
+        <skos:definition xml:lang="en">Molar extinction coefficient is an optical property that quantifies the absorbance of light per unit concentration and path length for a given substance at a specified wavelength, typically expressed in L·mol⁻¹·cm⁻¹</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000016 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000016">
+        <obo:IAO_0000119>SciGlass 7.0</obo:IAO_0000119>
+        <rdfs:label xml:lang="en">molar mass</rdfs:label>
+        <skos:altLabel xml:lang="en">molar weight</skos:altLabel>
+        <skos:definition xml:lang="en">Molar mass is an intensive quality of a pure substance that expresses the mass per amount of substance, typically in grams per mole</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000017 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000017">
+        <obo:IAO_0000119>SciGlass 7.0</obo:IAO_0000119>
+        <rdfs:label xml:lang="en">molar volume</rdfs:label>
+        <skos:definition xml:lang="en">Molar volume is an intensive quality of a pure substance that expresses the volume occupied by one mole of the substance under specified conditions</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000018 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000018">
+        <obo:IAO_0000119>SciGlass 7.0</obo:IAO_0000119>
+        <rdfs:label xml:lang="en">nucleation rate</rdfs:label>
+        <skos:definition xml:lang="en">Nucleation rate is a process attribute that quantifies the number of stable nuclei formed per unit volume per unit time during a phase transformation or crystallisation process ;</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000019 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000019">
+        <obo:IAO_0000119>https://en.wikipedia.org/wiki/Absorbance</obo:IAO_0000119>
+        <rdfs:label xml:lang="en">absorbance</rdfs:label>
+        <skos:comment xml:lang="en">Though optical density and absorbance both measure the absorption of light when that light passes through an optical component, these two terms are not the same. Optical density measures the amount of attenuation, or intensity lost, when light passes through an optical component. It also tracks attenuation based on the scattering of light, whereas absorbance considers only the absorption of light within the optical component. Both optical density and absorbance can be tracked through the use of a spectrometer. see https://sciencing.com/difference-between-optical-density-absorbance-7842652.html</skos:comment>
+        <skos:definition xml:lang="en">Absorbance is an optical property that quantifies the attenuation of light passing through a material, defined as the base‑10 logarithm of the ratio of incident to transmitted radiant power ;</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000020 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000020">
+        <rdfs:label xml:lang="en">mean dispersion</rdfs:label>
+        <skos:definition xml:lang="en">Mean dispersion is an optical property that quantifies the difference in refractive index between the blue (F, 486.1 nm) and red (C, 656.3 nm) spectral lines, used to characterise chromatic dispersion in optical materials</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000021 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000021">
+        <obo:IAO_0000119>https://en.wikipedia.org/wiki/Q_factor</obo:IAO_0000119>
+        <rdfs:label xml:lang="en">quality factor</rdfs:label>
+        <skos:definition xml:lang="en">Quality factor is a mechanical property that quantifies the damping of a material or resonator, defined as the reciprocal of the loss tangent (Q = 1/tan δ), where higher Q indicates lower energy dissipation</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000022 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000022">
+        <obo:IAO_0000119>SciGlass 7.0</obo:IAO_0000119>
+        <rdfs:label xml:lang="en">relaxation time</rdfs:label>
+        <skos:definition xml:lang="en">Relaxation time is a material property that quantifies the characteristic time for a material to respond to a stimulus, defined as the time required for a property (e.g., stress or polarisation) to decay to 1/e of its initial value under constant conditions</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000023 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000023">
+        <rdfs:label xml:lang="en">electrical resistivity</rdfs:label>
+        <skos:definition xml:lang="en">Electrical resistivity is the resistance of a material of unit length and unit cross‑sectional area</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000024 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000024">
+        <obo:IAO_0000119>SciGlass 7.0</obo:IAO_0000119>
+        <rdfs:label xml:lang="en">specific electrical resistivity</rdfs:label>
+        <skos:definition xml:lang="en">Specific electrical resistivity is an electrical property that quantifies a material’s opposition to electric current, defined as the reciprocal of electrical conductivity, typically expressed in ohm·metres</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000025 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000025">
+        <obo:IAO_0000119>SciGlass 7.0</obo:IAO_0000119>
+        <rdfs:label xml:lang="en">specific volume</rdfs:label>
+        <skos:definition xml:lang="en">Specific volume is an intensive quality that expresses the volume occupied by unit mass of a material, defined as the reciprocal of density</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000026 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000026">
+        <obo:IAO_0000119>SciGlass 7.0</obo:IAO_0000119>
+        <rdfs:label xml:lang="en">stress-optic coefficient</rdfs:label>
+        <skos:altLabel xml:lang="en">Brewsters constant</skos:altLabel>
+        <skos:definition xml:lang="en">Stress‑optic coefficient is an optical property that quantifies the linear relationship between mechanical stress and induced birefringence in a material, typically expressed in Br (brewsters)</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000027 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000027">
+        <obo:IAO_0000119>SciGlass 7.0</obo:IAO_0000119>
+        <rdfs:label xml:lang="en">surface electrical conductivity</rdfs:label>
+        <skos:definition xml:lang="en">Surface electrical conductivity is an electrical property that quantifies the ability of a material’s surface layer to conduct electric current, often distinguished from bulk conductivity</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000028 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000028">
+        <rdfs:label xml:lang="en">quality control</rdfs:label>
+        <skos:definition xml:lang="en">A planned process that has the objective to check, monitor, and evaluate product or process characteristics in order to determine whether specified quality requirements are met.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000029 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000029">
+        <rdfs:label xml:lang="en">recycling</rdfs:label>
+        <skos:definition xml:lang="en">A planned process that has the objective to recover and reprocess waste materials for reuse as input material or for manufacture into new products.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000030 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000030">
+        <obo:IAO_0000119>https://en.wikipedia.org/wiki/Crystal_growth</obo:IAO_0000119>
+        <rdfs:label xml:lang="en">crystal growth</rdfs:label>
+        <skos:definition xml:lang="en">Crystal growth is a major stage of a crystallization process, and consists in the addition of new atoms, ions, or polymer strings into the characteristic arrangement of the crystalline lattice.[1][2] The growth typically follows an initial stage of either homogeneous or heterogeneous (surface catalyzed) nucleation, unless a seed crystal, purposely added to start the growth, was already present.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000031 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000031">
+        <obo:IAO_0000119>https://en.wikipedia.org/wiki/Nucleation</obo:IAO_0000119>
+        <rdfs:label xml:lang="en">nucleation</rdfs:label>
+        <skos:definition xml:lang="en">Nucleation is the first step in the formation of either a new thermodynamic phase or a new structure via self-assembly or self-organization. Nucleation is typically defined to be the process that determines how long an observer has to wait before the new phase or self-organized structure appears.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000032 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000032">
+        <rdfs:label xml:lang="en">cutting</rdfs:label>
+        <skos:definition xml:lang="en">A planned process that has the objective to reduce or eliminate the release of harmful substances from a source into the atmosphere.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000033 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000033">
+        <rdfs:label xml:lang="en">tempering</rdfs:label>
+        <skos:definition xml:lang="en">a heat-treatment process used to improve the toughness and reduce the brittleness of hardened metals, especially steel, by reheating them to a controlled temperature and then cooling them.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000034 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000034">
+        <rdfs:label xml:lang="en">Abrasion resistance testing process</rdfs:label>
+        <skos:definition xml:lang="en">An abrasion resistance testing process is a wear testing process that measures the resistance of a material to surface wear caused by abrasive action, typically by subjecting a specimen to a defined abrasive medium under controlled load and cycles, and quantifying the loss of mass, thickness, or optical clarity.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000035 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000035">
+        <rdfs:label xml:lang="en">Chemical durability analyzing process</rdfs:label>
+        <skos:definition xml:lang="en">A chemical durability analyzing process is a chemical property analyzing process that evaluates the resistance of a glass, ceramic, glass‑ceramic, or refractory material to chemical attack by exposing a specimen to a specified reagent (e.g., water, acid, alkali) under defined conditions (e.g., temperature, duration) and quantifying the degradation by mass loss, ion extraction, or surface alteration.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000036 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000036">
+        <rdfs:label xml:lang="en">Color analyzing process</rdfs:label>
+        <skos:definition xml:lang="en">A color analyzing process is an optical property analyzing process that quantifies the color of a material by measuring its spectral reflectance or transmittance under a specified illuminant and observer, and expressing the result in a standard color space (e.g., CIE L*a*b*, CIE XYZ).</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000037 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000037">
+        <rdfs:label xml:lang="en">Density analyzing process</rdfs:label>
+        <skos:definition xml:lang="en">A density analyzing process is an assay that determines the density (mass per unit volume) of a solid material by measuring the mass of a specimen and its volume, typically using buoyancy (Archimedes method), gas pycnometry, or dimensional measurement for regular shapes.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000038 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000038">
+        <rdfs:label xml:lang="en">Gas permeability analyzing process</rdfs:label>
+        <skos:definition xml:lang="en">A gas permeability analyzing process is a chemical property analyzing process that measures the rate of gas flow through a porous material under a defined pressure gradient, and calculates the permeability coefficient (e.g., in darcy or m²) according to Darcy’s law, typically using a permeameter.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000039 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000039">
+        <rdfs:label xml:lang="en">Gloss measurement analyzing process</rdfs:label>
+        <skos:definition xml:lang="en">A gloss measurement analyzing process is an optical property analyzing process that quantifies the specular reflectance (gloss) of a surface by directing a light beam at a specified angle (e.g., 20°, 60°, or 85°) onto the specimen, measuring the reflected luminous flux, and comparing it to a calibrated standard (e.g., a black glass reference).</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000040 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000040">
+        <rdfs:label xml:lang="en">Light transmission analyzing process</rdfs:label>
+        <skos:definition xml:lang="en">An optical property analyzing process is an assay that assesses the optical characteristics of materials, such as refractive index, absorption, transmission, reflectivity, and luminescence.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000041 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000041">
+        <rdfs:label xml:lang="en">Photocatalytic activity analyzing process</rdfs:label>
+        <skos:definition xml:lang="en">A photocatalytic activity analyzing process is a chemical property analyzing process that measures the ability of a material to accelerate a photochemical reaction upon light irradiation (typically UV or visible), by quantifying the degradation rate of a probe molecule (e.g., methylene blue, stearic acid) or the change in surface wettability under specified light intensity and wavelength conditions.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000042 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000042">
+        <rdfs:label xml:lang="en">Polariscopic analyzing process</rdfs:label>
+        <skos:definition xml:lang="en">A polariscopic analyzing process is an optical property analyzing process that measures the optical retardation (birefringence) in a transparent material by passing polarized light through the specimen and analyzing the resulting interference pattern, thereby determining the magnitude and distribution of residual stress.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000043 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000043">
+        <rdfs:label xml:lang="en">Porosity analyzing process</rdfs:label>
+        <skos:definition xml:lang="en">A porosity analyzing process is a structural property analyzing process that determines the void fraction (open porosity, closed porosity, or total porosity) in a porous material by measuring the pore volume relative to the total volume, typically using fluid displacement (e.g., water immersion, mercury intrusion) or gas expansion (e.g., gas pycnometry) methods.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000044 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000044">
+        <rdfs:label xml:lang="en">Refractive index analyzing process</rdfs:label>
+        <skos:definition xml:lang="en">A refractive index analyzing process is an optical property analyzing process that determines the refractive index of a transparent material by measuring the angle of refraction or the critical angle at the interface between the material and a reference medium, typically using a refractometer (e.g., Abbe, Pulfrich, or prism coupler).</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000045 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000045">
+        <rdfs:label xml:lang="en">Specific surface area analyzing process</rdfs:label>
+        <skos:definition xml:lang="en">A specific surface area analyzing process is a structural property analyzing process that determines the total surface area of a solid per unit mass (or per unit volume) by measuring the adsorption of a gas (e.g., nitrogen, krypton) at a known relative pressure and temperature, and calculating the surface area using a standard model such as the Brunauer‑Emmett‑Teller (BET) theory.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000046 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000046">
+        <rdfs:label xml:lang="en">Surface roughness testing process</rdfs:label>
+        <skos:definition xml:lang="en">A surface roughness testing process is a structural property analyzing process that measures the micro‑geometric irregularities of a material surface by tracing a stylus (contact profilometry) or using optical methods (e.g., laser scanning, white light interferometry), and calculates standard roughness parameters such as Ra, Rz, or Rq.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000047 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000047">
+        <rdfs:label xml:lang="en">Thermal diffusivity analyzing process</rdfs:label>
+        <skos:definition xml:lang="en">A thermal diffusivity analyzing process is a thermal property analyzing process that determines the rate at which heat diffuses through a material by applying a short heat pulse (e.g., laser or flash lamp) to one face of a specimen, measuring the temperature rise on the opposite face over time, and calculating the thermal diffusivity from the thermal response curve, typically using the laser flash method (LFA).</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000048 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000048">
+        <rdfs:label xml:lang="en">Thermal shock resistance analyzing process</rdfs:label>
+        <skos:definition xml:lang="en">A thermal shock resistance analyzing process is a mechanical property analyzing process that evaluates the ability of a material to withstand rapid temperature changes by subjecting a specimen to a defined thermal cycle (e.g., heating followed by quenching in a liquid medium), and assessing the resulting damage such as cracking, strength loss, or mass loss, often determining the critical temperature difference (ΔT) that causes failure.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000049 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000049">
+        <rdfs:label xml:lang="en">Water absorption analyzing process</rdfs:label>
+        <skos:definition xml:lang="en">A water absorption analyzing process is a structural property analyzing process that determines the water absorption of a porous material by measuring the mass increase of a dried specimen after immersion in water under defined conditions (e.g., boiling, vacuum saturation), and calculates the absorption as a percentage of the dry mass.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000050 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000050">
+        <obo:IAO_0000119>https://www.imce.eu/products/rfda-professional</obo:IAO_0000119>
+        <rdfs:label xml:lang="en">resonant frequency and damping analysis</rdfs:label>
+        <skos:definition xml:lang="en">Resonant Frequency and Damping Analysis (RFDA) professional system measures the resonant frequencies and internal friction or damping of samples and calculates the Youngs modulus, shear modulus, Poissons ratio of rectangular bars, cylindrical rods and discs according to the ASTM E1876-15 standard.  non-destructive test method.  measurement of the resonance frequency and its decay behaviour after a short mechanical impulse.  determination of elasticity and shear modulus, the lateral contraction number and damping.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000051 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000051">
+        <obo:IAO_0000119>https://en.wikipedia.org/wiki/Calorimetry</obo:IAO_0000119>
+        <rdfs:label xml:lang="en">calorimetry</rdfs:label>
+        <skos:definition xml:lang="en">Calorimetry is the science or act of measuring changes in state variables of a body for the purpose of deriving the heat transfer associated with changes of its state due, for example, to chemical reactions, physical changes, or phase transitions under specified constraints. Calorimetry is performed with a calorimeter.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000052 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000052">
+        <rdfs:label xml:lang="en">dilatometry</rdfs:label>
+        <skos:definition xml:lang="en">A planned process that has the objective to determine the dimensional change or thermal expansion of a material as a function of temperature under controlled conditions.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000053 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000053">
+        <rdfs:label xml:lang="en">beam bending viscometry</rdfs:label>
+        <skos:definition xml:lang="en">A planned viscometry process that has the objective to determine the viscosity of glass by measuring the rate of viscous bending of a loaded glass beam.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000054 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000054">
+        <rdfs:label xml:lang="en">parallel plate viscometry</rdfs:label>
+        <skos:definition xml:lang="en">A planned viscometry process that has the objective to determine the viscosity of glass by measuring the rate of change in thickness of a cylindrical specimen compressed between parallel plates.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000055 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000055">
+        <rdfs:label xml:lang="en">rotational viscometry</rdfs:label>
+        <skos:definition xml:lang="en">A planned viscometry process that has the objective to determine the viscosity of glass above the softening point by measuring spindle torque generated by differential rotation in molten glass.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/glass-ontology/GO_0000056 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GO_0000056">
+        <obo:IAO_0000119>SciGlass 7.0</obo:IAO_0000119>
+        <rdfs:label xml:lang="en">ion diffusion</rdfs:label>
+        <skos:definition xml:lang="en">Diffusion of ions inside the glass or into the glass bulk from the surface.</skos:definition>
+    </owl:Class>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29) https://github.com/owlcs/owlapi -->
+

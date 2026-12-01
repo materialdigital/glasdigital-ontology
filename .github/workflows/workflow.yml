@@ -13,7 +13,7 @@ jobs:
     if: github.ref_name == 'main'
     steps:
     ## First step: Checkout main from the repository
-    - uses: actions/checkout@v3
+    - uses: actions/checkout@v4
       with:
         path: deploy_main
     ## Second step: Use the get_ontoversion tool to get the current ontology version published in main
@@ -44,8 +44,7 @@ jobs:
            # mv public/v$ONTO_VERSION/doc/* public/v$ONTO_VERSION/
            # rm -r public/v$ONTO_VERSION/doc
            # cp public/v$ONTO_VERSION/index-en.html public/v$ONTO_VERSION/index.html
-           mv public/doc/* public/
-           rm -r public/doc
+           if [ -d public/doc ]; then mv public/doc/* public/ && rm -r public/doc; fi
            cp public/index-en.html public/index.html
            
     ## Fourth step: Publish HTML docs and ontology serializations to gh pages

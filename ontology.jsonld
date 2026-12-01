@@ -54542,7 +54542,7 @@
     "@value" : "Hand modelling of clay prior to firing (e.g. pottery, sculptures); modelling of wax or plasticine for casting patterns."
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000001",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000001",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "https://en.wikipedia.org/wiki/Abbe_number"
@@ -54567,7 +54567,7 @@
     "@value" : "Abbe number is an approximate measure of the materials dispersion (change of refractive index versus wavelength), with high values of V indicating low dispersion. It is named after Ernst Abbe (1840–1905), the German physicist who defined it.  Expressed by the Greek letter ν or by the English letter V. Designates reciprocal dispersive power as follows:  ν = (n_D - 1)/ (n_F - n_C)  [Standard definition (ASTM; C162-52)]  In Sciglass database, Abbes number at 20°C"
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000002",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000002",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -54583,7 +54583,7 @@
     "@value" : "An acoustic quality that inheres in a material by virtue of its capacity to absorb sound energy and attenuate a propagating sound wave"
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000003",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000003",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "SciGlass 7.0"
@@ -54604,7 +54604,7 @@
     "@value" : "The inverse of bulk modulus"
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000004",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000004",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "SciGlass 7.0"
@@ -54623,7 +54623,7 @@
     "@value" : "The minimal cooling rate of a substance initially existing in a liquid state which ensures obtaining this substance in a glassy state without visible signs of crystallization. The higher the tendency of the substance to crystallize, the higher its critical cooling rate"
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000005",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000005",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "SciGlass 7.0"
@@ -54642,7 +54642,7 @@
     "@value" : "The temperature at which the length of a sample in a dilatometer, with considerable external force applied to the sample in the course of heating at constant rate, reaches a maximal value and begins to decrease with further increases in temperature. The appearance of the maximum on the dilatometric curve is connected with the parallel influence of sample dilatation with increasing temperature and sample deformation due to the viscous flow. The position of the maximum can correspond approximately to a certain viscosity of the studied glass. Usually this viscosity is assumed to be equal to 10^11 P. However this value depends a great deal on the external load applied to the sample (the greater the load the higher corresponding viscosity), on the area of sample section (the greater the area the lower viscosity), on the value of TEC for the studied substance in its liquid state (the higher TEC the lower viscosity), on the rate of heating and on the previous thermal history of the sample (the higher the heating rate the lower viscosity; the lower the fictive temperature of the substance the lower viscosity). Thus the actual viscosity values at dilatometric softening temperatures could differ from the value stated above as greatly as one order of magnitude.  See also deformation point.  unit = °C, symbol = Mg"
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000006",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000006",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "https://en.wikipedia.org/wiki/Elastic_modulus"
@@ -54670,7 +54670,7 @@
     "@value" : "a mechanical property that quantifies the linear relationship between stress and strain in a material, typically expressed as a component of the stiffness tensor or compliance tensor"
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000007",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000007",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "SciGlass 7.0"
@@ -54689,7 +54689,7 @@
     "@value" : "a temperature that characterises the structural state of a glass, defined as the temperature at which the glass would be in equilibrium with the supercooled liquid if it were cooled infinitely slowly"
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000008",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000008",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -54707,7 +54707,7 @@
     "@value" : "an intensive quality of a glass portion of matter that describes the uniformity of chemical composition and structural features (e.g., absence of cords, striae, or bubbles) throughout its volume"
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000009",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000009",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "SciGlass 7.0"
@@ -54728,7 +54728,7 @@
     "@value" : "Characteristic of the loss of energy of sinusoidal vibrations in a substance due to its inelastic deformations. It is equal to 2*pi*tanδ, where tanδ is the loss tangent (see quality factor)"
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000010",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000010",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "SciGlass 7.0"
@@ -54747,7 +54747,7 @@
     "@value" : "Liquidus temperature is a state of matter boundary realised by the transition from a mixture of solid crystals and liquid to a completely liquid state upon heating, or the inverse upon cooling, in a multi‑component system"
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000011",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000011",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "SciGlass 7.0"
@@ -54768,7 +54768,7 @@
     "@value" : "Loss angle is a mechanical property that quantifies the phase lag between applied stress and resulting strain in a viscoelastic material under cyclic loading, expressed as the angle δ where tan δ equals the ratio of loss modulus to storage modulus"
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000012",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000012",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "SciGlass 7.0"
@@ -54787,7 +54787,7 @@
     "@value" : "crystal growth rate is a process attribute that specifies the linear growth velocity of crystals during a crystallisation process, typically expressed in micrometres per second, occurring at a characteristic temperature"
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000013",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000013",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "SciGlass 7.0"
@@ -54808,21 +54808,21 @@
     "@value" : "Microhardness is a hardness measured under low indentation loads (typically 1‑1000 gf) using a diamond indenter, where the indentation size is measured microscopically"
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000014",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000014",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "Knoop hardness"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000013"
+    "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000013"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
     "@value" : "Knoop hardness is a microhardness value obtained with a rhombic‑based diamond pyramid indenter under a specified load, expressed as the ratio of load to the projected indentation area ;"
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000015",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000015",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "https://en.wikipedia.org/wiki/Molar_attenuation_coefficient"
@@ -54850,7 +54850,7 @@
     "@value" : "Molar extinction coefficient is an optical property that quantifies the absorbance of light per unit concentration and path length for a given substance at a specified wavelength, typically expressed in L·mol⁻¹·cm⁻¹"
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000016",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000016",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "SciGlass 7.0"
@@ -54871,7 +54871,7 @@
     "@value" : "Molar mass is an intensive quality of a pure substance that expresses the mass per amount of substance, typically in grams per mole"
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000017",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000017",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "SciGlass 7.0"
@@ -54888,7 +54888,7 @@
     "@value" : "Molar volume is an intensive quality of a pure substance that expresses the volume occupied by one mole of the substance under specified conditions"
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000018",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000018",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "SciGlass 7.0"
@@ -54907,7 +54907,7 @@
     "@value" : "Nucleation rate is a process attribute that quantifies the number of stable nuclei formed per unit volume per unit time during a phase transformation or crystallisation process ;"
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000019",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000019",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "https://en.wikipedia.org/wiki/Absorbance"
@@ -54930,7 +54930,7 @@
     "@value" : "Absorbance is an optical property that quantifies the attenuation of light passing through a material, defined as the base‑10 logarithm of the ratio of incident to transmitted radiant power ;"
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000020",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000020",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -54948,7 +54948,7 @@
     "@value" : "Mean dispersion is an optical property that quantifies the difference in refractive index between the blue (F, 486.1 nm) and red (C, 656.3 nm) spectral lines, used to characterise chromatic dispersion in optical materials"
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000021",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000021",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "https://en.wikipedia.org/wiki/Q_factor"
@@ -54967,7 +54967,7 @@
     "@value" : "Quality factor is a mechanical property that quantifies the damping of a material or resonator, defined as the reciprocal of the loss tangent (Q = 1/tan δ), where higher Q indicates lower energy dissipation"
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000022",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000022",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "SciGlass 7.0"
@@ -54986,7 +54986,7 @@
     "@value" : "Relaxation time is a material property that quantifies the characteristic time for a material to respond to a stimulus, defined as the time required for a property (e.g., stress or polarisation) to decay to 1/e of its initial value under constant conditions"
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000023",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000023",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -55004,7 +55004,7 @@
     "@value" : "Electrical resistivity is the resistance of a material of unit length and unit cross‑sectional area"
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000024",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000024",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "SciGlass 7.0"
@@ -55025,7 +55025,7 @@
     "@value" : "Specific electrical resistivity is an electrical property that quantifies a material’s opposition to electric current, defined as the reciprocal of electrical conductivity, typically expressed in ohm·metres"
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000025",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000025",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "SciGlass 7.0"
@@ -55046,7 +55046,7 @@
     "@value" : "Specific volume is an intensive quality that expresses the volume occupied by unit mass of a material, defined as the reciprocal of density"
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000026",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000026",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "SciGlass 7.0"
@@ -55071,7 +55071,7 @@
     "@value" : "Stress‑optic coefficient is an optical property that quantifies the linear relationship between mechanical stress and induced birefringence in a material, typically expressed in Br (brewsters)"
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000027",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000027",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "SciGlass 7.0"
@@ -55088,7 +55088,7 @@
     "@value" : "Surface electrical conductivity is an electrical property that quantifies the ability of a material’s surface layer to conduct electric current, often distinguished from bulk conductivity"
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000028",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000028",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -55102,7 +55102,7 @@
     "@value" : "A planned process that has the objective to check, monitor, and evaluate product or process characteristics in order to determine whether specified quality requirements are met."
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000029",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000029",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -55118,7 +55118,7 @@
     "@value" : "A planned process that has the objective to recover and reprocess waste materials for reuse as input material or for manufacture into new products."
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000030",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000030",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "https://en.wikipedia.org/wiki/Crystal_growth"
@@ -55137,7 +55137,7 @@
     "@value" : "Crystal growth is a major stage of a crystallization process, and consists in the addition of new atoms, ions, or polymer strings into the characteristic arrangement of the crystalline lattice.[1][2] The growth typically follows an initial stage of either homogeneous or heterogeneous (surface catalyzed) nucleation, unless a seed crystal, purposely added to start the growth, was already present."
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000031",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000031",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "https://en.wikipedia.org/wiki/Nucleation"
@@ -55156,7 +55156,7 @@
     "@value" : "Nucleation is the first step in the formation of either a new thermodynamic phase or a new structure via self-assembly or self-organization. Nucleation is typically defined to be the process that determines how long an observer has to wait before the new phase or self-organized structure appears."
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000032",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000032",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -55170,7 +55170,7 @@
     "@value" : "A planned process that has the objective to reduce or eliminate the release of harmful substances from a source into the atmosphere."
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000033",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000033",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -55186,7 +55186,7 @@
     "@value" : "a heat-treatment process used to improve the toughness and reduce the brittleness of hardened metals, especially steel, by reheating them to a controlled temperature and then cooling them."
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000034",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000034",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -55202,7 +55202,7 @@
     "@value" : "An abrasion resistance testing process is a wear testing process that measures the resistance of a material to surface wear caused by abrasive action, typically by subjecting a specimen to a defined abrasive medium under controlled load and cycles, and quantifying the loss of mass, thickness, or optical clarity."
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000035",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000035",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -55218,7 +55218,7 @@
     "@value" : "A chemical durability analyzing process is a chemical property analyzing process that evaluates the resistance of a glass, ceramic, glass‑ceramic, or refractory material to chemical attack by exposing a specimen to a specified reagent (e.g., water, acid, alkali) under defined conditions (e.g., temperature, duration) and quantifying the degradation by mass loss, ion extraction, or surface alteration."
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000036",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000036",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -55232,7 +55232,7 @@
     "@value" : "A color analyzing process is an optical property analyzing process that quantifies the color of a material by measuring its spectral reflectance or transmittance under a specified illuminant and observer, and expressing the result in a standard color space (e.g., CIE L*a*b*, CIE XYZ)."
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000037",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000037",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -55250,7 +55250,7 @@
     "@value" : "A density analyzing process is an assay that determines the density (mass per unit volume) of a solid material by measuring the mass of a specimen and its volume, typically using buoyancy (Archimedes method), gas pycnometry, or dimensional measurement for regular shapes."
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000038",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000038",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -55268,7 +55268,7 @@
     "@value" : "A gas permeability analyzing process is a chemical property analyzing process that measures the rate of gas flow through a porous material under a defined pressure gradient, and calculates the permeability coefficient (e.g., in darcy or m²) according to Darcy’s law, typically using a permeameter."
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000039",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000039",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -55284,7 +55284,7 @@
     "@value" : "A gloss measurement analyzing process is an optical property analyzing process that quantifies the specular reflectance (gloss) of a surface by directing a light beam at a specified angle (e.g., 20°, 60°, or 85°) onto the specimen, measuring the reflected luminous flux, and comparing it to a calibrated standard (e.g., a black glass reference)."
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000040",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000040",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -55300,7 +55300,7 @@
     "@value" : "An optical property analyzing process is an assay that assesses the optical characteristics of materials, such as refractive index, absorption, transmission, reflectivity, and luminescence."
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000041",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000041",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -55316,7 +55316,7 @@
     "@value" : "A photocatalytic activity analyzing process is a chemical property analyzing process that measures the ability of a material to accelerate a photochemical reaction upon light irradiation (typically UV or visible), by quantifying the degradation rate of a probe molecule (e.g., methylene blue, stearic acid) or the change in surface wettability under specified light intensity and wavelength conditions."
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000042",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000042",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -55332,7 +55332,7 @@
     "@value" : "A polariscopic analyzing process is an optical property analyzing process that measures the optical retardation (birefringence) in a transparent material by passing polarized light through the specimen and analyzing the resulting interference pattern, thereby determining the magnitude and distribution of residual stress."
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000043",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000043",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -55348,7 +55348,7 @@
     "@value" : "A porosity analyzing process is a structural property analyzing process that determines the void fraction (open porosity, closed porosity, or total porosity) in a porous material by measuring the pore volume relative to the total volume, typically using fluid displacement (e.g., water immersion, mercury intrusion) or gas expansion (e.g., gas pycnometry) methods."
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000044",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000044",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -55364,7 +55364,7 @@
     "@value" : "A refractive index analyzing process is an optical property analyzing process that determines the refractive index of a transparent material by measuring the angle of refraction or the critical angle at the interface between the material and a reference medium, typically using a refractometer (e.g., Abbe, Pulfrich, or prism coupler)."
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000045",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000045",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -55380,7 +55380,7 @@
     "@value" : "A specific surface area analyzing process is a structural property analyzing process that determines the total surface area of a solid per unit mass (or per unit volume) by measuring the adsorption of a gas (e.g., nitrogen, krypton) at a known relative pressure and temperature, and calculating the surface area using a standard model such as the Brunauer‑Emmett‑Teller (BET) theory."
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000046",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000046",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -55398,7 +55398,7 @@
     "@value" : "A surface roughness testing process is a structural property analyzing process that measures the micro‑geometric irregularities of a material surface by tracing a stylus (contact profilometry) or using optical methods (e.g., laser scanning, white light interferometry), and calculates standard roughness parameters such as Ra, Rz, or Rq."
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000047",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000047",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -55414,7 +55414,7 @@
     "@value" : "A thermal diffusivity analyzing process is a thermal property analyzing process that determines the rate at which heat diffuses through a material by applying a short heat pulse (e.g., laser or flash lamp) to one face of a specimen, measuring the temperature rise on the opposite face over time, and calculating the thermal diffusivity from the thermal response curve, typically using the laser flash method (LFA)."
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000048",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000048",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -55430,7 +55430,7 @@
     "@value" : "A thermal shock resistance analyzing process is a mechanical property analyzing process that evaluates the ability of a material to withstand rapid temperature changes by subjecting a specimen to a defined thermal cycle (e.g., heating followed by quenching in a liquid medium), and assessing the resulting damage such as cracking, strength loss, or mass loss, often determining the critical temperature difference (ΔT) that causes failure."
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000049",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000049",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -55446,7 +55446,7 @@
     "@value" : "A water absorption analyzing process is a structural property analyzing process that determines the water absorption of a porous material by measuring the mass increase of a dried specimen after immersion in water under defined conditions (e.g., boiling, vacuum saturation), and calculates the absorption as a percentage of the dry mass."
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000050",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000050",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "https://www.imce.eu/products/rfda-professional"
@@ -55465,7 +55465,7 @@
     "@value" : "Resonant Frequency and Damping Analysis (RFDA) professional system measures the resonant frequencies and internal friction or damping of samples and calculates the Youngs modulus, shear modulus, Poissons ratio of rectangular bars, cylindrical rods and discs according to the ASTM E1876-15 standard.  non-destructive test method.  measurement of the resonance frequency and its decay behaviour after a short mechanical impulse.  determination of elasticity and shear modulus, the lateral contraction number and damping."
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000051",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000051",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "https://en.wikipedia.org/wiki/Calorimetry"
@@ -55482,7 +55482,7 @@
     "@value" : "Calorimetry is the science or act of measuring changes in state variables of a body for the purpose of deriving the heat transfer associated with changes of its state due, for example, to chemical reactions, physical changes, or phase transitions under specified constraints. Calorimetry is performed with a calorimeter."
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000052",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000052",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -55498,7 +55498,7 @@
     "@value" : "A planned process that has the objective to determine the dimensional change or thermal expansion of a material as a function of temperature under controlled conditions."
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000053",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000053",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -55516,7 +55516,7 @@
     "@value" : "A planned viscometry process that has the objective to determine the viscosity of glass by measuring the rate of viscous bending of a loaded glass beam."
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000054",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000054",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -55534,7 +55534,7 @@
     "@value" : "A planned viscometry process that has the objective to determine the viscosity of glass by measuring the rate of change in thickness of a cylindrical specimen compressed between parallel plates."
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000055",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000055",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -55550,7 +55550,7 @@
     "@value" : "A planned viscometry process that has the objective to determine the viscosity of glass above the softening point by measuring spindle torque generated by differential rotation in molten glass."
   } ]
 }, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/GO_0000056",
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000056",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "SciGlass 7.0"
@@ -55596,10 +55596,10 @@
     "@value" : "The Glass Ontology was originally developed in the GlasDigital project to provide an ontology-based digital infrastructure for data-driven glass development. It represents glass-related terminology, material properties, process parameters, manufacturing steps, analysis procedures, and SciGlass-derived data in a semantic and interoperable form.\n\nWithin the GlasAgent project, the ontology is being extended to cover the full digital representation of glass development, including relevant DIN and ISO standards, raw materials, industrial glass manufacturing processes, analytical and testing methods, computer simulation workflows, recycling processes, and the life cycle of prototypical glass products.\n\nA practical use case of the ontology is its integration with the SciGlass Next platform and semantic data infrastructure, enabling structured search, data harmonization, metadata representation, and future connection to software-agent-based workflows for glass design and optimization.\n\nThe ontology is based on PMD Core Ontology concepts and is intended to remain aligned with future PMDco developments."
   } ],
   "http://www.w3.org/2002/07/owl#versionIRI" : [ {
-    "@id" : "https://w3id.org/pmd/glasso/releases/2026-11-30/glasso.ttl"
+    "@id" : "https://w3id.org/pmd/glasso/releases/2026-12-01/glasso.ttl"
   } ],
   "http://www.w3.org/2002/07/owl#versionInfo" : [ {
-    "@value" : "2026-11-30"
+    "@value" : "2026-12-01"
   } ]
 }, {
   "@id" : "urn:swrl:var#d",

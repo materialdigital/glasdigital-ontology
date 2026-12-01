@@ -1,5 +1,5 @@
 <https://w3id.org/pmd/glasso.ttl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
-<https://w3id.org/pmd/glasso.ttl> <http://www.w3.org/2002/07/owl#versionIRI> <https://w3id.org/pmd/glasso/releases/2026-11-30/glasso.ttl> .
+<https://w3id.org/pmd/glasso.ttl> <http://www.w3.org/2002/07/owl#versionIRI> <https://w3id.org/pmd/glasso/releases/2026-12-01/glasso.ttl> .
 <https://w3id.org/pmd/glasso.ttl> <http://purl.obolibrary.org/obo/IAO_0000116> "The initial terminology and definitions were derived mainly from the SciGlass database(https://github.com/epam/SciGlass), the GlasDigital project,  Bundesanstalt für Materialforschung und -prüfung (BAM) robotic melting and analysis workflows, and Platform MaterialDigital (PMD) Core Ontology concepts.\n\nIn the GlasAgent extension, additional terminology and relations are being curated from relevant DIN and ISO standards, accredited testing procedures, industrial glass manufacturing workflows, simulation methods, recycling processes, and SciGlass Next use cases. The ontology will be continuously updated through a curation process, including the addition of new concepts, refinement of existing definitions, removal of obsolete concepts, and alignment with future PMDco versions.\n\nPotential future alignments include QUDT for units and ChEBI or related chemical ontologies for the representation of chemical species and glass compositions." .
 <https://w3id.org/pmd/glasso.ttl> <http://purl.org/dc/terms/creator> "Azin Mazloom Jalali (https://orcid.org/0000-0003-4015-8905)" .
 <https://w3id.org/pmd/glasso.ttl> <http://purl.org/dc/terms/creator> "Hossein Beygi Nasrabadi (https://orcid.org/0000-0002-3092-0532)" .
@@ -9,7 +9,7 @@
 <https://w3id.org/pmd/glasso.ttl> <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by/4.0/> .
 <https://w3id.org/pmd/glasso.ttl> <http://purl.org/dc/terms/title> "Glass Ontology" .
 <https://w3id.org/pmd/glasso.ttl> <http://www.w3.org/2000/01/rdf-schema#comment> "The Glass Ontology was originally developed in the GlasDigital project to provide an ontology-based digital infrastructure for data-driven glass development. It represents glass-related terminology, material properties, process parameters, manufacturing steps, analysis procedures, and SciGlass-derived data in a semantic and interoperable form.\n\nWithin the GlasAgent project, the ontology is being extended to cover the full digital representation of glass development, including relevant DIN and ISO standards, raw materials, industrial glass manufacturing processes, analytical and testing methods, computer simulation workflows, recycling processes, and the life cycle of prototypical glass products.\n\nA practical use case of the ontology is its integration with the SciGlass Next platform and semantic data infrastructure, enabling structured search, data harmonization, metadata representation, and future connection to software-agent-based workflows for glass design and optimization.\n\nThe ontology is based on PMD Core Ontology concepts and is intended to remain aligned with future PMDco developments." .
-<https://w3id.org/pmd/glasso.ttl> <http://www.w3.org/2002/07/owl#versionInfo> "2026-11-30" .
+<https://w3id.org/pmd/glasso.ttl> <http://www.w3.org/2002/07/owl#versionInfo> "2026-12-01" .
 # 
 # 
 # #################################################################
@@ -22300,347 +22300,347 @@ _:genid2730 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org
 <https://w3id.org/pmd/co/PMD_0200008> <http://www.w3.org/2004/02/skos/core#definition> "Ein Urformverfahren, bei dem eine mit Hand und einfachen Werkzeugen formbare plastische Masse (z. B. Ton, Wachs, Plastilin oder Gipspaste) direkt zur gewünschten Geometrie modelliert und anschließend durch Trocknen, Brennen oder Aushärten zu einem festen Körper verfestigt wird."@de .
 <https://w3id.org/pmd/co/PMD_0200008> <http://www.w3.org/2004/02/skos/core#example> "Hand modelling of clay prior to firing (e.g. pottery, sculptures); modelling of wax or plasticine for casting patterns."@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000001
-<https://w3id.org/pmd/glass-ontology/GO_0000001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000877> .
-<https://w3id.org/pmd/glass-ontology/GO_0000001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0023004> .
-<https://w3id.org/pmd/glass-ontology/GO_0000001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2734 .
+# https://w3id.org/pmd/glass-ontology/glasso_0000001
+<https://w3id.org/pmd/glass-ontology/glasso_0000001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000877> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0023004> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2734 .
 _:genid2734 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/pmd/co/PMD_0000001> .
 _:genid2734 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/RO_0000052> .
 _:genid2734 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000001> <http://purl.obolibrary.org/obo/IAO_0000119> "https://en.wikipedia.org/wiki/Abbe_number" .
-<https://w3id.org/pmd/glass-ontology/GO_0000001> <http://www.w3.org/2000/01/rdf-schema#label> "Abbe number"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000001> <http://www.w3.org/2004/02/skos/core#altLabel> "Vd-number"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000001> <http://www.w3.org/2004/02/skos/core#definition> "Abbe number is an approximate measure of the materials dispersion (change of refractive index versus wavelength), with high values of V indicating low dispersion. It is named after Ernst Abbe (1840–1905), the German physicist who defined it.  Expressed by the Greek letter ν or by the English letter V. Designates reciprocal dispersive power as follows:  ν = (n_D - 1)/ (n_F - n_C)  [Standard definition (ASTM; C162-52)]  In Sciglass database, Abbes number at 20°C"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000001> <http://purl.obolibrary.org/obo/IAO_0000119> "https://en.wikipedia.org/wiki/Abbe_number" .
+<https://w3id.org/pmd/glass-ontology/glasso_0000001> <http://www.w3.org/2000/01/rdf-schema#label> "Abbe number"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000001> <http://www.w3.org/2004/02/skos/core#altLabel> "Vd-number"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000001> <http://www.w3.org/2004/02/skos/core#definition> "Abbe number is an approximate measure of the materials dispersion (change of refractive index versus wavelength), with high values of V indicating low dispersion. It is named after Ernst Abbe (1840–1905), the German physicist who defined it.  Expressed by the Greek letter ν or by the English letter V. Designates reciprocal dispersive power as follows:  ν = (n_D - 1)/ (n_F - n_C)  [Standard definition (ASTM; C162-52)]  In Sciglass database, Abbes number at 20°C"@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000002
-<https://w3id.org/pmd/glass-ontology/GO_0000002> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000506> .
-<https://w3id.org/pmd/glass-ontology/GO_0000002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2735 .
+# https://w3id.org/pmd/glass-ontology/glasso_0000002
+<https://w3id.org/pmd/glass-ontology/glasso_0000002> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000506> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2735 .
 _:genid2735 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://purl.obolibrary.org/obo/BFO_0000040> .
 _:genid2735 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/RO_0000052> .
 _:genid2735 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000002> <http://www.w3.org/2000/01/rdf-schema#label> "sound absorption"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000002> <http://www.w3.org/2004/02/skos/core#definition> "An acoustic quality that inheres in a material by virtue of its capacity to absorb sound energy and attenuate a propagating sound wave"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000002> <http://www.w3.org/2000/01/rdf-schema#label> "sound absorption"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000002> <http://www.w3.org/2004/02/skos/core#definition> "An acoustic quality that inheres in a material by virtue of its capacity to absorb sound energy and attenuate a propagating sound wave"@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000003
-<https://w3id.org/pmd/glass-ontology/GO_0000003> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0020311> .
-<https://w3id.org/pmd/glass-ontology/GO_0000003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0023004> .
-<https://w3id.org/pmd/glass-ontology/GO_0000003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2736 .
+# https://w3id.org/pmd/glass-ontology/glasso_0000003
+<https://w3id.org/pmd/glass-ontology/glasso_0000003> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0020311> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0023004> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2736 .
 _:genid2736 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/pmd/co/PMD_0000001> .
 _:genid2736 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/RO_0000052> .
 _:genid2736 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000003> <http://purl.obolibrary.org/obo/IAO_0000119> "SciGlass 7.0" .
-<https://w3id.org/pmd/glass-ontology/GO_0000003> <http://www.w3.org/2000/01/rdf-schema#label> "compressibility"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000003> <http://www.w3.org/2004/02/skos/core#definition> "The inverse of bulk modulus"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000003> <http://purl.obolibrary.org/obo/IAO_0000119> "SciGlass 7.0" .
+<https://w3id.org/pmd/glass-ontology/glasso_0000003> <http://www.w3.org/2000/01/rdf-schema#label> "compressibility"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000003> <http://www.w3.org/2004/02/skos/core#definition> "The inverse of bulk modulus"@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000004
-<https://w3id.org/pmd/glass-ontology/GO_0000004> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0060009> .
-<https://w3id.org/pmd/glass-ontology/GO_0000004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2737 .
+# https://w3id.org/pmd/glass-ontology/glasso_0000004
+<https://w3id.org/pmd/glass-ontology/glasso_0000004> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0060009> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2737 .
 _:genid2737 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/pmd/co/PMD_0025022> .
 _:genid2737 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/IAO_0000136> .
 _:genid2737 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000004> <http://purl.obolibrary.org/obo/IAO_0000119> "SciGlass 7.0" .
-<https://w3id.org/pmd/glass-ontology/GO_0000004> <http://www.w3.org/2000/01/rdf-schema#label> "critical cooling rate"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000004> <http://www.w3.org/2004/02/skos/core#definition> "The minimal cooling rate of a substance initially existing in a liquid state which ensures obtaining this substance in a glassy state without visible signs of crystallization. The higher the tendency of the substance to crystallize, the higher its critical cooling rate"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000004> <http://purl.obolibrary.org/obo/IAO_0000119> "SciGlass 7.0" .
+<https://w3id.org/pmd/glass-ontology/glasso_0000004> <http://www.w3.org/2000/01/rdf-schema#label> "critical cooling rate"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000004> <http://www.w3.org/2004/02/skos/core#definition> "The minimal cooling rate of a substance initially existing in a liquid state which ensures obtaining this substance in a glassy state without visible signs of crystallization. The higher the tendency of the substance to crystallize, the higher its critical cooling rate"@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000005
-<https://w3id.org/pmd/glass-ontology/GO_0000005> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000967> .
-<https://w3id.org/pmd/glass-ontology/GO_0000005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2738 .
+# https://w3id.org/pmd/glass-ontology/glasso_0000005
+<https://w3id.org/pmd/glass-ontology/glasso_0000005> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000967> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2738 .
 _:genid2738 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/pmd/co/PMD_0000661> .
 _:genid2738 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/RO_0000052> .
 _:genid2738 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000005> <http://purl.obolibrary.org/obo/IAO_0000119> "SciGlass 7.0" .
-<https://w3id.org/pmd/glass-ontology/GO_0000005> <http://www.w3.org/2000/01/rdf-schema#label> "dilatometric softening temperature"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000005> <http://www.w3.org/2004/02/skos/core#definition> "The temperature at which the length of a sample in a dilatometer, with considerable external force applied to the sample in the course of heating at constant rate, reaches a maximal value and begins to decrease with further increases in temperature. The appearance of the maximum on the dilatometric curve is connected with the parallel influence of sample dilatation with increasing temperature and sample deformation due to the viscous flow. The position of the maximum can correspond approximately to a certain viscosity of the studied glass. Usually this viscosity is assumed to be equal to 10^11 P. However this value depends a great deal on the external load applied to the sample (the greater the load the higher corresponding viscosity), on the area of sample section (the greater the area the lower viscosity), on the value of TEC for the studied substance in its liquid state (the higher TEC the lower viscosity), on the rate of heating and on the previous thermal history of the sample (the higher the heating rate the lower viscosity; the lower the fictive temperature of the substance the lower viscosity). Thus the actual viscosity values at dilatometric softening temperatures could differ from the value stated above as greatly as one order of magnitude.  See also deformation point.  unit = °C, symbol = Mg"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000005> <http://purl.obolibrary.org/obo/IAO_0000119> "SciGlass 7.0" .
+<https://w3id.org/pmd/glass-ontology/glasso_0000005> <http://www.w3.org/2000/01/rdf-schema#label> "dilatometric softening temperature"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000005> <http://www.w3.org/2004/02/skos/core#definition> "The temperature at which the length of a sample in a dilatometer, with considerable external force applied to the sample in the course of heating at constant rate, reaches a maximal value and begins to decrease with further increases in temperature. The appearance of the maximum on the dilatometric curve is connected with the parallel influence of sample dilatation with increasing temperature and sample deformation due to the viscous flow. The position of the maximum can correspond approximately to a certain viscosity of the studied glass. Usually this viscosity is assumed to be equal to 10^11 P. However this value depends a great deal on the external load applied to the sample (the greater the load the higher corresponding viscosity), on the area of sample section (the greater the area the lower viscosity), on the value of TEC for the studied substance in its liquid state (the higher TEC the lower viscosity), on the rate of heating and on the previous thermal history of the sample (the higher the heating rate the lower viscosity; the lower the fictive temperature of the substance the lower viscosity). Thus the actual viscosity values at dilatometric softening temperatures could differ from the value stated above as greatly as one order of magnitude.  See also deformation point.  unit = °C, symbol = Mg"@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000006
-<https://w3id.org/pmd/glass-ontology/GO_0000006> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0020311> .
-<https://w3id.org/pmd/glass-ontology/GO_0000006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0023004> .
-<https://w3id.org/pmd/glass-ontology/GO_0000006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2739 .
+# https://w3id.org/pmd/glass-ontology/glasso_0000006
+<https://w3id.org/pmd/glass-ontology/glasso_0000006> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0020311> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0023004> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2739 .
 _:genid2739 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/pmd/co/PMD_0000001> .
 _:genid2739 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/RO_0000052> .
 _:genid2739 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000006> <http://purl.obolibrary.org/obo/IAO_0000119> "https://en.wikipedia.org/wiki/Elastic_modulus" .
-<https://w3id.org/pmd/glass-ontology/GO_0000006> <http://www.w3.org/2000/01/rdf-schema#label> "elastic constant"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000006> <http://www.w3.org/2004/02/skos/core#altLabel> "elastic modulus"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000006> <http://www.w3.org/2004/02/skos/core#altLabel> "modulus of elasticity"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000006> <http://www.w3.org/2004/02/skos/core#definition> "a mechanical property that quantifies the linear relationship between stress and strain in a material, typically expressed as a component of the stiffness tensor or compliance tensor"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000006> <http://purl.obolibrary.org/obo/IAO_0000119> "https://en.wikipedia.org/wiki/Elastic_modulus" .
+<https://w3id.org/pmd/glass-ontology/glasso_0000006> <http://www.w3.org/2000/01/rdf-schema#label> "elastic constant"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000006> <http://www.w3.org/2004/02/skos/core#altLabel> "elastic modulus"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000006> <http://www.w3.org/2004/02/skos/core#altLabel> "modulus of elasticity"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000006> <http://www.w3.org/2004/02/skos/core#definition> "a mechanical property that quantifies the linear relationship between stress and strain in a material, typically expressed as a component of the stiffness tensor or compliance tensor"@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000007
-<https://w3id.org/pmd/glass-ontology/GO_0000007> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000967> .
-<https://w3id.org/pmd/glass-ontology/GO_0000007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2740 .
+# https://w3id.org/pmd/glass-ontology/glasso_0000007
+<https://w3id.org/pmd/glass-ontology/glasso_0000007> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000967> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2740 .
 _:genid2740 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/pmd/co/PMD_0000661> .
 _:genid2740 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/RO_0000052> .
 _:genid2740 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000007> <http://purl.obolibrary.org/obo/IAO_0000119> "SciGlass 7.0" .
-<https://w3id.org/pmd/glass-ontology/GO_0000007> <http://www.w3.org/2000/01/rdf-schema#label> "fictive temperature"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000007> <http://www.w3.org/2004/02/skos/core#definition> "a temperature that characterises the structural state of a glass, defined as the temperature at which the glass would be in equilibrium with the supercooled liquid if it were cooled infinitely slowly"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000007> <http://purl.obolibrary.org/obo/IAO_0000119> "SciGlass 7.0" .
+<https://w3id.org/pmd/glass-ontology/glasso_0000007> <http://www.w3.org/2000/01/rdf-schema#label> "fictive temperature"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000007> <http://www.w3.org/2004/02/skos/core#definition> "a temperature that characterises the structural state of a glass, defined as the temperature at which the glass would be in equilibrium with the supercooled liquid if it were cooled infinitely slowly"@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000008
-<https://w3id.org/pmd/glass-ontology/GO_0000008> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0020318> .
-<https://w3id.org/pmd/glass-ontology/GO_0000008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0023004> .
-<https://w3id.org/pmd/glass-ontology/GO_0000008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2741 .
+# https://w3id.org/pmd/glass-ontology/glasso_0000008
+<https://w3id.org/pmd/glass-ontology/glasso_0000008> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0020318> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0023004> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2741 .
 _:genid2741 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/pmd/co/PMD_0000661> .
 _:genid2741 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/RO_0000052> .
 _:genid2741 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000008> <http://www.w3.org/2000/01/rdf-schema#label> "glass homogeneity"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000008> <http://www.w3.org/2004/02/skos/core#definition> "an intensive quality of a glass portion of matter that describes the uniformity of chemical composition and structural features (e.g., absence of cords, striae, or bubbles) throughout its volume"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000008> <http://www.w3.org/2000/01/rdf-schema#label> "glass homogeneity"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000008> <http://www.w3.org/2004/02/skos/core#definition> "an intensive quality of a glass portion of matter that describes the uniformity of chemical composition and structural features (e.g., absence of cords, striae, or bubbles) throughout its volume"@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000009
-<https://w3id.org/pmd/glass-ontology/GO_0000009> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0020311> .
-<https://w3id.org/pmd/glass-ontology/GO_0000009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0023004> .
-<https://w3id.org/pmd/glass-ontology/GO_0000009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2742 .
+# https://w3id.org/pmd/glass-ontology/glasso_0000009
+<https://w3id.org/pmd/glass-ontology/glasso_0000009> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0020311> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0023004> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2742 .
 _:genid2742 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/pmd/co/PMD_0000001> .
 _:genid2742 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/RO_0000052> .
 _:genid2742 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000009> <http://purl.obolibrary.org/obo/IAO_0000119> "SciGlass 7.0" .
-<https://w3id.org/pmd/glass-ontology/GO_0000009> <http://www.w3.org/2000/01/rdf-schema#label> "Internal friction"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000009> <http://www.w3.org/2004/02/skos/core#definition> "Characteristic of the loss of energy of sinusoidal vibrations in a substance due to its inelastic deformations. It is equal to 2*pi*tanδ, where tanδ is the loss tangent (see quality factor)"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000009> <http://purl.obolibrary.org/obo/IAO_0000119> "SciGlass 7.0" .
+<https://w3id.org/pmd/glass-ontology/glasso_0000009> <http://www.w3.org/2000/01/rdf-schema#label> "Internal friction"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000009> <http://www.w3.org/2004/02/skos/core#definition> "Characteristic of the loss of energy of sinusoidal vibrations in a substance due to its inelastic deformations. It is equal to 2*pi*tanδ, where tanδ is the loss tangent (see quality factor)"@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000010
-<https://w3id.org/pmd/glass-ontology/GO_0000010> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000010> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000967> .
-<https://w3id.org/pmd/glass-ontology/GO_0000010> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2743 .
+# https://w3id.org/pmd/glass-ontology/glasso_0000010
+<https://w3id.org/pmd/glass-ontology/glasso_0000010> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000010> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000967> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000010> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2743 .
 _:genid2743 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/pmd/co/PMD_0000661> .
 _:genid2743 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/RO_0000052> .
 _:genid2743 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000010> <http://purl.obolibrary.org/obo/IAO_0000119> "SciGlass 7.0" .
-<https://w3id.org/pmd/glass-ontology/GO_0000010> <http://www.w3.org/2000/01/rdf-schema#label> "liquidus temperature"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000010> <http://www.w3.org/2004/02/skos/core#definition> "Liquidus temperature is a state of matter boundary realised by the transition from a mixture of solid crystals and liquid to a completely liquid state upon heating, or the inverse upon cooling, in a multi‑component system"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000010> <http://purl.obolibrary.org/obo/IAO_0000119> "SciGlass 7.0" .
+<https://w3id.org/pmd/glass-ontology/glasso_0000010> <http://www.w3.org/2000/01/rdf-schema#label> "liquidus temperature"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000010> <http://www.w3.org/2004/02/skos/core#definition> "Liquidus temperature is a state of matter boundary realised by the transition from a mixture of solid crystals and liquid to a completely liquid state upon heating, or the inverse upon cooling, in a multi‑component system"@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000011
-<https://w3id.org/pmd/glass-ontology/GO_0000011> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000011> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0020311> .
-<https://w3id.org/pmd/glass-ontology/GO_0000011> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0023004> .
-<https://w3id.org/pmd/glass-ontology/GO_0000011> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2744 .
+# https://w3id.org/pmd/glass-ontology/glasso_0000011
+<https://w3id.org/pmd/glass-ontology/glasso_0000011> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000011> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0020311> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000011> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0023004> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000011> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2744 .
 _:genid2744 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/pmd/co/PMD_0000001> .
 _:genid2744 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/RO_0000052> .
 _:genid2744 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000011> <http://purl.obolibrary.org/obo/IAO_0000119> "SciGlass 7.0" .
-<https://w3id.org/pmd/glass-ontology/GO_0000011> <http://www.w3.org/2000/01/rdf-schema#label> "loss angle"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000011> <http://www.w3.org/2004/02/skos/core#definition> "Loss angle is a mechanical property that quantifies the phase lag between applied stress and resulting strain in a viscoelastic material under cyclic loading, expressed as the angle δ where tan δ equals the ratio of loss modulus to storage modulus"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000011> <http://purl.obolibrary.org/obo/IAO_0000119> "SciGlass 7.0" .
+<https://w3id.org/pmd/glass-ontology/glasso_0000011> <http://www.w3.org/2000/01/rdf-schema#label> "loss angle"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000011> <http://www.w3.org/2004/02/skos/core#definition> "Loss angle is a mechanical property that quantifies the phase lag between applied stress and resulting strain in a viscoelastic material under cyclic loading, expressed as the angle δ where tan δ equals the ratio of loss modulus to storage modulus"@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000012
-<https://w3id.org/pmd/glass-ontology/GO_0000012> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000012> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0025024> .
-<https://w3id.org/pmd/glass-ontology/GO_0000012> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2745 .
+# https://w3id.org/pmd/glass-ontology/glasso_0000012
+<https://w3id.org/pmd/glass-ontology/glasso_0000012> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000012> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0025024> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000012> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2745 .
 _:genid2745 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/pmd/co/PMD_0020195> .
 _:genid2745 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/pmd/co/PMD_0025006> .
 _:genid2745 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000012> <http://purl.obolibrary.org/obo/IAO_0000119> "SciGlass 7.0" .
-<https://w3id.org/pmd/glass-ontology/GO_0000012> <http://www.w3.org/2000/01/rdf-schema#label> "crystal growth rate"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000012> <http://www.w3.org/2004/02/skos/core#definition> "crystal growth rate is a process attribute that specifies the linear growth velocity of crystals during a crystallisation process, typically expressed in micrometres per second, occurring at a characteristic temperature"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000012> <http://purl.obolibrary.org/obo/IAO_0000119> "SciGlass 7.0" .
+<https://w3id.org/pmd/glass-ontology/glasso_0000012> <http://www.w3.org/2000/01/rdf-schema#label> "crystal growth rate"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000012> <http://www.w3.org/2004/02/skos/core#definition> "crystal growth rate is a process attribute that specifies the linear growth velocity of crystals during a crystallisation process, typically expressed in micrometres per second, occurring at a characteristic temperature"@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000013
-<https://w3id.org/pmd/glass-ontology/GO_0000013> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000013> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000789> .
-<https://w3id.org/pmd/glass-ontology/GO_0000013> <http://purl.obolibrary.org/obo/IAO_0000119> "SciGlass 7.0" .
-<https://w3id.org/pmd/glass-ontology/GO_0000013> <http://www.w3.org/2000/01/rdf-schema#label> "microhardness"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000013> <http://www.w3.org/2004/02/skos/core#altLabel> "microindentation hardness"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000013> <http://www.w3.org/2004/02/skos/core#definition> "Microhardness is a hardness measured under low indentation loads (typically 1‑1000 gf) using a diamond indenter, where the indentation size is measured microscopically"@en .
+# https://w3id.org/pmd/glass-ontology/glasso_0000013
+<https://w3id.org/pmd/glass-ontology/glasso_0000013> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000013> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000789> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000013> <http://purl.obolibrary.org/obo/IAO_0000119> "SciGlass 7.0" .
+<https://w3id.org/pmd/glass-ontology/glasso_0000013> <http://www.w3.org/2000/01/rdf-schema#label> "microhardness"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000013> <http://www.w3.org/2004/02/skos/core#altLabel> "microindentation hardness"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000013> <http://www.w3.org/2004/02/skos/core#definition> "Microhardness is a hardness measured under low indentation loads (typically 1‑1000 gf) using a diamond indenter, where the indentation size is measured microscopically"@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000014
-<https://w3id.org/pmd/glass-ontology/GO_0000014> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000014> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/glass-ontology/GO_0000013> .
-<https://w3id.org/pmd/glass-ontology/GO_0000014> <http://www.w3.org/2000/01/rdf-schema#label> "Knoop hardness"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000014> <http://www.w3.org/2004/02/skos/core#definition> "Knoop hardness is a microhardness value obtained with a rhombic‑based diamond pyramid indenter under a specified load, expressed as the ratio of load to the projected indentation area ;"@en .
+# https://w3id.org/pmd/glass-ontology/glasso_0000014
+<https://w3id.org/pmd/glass-ontology/glasso_0000014> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000014> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/glass-ontology/glasso_0000013> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000014> <http://www.w3.org/2000/01/rdf-schema#label> "Knoop hardness"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000014> <http://www.w3.org/2004/02/skos/core#definition> "Knoop hardness is a microhardness value obtained with a rhombic‑based diamond pyramid indenter under a specified load, expressed as the ratio of load to the projected indentation area ;"@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000015
-<https://w3id.org/pmd/glass-ontology/GO_0000015> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000015> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000877> .
-<https://w3id.org/pmd/glass-ontology/GO_0000015> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0023004> .
-<https://w3id.org/pmd/glass-ontology/GO_0000015> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2746 .
+# https://w3id.org/pmd/glass-ontology/glasso_0000015
+<https://w3id.org/pmd/glass-ontology/glasso_0000015> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000015> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000877> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000015> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0023004> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000015> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2746 .
 _:genid2746 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/pmd/co/PMD_0000001> .
 _:genid2746 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/RO_0000052> .
 _:genid2746 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000015> <http://purl.obolibrary.org/obo/IAO_0000119> "https://en.wikipedia.org/wiki/Molar_attenuation_coefficient" .
-<https://w3id.org/pmd/glass-ontology/GO_0000015> <http://www.w3.org/2000/01/rdf-schema#label> "molar extinction coefficient"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000015> <http://www.w3.org/2004/02/skos/core#altLabel> "molar absorptivity"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000015> <http://www.w3.org/2004/02/skos/core#altLabel> "molar attenuation coefficient"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000015> <http://www.w3.org/2004/02/skos/core#definition> "Molar extinction coefficient is an optical property that quantifies the absorbance of light per unit concentration and path length for a given substance at a specified wavelength, typically expressed in L·mol⁻¹·cm⁻¹"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000015> <http://purl.obolibrary.org/obo/IAO_0000119> "https://en.wikipedia.org/wiki/Molar_attenuation_coefficient" .
+<https://w3id.org/pmd/glass-ontology/glasso_0000015> <http://www.w3.org/2000/01/rdf-schema#label> "molar extinction coefficient"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000015> <http://www.w3.org/2004/02/skos/core#altLabel> "molar absorptivity"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000015> <http://www.w3.org/2004/02/skos/core#altLabel> "molar attenuation coefficient"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000015> <http://www.w3.org/2004/02/skos/core#definition> "Molar extinction coefficient is an optical property that quantifies the absorbance of light per unit concentration and path length for a given substance at a specified wavelength, typically expressed in L·mol⁻¹·cm⁻¹"@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000016
-<https://w3id.org/pmd/glass-ontology/GO_0000016> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000016> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0020318> .
-<https://w3id.org/pmd/glass-ontology/GO_0000016> <http://purl.obolibrary.org/obo/IAO_0000119> "SciGlass 7.0" .
-<https://w3id.org/pmd/glass-ontology/GO_0000016> <http://www.w3.org/2000/01/rdf-schema#label> "molar mass"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000016> <http://www.w3.org/2004/02/skos/core#altLabel> "molar weight"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000016> <http://www.w3.org/2004/02/skos/core#definition> "Molar mass is an intensive quality of a pure substance that expresses the mass per amount of substance, typically in grams per mole"@en .
+# https://w3id.org/pmd/glass-ontology/glasso_0000016
+<https://w3id.org/pmd/glass-ontology/glasso_0000016> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000016> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0020318> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000016> <http://purl.obolibrary.org/obo/IAO_0000119> "SciGlass 7.0" .
+<https://w3id.org/pmd/glass-ontology/glasso_0000016> <http://www.w3.org/2000/01/rdf-schema#label> "molar mass"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000016> <http://www.w3.org/2004/02/skos/core#altLabel> "molar weight"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000016> <http://www.w3.org/2004/02/skos/core#definition> "Molar mass is an intensive quality of a pure substance that expresses the mass per amount of substance, typically in grams per mole"@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000017
-<https://w3id.org/pmd/glass-ontology/GO_0000017> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000017> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0020318> .
-<https://w3id.org/pmd/glass-ontology/GO_0000017> <http://purl.obolibrary.org/obo/IAO_0000119> "SciGlass 7.0" .
-<https://w3id.org/pmd/glass-ontology/GO_0000017> <http://www.w3.org/2000/01/rdf-schema#label> "molar volume"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000017> <http://www.w3.org/2004/02/skos/core#definition> "Molar volume is an intensive quality of a pure substance that expresses the volume occupied by one mole of the substance under specified conditions"@en .
+# https://w3id.org/pmd/glass-ontology/glasso_0000017
+<https://w3id.org/pmd/glass-ontology/glasso_0000017> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000017> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0020318> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000017> <http://purl.obolibrary.org/obo/IAO_0000119> "SciGlass 7.0" .
+<https://w3id.org/pmd/glass-ontology/glasso_0000017> <http://www.w3.org/2000/01/rdf-schema#label> "molar volume"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000017> <http://www.w3.org/2004/02/skos/core#definition> "Molar volume is an intensive quality of a pure substance that expresses the volume occupied by one mole of the substance under specified conditions"@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000018
-<https://w3id.org/pmd/glass-ontology/GO_0000018> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000018> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000008> .
-<https://w3id.org/pmd/glass-ontology/GO_0000018> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2747 .
+# https://w3id.org/pmd/glass-ontology/glasso_0000018
+<https://w3id.org/pmd/glass-ontology/glasso_0000018> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000018> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000008> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000018> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2747 .
 _:genid2747 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/pmd/co/PMD_0020195> .
 _:genid2747 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/pmd/co/PMD_0025006> .
 _:genid2747 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000018> <http://purl.obolibrary.org/obo/IAO_0000119> "SciGlass 7.0" .
-<https://w3id.org/pmd/glass-ontology/GO_0000018> <http://www.w3.org/2000/01/rdf-schema#label> "nucleation rate"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000018> <http://www.w3.org/2004/02/skos/core#definition> "Nucleation rate is a process attribute that quantifies the number of stable nuclei formed per unit volume per unit time during a phase transformation or crystallisation process ;"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000018> <http://purl.obolibrary.org/obo/IAO_0000119> "SciGlass 7.0" .
+<https://w3id.org/pmd/glass-ontology/glasso_0000018> <http://www.w3.org/2000/01/rdf-schema#label> "nucleation rate"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000018> <http://www.w3.org/2004/02/skos/core#definition> "Nucleation rate is a process attribute that quantifies the number of stable nuclei formed per unit volume per unit time during a phase transformation or crystallisation process ;"@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000019
-<https://w3id.org/pmd/glass-ontology/GO_0000019> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000019> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000877> .
-<https://w3id.org/pmd/glass-ontology/GO_0000019> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2748 .
+# https://w3id.org/pmd/glass-ontology/glasso_0000019
+<https://w3id.org/pmd/glass-ontology/glasso_0000019> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000019> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000877> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000019> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2748 .
 _:genid2748 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://purl.obolibrary.org/obo/BFO_0000040> .
 _:genid2748 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/RO_0000052> .
 _:genid2748 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000019> <http://purl.obolibrary.org/obo/IAO_0000119> "https://en.wikipedia.org/wiki/Absorbance" .
-<https://w3id.org/pmd/glass-ontology/GO_0000019> <http://www.w3.org/2000/01/rdf-schema#label> "absorbance"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000019> <http://www.w3.org/2004/02/skos/core#comment> "Though optical density and absorbance both measure the absorption of light when that light passes through an optical component, these two terms are not the same. Optical density measures the amount of attenuation, or intensity lost, when light passes through an optical component. It also tracks attenuation based on the scattering of light, whereas absorbance considers only the absorption of light within the optical component. Both optical density and absorbance can be tracked through the use of a spectrometer. see https://sciencing.com/difference-between-optical-density-absorbance-7842652.html"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000019> <http://www.w3.org/2004/02/skos/core#definition> "Absorbance is an optical property that quantifies the attenuation of light passing through a material, defined as the base‑10 logarithm of the ratio of incident to transmitted radiant power ;"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000019> <http://purl.obolibrary.org/obo/IAO_0000119> "https://en.wikipedia.org/wiki/Absorbance" .
+<https://w3id.org/pmd/glass-ontology/glasso_0000019> <http://www.w3.org/2000/01/rdf-schema#label> "absorbance"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000019> <http://www.w3.org/2004/02/skos/core#comment> "Though optical density and absorbance both measure the absorption of light when that light passes through an optical component, these two terms are not the same. Optical density measures the amount of attenuation, or intensity lost, when light passes through an optical component. It also tracks attenuation based on the scattering of light, whereas absorbance considers only the absorption of light within the optical component. Both optical density and absorbance can be tracked through the use of a spectrometer. see https://sciencing.com/difference-between-optical-density-absorbance-7842652.html"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000019> <http://www.w3.org/2004/02/skos/core#definition> "Absorbance is an optical property that quantifies the attenuation of light passing through a material, defined as the base‑10 logarithm of the ratio of incident to transmitted radiant power ;"@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000020
-<https://w3id.org/pmd/glass-ontology/GO_0000020> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000020> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0020247> .
-<https://w3id.org/pmd/glass-ontology/GO_0000020> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0023004> .
-<https://w3id.org/pmd/glass-ontology/GO_0000020> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2749 .
+# https://w3id.org/pmd/glass-ontology/glasso_0000020
+<https://w3id.org/pmd/glass-ontology/glasso_0000020> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000020> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0020247> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000020> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0023004> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000020> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2749 .
 _:genid2749 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/pmd/co/PMD_0000001> .
 _:genid2749 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/RO_0000052> .
 _:genid2749 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000020> <http://www.w3.org/2000/01/rdf-schema#label> "mean dispersion"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000020> <http://www.w3.org/2004/02/skos/core#definition> "Mean dispersion is an optical property that quantifies the difference in refractive index between the blue (F, 486.1 nm) and red (C, 656.3 nm) spectral lines, used to characterise chromatic dispersion in optical materials"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000020> <http://www.w3.org/2000/01/rdf-schema#label> "mean dispersion"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000020> <http://www.w3.org/2004/02/skos/core#definition> "Mean dispersion is an optical property that quantifies the difference in refractive index between the blue (F, 486.1 nm) and red (C, 656.3 nm) spectral lines, used to characterise chromatic dispersion in optical materials"@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000021
-<https://w3id.org/pmd/glass-ontology/GO_0000021> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000021> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0020311> .
-<https://w3id.org/pmd/glass-ontology/GO_0000021> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2750 .
+# https://w3id.org/pmd/glass-ontology/glasso_0000021
+<https://w3id.org/pmd/glass-ontology/glasso_0000021> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000021> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0020311> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000021> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2750 .
 _:genid2750 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://purl.obolibrary.org/obo/BFO_0000040> .
 _:genid2750 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/RO_0000052> .
 _:genid2750 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000021> <http://purl.obolibrary.org/obo/IAO_0000119> "https://en.wikipedia.org/wiki/Q_factor" .
-<https://w3id.org/pmd/glass-ontology/GO_0000021> <http://www.w3.org/2000/01/rdf-schema#label> "quality factor"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000021> <http://www.w3.org/2004/02/skos/core#definition> "Quality factor is a mechanical property that quantifies the damping of a material or resonator, defined as the reciprocal of the loss tangent (Q = 1/tan δ), where higher Q indicates lower energy dissipation"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000021> <http://purl.obolibrary.org/obo/IAO_0000119> "https://en.wikipedia.org/wiki/Q_factor" .
+<https://w3id.org/pmd/glass-ontology/glasso_0000021> <http://www.w3.org/2000/01/rdf-schema#label> "quality factor"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000021> <http://www.w3.org/2004/02/skos/core#definition> "Quality factor is a mechanical property that quantifies the damping of a material or resonator, defined as the reciprocal of the loss tangent (Q = 1/tan δ), where higher Q indicates lower energy dissipation"@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000022
-<https://w3id.org/pmd/glass-ontology/GO_0000022> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000022> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000972> .
-<https://w3id.org/pmd/glass-ontology/GO_0000022> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2751 .
+# https://w3id.org/pmd/glass-ontology/glasso_0000022
+<https://w3id.org/pmd/glass-ontology/glasso_0000022> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000022> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000972> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000022> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2751 .
 _:genid2751 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://purl.obolibrary.org/obo/BFO_0000040> .
 _:genid2751 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/RO_0000052> .
 _:genid2751 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000022> <http://purl.obolibrary.org/obo/IAO_0000119> "SciGlass 7.0" .
-<https://w3id.org/pmd/glass-ontology/GO_0000022> <http://www.w3.org/2000/01/rdf-schema#label> "relaxation time"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000022> <http://www.w3.org/2004/02/skos/core#definition> "Relaxation time is a material property that quantifies the characteristic time for a material to respond to a stimulus, defined as the time required for a property (e.g., stress or polarisation) to decay to 1/e of its initial value under constant conditions"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000022> <http://purl.obolibrary.org/obo/IAO_0000119> "SciGlass 7.0" .
+<https://w3id.org/pmd/glass-ontology/glasso_0000022> <http://www.w3.org/2000/01/rdf-schema#label> "relaxation time"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000022> <http://www.w3.org/2004/02/skos/core#definition> "Relaxation time is a material property that quantifies the characteristic time for a material to respond to a stimulus, defined as the time required for a property (e.g., stress or polarisation) to decay to 1/e of its initial value under constant conditions"@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000023
-<https://w3id.org/pmd/glass-ontology/GO_0000023> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000023> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0020312> .
-<https://w3id.org/pmd/glass-ontology/GO_0000023> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0023004> .
-<https://w3id.org/pmd/glass-ontology/GO_0000023> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2752 .
+# https://w3id.org/pmd/glass-ontology/glasso_0000023
+<https://w3id.org/pmd/glass-ontology/glasso_0000023> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000023> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0020312> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000023> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0023004> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000023> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2752 .
 _:genid2752 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/pmd/co/PMD_0000001> .
 _:genid2752 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/RO_0000052> .
 _:genid2752 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000023> <http://www.w3.org/2000/01/rdf-schema#label> "electrical resistivity"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000023> <http://www.w3.org/2004/02/skos/core#definition> "Electrical resistivity is the resistance of a material of unit length and unit cross‑sectional area"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000023> <http://www.w3.org/2000/01/rdf-schema#label> "electrical resistivity"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000023> <http://www.w3.org/2004/02/skos/core#definition> "Electrical resistivity is the resistance of a material of unit length and unit cross‑sectional area"@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000024
-<https://w3id.org/pmd/glass-ontology/GO_0000024> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000024> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0020312> .
-<https://w3id.org/pmd/glass-ontology/GO_0000024> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0023004> .
-<https://w3id.org/pmd/glass-ontology/GO_0000024> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2753 .
+# https://w3id.org/pmd/glass-ontology/glasso_0000024
+<https://w3id.org/pmd/glass-ontology/glasso_0000024> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000024> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0020312> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000024> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0023004> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000024> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2753 .
 _:genid2753 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/pmd/co/PMD_0000001> .
 _:genid2753 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/RO_0000052> .
 _:genid2753 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000024> <http://purl.obolibrary.org/obo/IAO_0000119> "SciGlass 7.0" .
-<https://w3id.org/pmd/glass-ontology/GO_0000024> <http://www.w3.org/2000/01/rdf-schema#label> "specific electrical resistivity"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000024> <http://www.w3.org/2004/02/skos/core#definition> "Specific electrical resistivity is an electrical property that quantifies a material’s opposition to electric current, defined as the reciprocal of electrical conductivity, typically expressed in ohm·metres"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000024> <http://purl.obolibrary.org/obo/IAO_0000119> "SciGlass 7.0" .
+<https://w3id.org/pmd/glass-ontology/glasso_0000024> <http://www.w3.org/2000/01/rdf-schema#label> "specific electrical resistivity"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000024> <http://www.w3.org/2004/02/skos/core#definition> "Specific electrical resistivity is an electrical property that quantifies a material’s opposition to electric current, defined as the reciprocal of electrical conductivity, typically expressed in ohm·metres"@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000025
-<https://w3id.org/pmd/glass-ontology/GO_0000025> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000025> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0020318> .
-<https://w3id.org/pmd/glass-ontology/GO_0000025> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0023004> .
-<https://w3id.org/pmd/glass-ontology/GO_0000025> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2754 .
+# https://w3id.org/pmd/glass-ontology/glasso_0000025
+<https://w3id.org/pmd/glass-ontology/glasso_0000025> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000025> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0020318> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000025> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0023004> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000025> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2754 .
 _:genid2754 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/pmd/co/PMD_0000001> .
 _:genid2754 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/RO_0000052> .
 _:genid2754 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000025> <http://purl.obolibrary.org/obo/IAO_0000119> "SciGlass 7.0" .
-<https://w3id.org/pmd/glass-ontology/GO_0000025> <http://www.w3.org/2000/01/rdf-schema#label> "specific volume"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000025> <http://www.w3.org/2004/02/skos/core#definition> "Specific volume is an intensive quality that expresses the volume occupied by unit mass of a material, defined as the reciprocal of density"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000025> <http://purl.obolibrary.org/obo/IAO_0000119> "SciGlass 7.0" .
+<https://w3id.org/pmd/glass-ontology/glasso_0000025> <http://www.w3.org/2000/01/rdf-schema#label> "specific volume"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000025> <http://www.w3.org/2004/02/skos/core#definition> "Specific volume is an intensive quality that expresses the volume occupied by unit mass of a material, defined as the reciprocal of density"@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000026
-<https://w3id.org/pmd/glass-ontology/GO_0000026> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000026> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000877> .
-<https://w3id.org/pmd/glass-ontology/GO_0000026> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0023004> .
-<https://w3id.org/pmd/glass-ontology/GO_0000026> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2755 .
+# https://w3id.org/pmd/glass-ontology/glasso_0000026
+<https://w3id.org/pmd/glass-ontology/glasso_0000026> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000026> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000877> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000026> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0023004> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000026> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2755 .
 _:genid2755 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/pmd/co/PMD_0000001> .
 _:genid2755 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/RO_0000052> .
 _:genid2755 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000026> <http://purl.obolibrary.org/obo/IAO_0000119> "SciGlass 7.0" .
-<https://w3id.org/pmd/glass-ontology/GO_0000026> <http://www.w3.org/2000/01/rdf-schema#label> "stress-optic coefficient"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000026> <http://www.w3.org/2004/02/skos/core#altLabel> "Brewsters constant"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000026> <http://www.w3.org/2004/02/skos/core#definition> "Stress‑optic coefficient is an optical property that quantifies the linear relationship between mechanical stress and induced birefringence in a material, typically expressed in Br (brewsters)"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000026> <http://purl.obolibrary.org/obo/IAO_0000119> "SciGlass 7.0" .
+<https://w3id.org/pmd/glass-ontology/glasso_0000026> <http://www.w3.org/2000/01/rdf-schema#label> "stress-optic coefficient"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000026> <http://www.w3.org/2004/02/skos/core#altLabel> "Brewsters constant"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000026> <http://www.w3.org/2004/02/skos/core#definition> "Stress‑optic coefficient is an optical property that quantifies the linear relationship between mechanical stress and induced birefringence in a material, typically expressed in Br (brewsters)"@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000027
-<https://w3id.org/pmd/glass-ontology/GO_0000027> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000027> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000620> .
-<https://w3id.org/pmd/glass-ontology/GO_0000027> <http://purl.obolibrary.org/obo/IAO_0000119> "SciGlass 7.0" .
-<https://w3id.org/pmd/glass-ontology/GO_0000027> <http://www.w3.org/2000/01/rdf-schema#label> "surface electrical conductivity"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000027> <http://www.w3.org/2004/02/skos/core#definition> "Surface electrical conductivity is an electrical property that quantifies the ability of a material’s surface layer to conduct electric current, often distinguished from bulk conductivity"@en .
+# https://w3id.org/pmd/glass-ontology/glasso_0000027
+<https://w3id.org/pmd/glass-ontology/glasso_0000027> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000027> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000620> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000027> <http://purl.obolibrary.org/obo/IAO_0000119> "SciGlass 7.0" .
+<https://w3id.org/pmd/glass-ontology/glasso_0000027> <http://www.w3.org/2000/01/rdf-schema#label> "surface electrical conductivity"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000027> <http://www.w3.org/2004/02/skos/core#definition> "Surface electrical conductivity is an electrical property that quantifies the ability of a material’s surface layer to conduct electric current, often distinguished from bulk conductivity"@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000028
-<https://w3id.org/pmd/glass-ontology/GO_0000028> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000028> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.obolibrary.org/obo/COB_0000035> .
-<https://w3id.org/pmd/glass-ontology/GO_0000028> <http://www.w3.org/2000/01/rdf-schema#label> "quality control"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000028> <http://www.w3.org/2004/02/skos/core#definition> "A planned process that has the objective to check, monitor, and evaluate product or process characteristics in order to determine whether specified quality requirements are met."@en .
+# https://w3id.org/pmd/glass-ontology/glasso_0000028
+<https://w3id.org/pmd/glass-ontology/glasso_0000028> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000028> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.obolibrary.org/obo/COB_0000035> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000028> <http://www.w3.org/2000/01/rdf-schema#label> "quality control"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000028> <http://www.w3.org/2004/02/skos/core#definition> "A planned process that has the objective to check, monitor, and evaluate product or process characteristics in order to determine whether specified quality requirements are met."@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000029
-<https://w3id.org/pmd/glass-ontology/GO_0000029> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000029> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.obolibrary.org/obo/COB_0000035> .
-<https://w3id.org/pmd/glass-ontology/GO_0000029> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2756 .
+# https://w3id.org/pmd/glass-ontology/glasso_0000029
+<https://w3id.org/pmd/glass-ontology/glasso_0000029> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000029> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.obolibrary.org/obo/COB_0000035> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000029> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2756 .
 _:genid2756 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://purl.obolibrary.org/obo/BFO_0000040> .
 _:genid2756 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/OBI_0000299> .
 _:genid2756 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000029> <http://www.w3.org/2000/01/rdf-schema#label> "recycling"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000029> <http://www.w3.org/2004/02/skos/core#definition> "A planned process that has the objective to recover and reprocess waste materials for reuse as input material or for manufacture into new products."@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000029> <http://www.w3.org/2000/01/rdf-schema#label> "recycling"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000029> <http://www.w3.org/2004/02/skos/core#definition> "A planned process that has the objective to recover and reprocess waste materials for reuse as input material or for manufacture into new products."@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000030
-<https://w3id.org/pmd/glass-ontology/GO_0000030> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000030> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0020252> .
-<https://w3id.org/pmd/glass-ontology/GO_0000030> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2757 .
+# https://w3id.org/pmd/glass-ontology/glasso_0000030
+<https://w3id.org/pmd/glass-ontology/glasso_0000030> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000030> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0020252> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000030> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2757 .
 _:genid2757 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/pmd/co/PMD_0020195> .
 _:genid2757 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/BFO_0000132> .
 _:genid2757 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000030> <http://purl.obolibrary.org/obo/IAO_0000119> "https://en.wikipedia.org/wiki/Crystal_growth" .
-<https://w3id.org/pmd/glass-ontology/GO_0000030> <http://www.w3.org/2000/01/rdf-schema#label> "crystal growth"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000030> <http://www.w3.org/2004/02/skos/core#definition> "Crystal growth is a major stage of a crystallization process, and consists in the addition of new atoms, ions, or polymer strings into the characteristic arrangement of the crystalline lattice.[1][2] The growth typically follows an initial stage of either homogeneous or heterogeneous (surface catalyzed) nucleation, unless a seed crystal, purposely added to start the growth, was already present."@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000030> <http://purl.obolibrary.org/obo/IAO_0000119> "https://en.wikipedia.org/wiki/Crystal_growth" .
+<https://w3id.org/pmd/glass-ontology/glasso_0000030> <http://www.w3.org/2000/01/rdf-schema#label> "crystal growth"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000030> <http://www.w3.org/2004/02/skos/core#definition> "Crystal growth is a major stage of a crystallization process, and consists in the addition of new atoms, ions, or polymer strings into the characteristic arrangement of the crystalline lattice.[1][2] The growth typically follows an initial stage of either homogeneous or heterogeneous (surface catalyzed) nucleation, unless a seed crystal, purposely added to start the growth, was already present."@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000031
-<https://w3id.org/pmd/glass-ontology/GO_0000031> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000031> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.obolibrary.org/obo/BFO_0000015> .
-<https://w3id.org/pmd/glass-ontology/GO_0000031> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2758 .
+# https://w3id.org/pmd/glass-ontology/glasso_0000031
+<https://w3id.org/pmd/glass-ontology/glasso_0000031> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000031> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.obolibrary.org/obo/BFO_0000015> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000031> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2758 .
 _:genid2758 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/pmd/co/PMD_0020195> .
 _:genid2758 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/BFO_0000132> .
 _:genid2758 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000031> <http://purl.obolibrary.org/obo/IAO_0000119> "https://en.wikipedia.org/wiki/Nucleation" .
-<https://w3id.org/pmd/glass-ontology/GO_0000031> <http://www.w3.org/2000/01/rdf-schema#label> "nucleation"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000031> <http://www.w3.org/2004/02/skos/core#definition> "Nucleation is the first step in the formation of either a new thermodynamic phase or a new structure via self-assembly or self-organization. Nucleation is typically defined to be the process that determines how long an observer has to wait before the new phase or self-organized structure appears."@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000031> <http://purl.obolibrary.org/obo/IAO_0000119> "https://en.wikipedia.org/wiki/Nucleation" .
+<https://w3id.org/pmd/glass-ontology/glasso_0000031> <http://www.w3.org/2000/01/rdf-schema#label> "nucleation"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000031> <http://www.w3.org/2004/02/skos/core#definition> "Nucleation is the first step in the formation of either a new thermodynamic phase or a new structure via self-assembly or self-organization. Nucleation is typically defined to be the process that determines how long an observer has to wait before the new phase or self-organized structure appears."@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000032
-<https://w3id.org/pmd/glass-ontology/GO_0000032> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000032> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000614> .
-<https://w3id.org/pmd/glass-ontology/GO_0000032> <http://www.w3.org/2000/01/rdf-schema#label> "cutting"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000032> <http://www.w3.org/2004/02/skos/core#definition> "A planned process that has the objective to reduce or eliminate the release of harmful substances from a source into the atmosphere."@en .
+# https://w3id.org/pmd/glass-ontology/glasso_0000032
+<https://w3id.org/pmd/glass-ontology/glasso_0000032> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000032> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000614> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000032> <http://www.w3.org/2000/01/rdf-schema#label> "cutting"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000032> <http://www.w3.org/2004/02/skos/core#definition> "A planned process that has the objective to reduce or eliminate the release of harmful substances from a source into the atmosphere."@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000033
-<https://w3id.org/pmd/glass-ontology/GO_0000033> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000033> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000779> .
-<https://w3id.org/pmd/glass-ontology/GO_0000033> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2759 .
+# https://w3id.org/pmd/glass-ontology/glasso_0000033
+<https://w3id.org/pmd/glass-ontology/glasso_0000033> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000033> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000779> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000033> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2759 .
 _:genid2759 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 _:genid2759 <http://www.w3.org/2002/07/owl#intersectionOf> _:genid2762 .
 _:genid2762 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid2760 .
@@ -22655,253 +22655,253 @@ _:genid2763 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/pmd
 _:genid2763 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/BFO_0000117> .
 _:genid2763 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 _:genid2762 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-<https://w3id.org/pmd/glass-ontology/GO_0000033> <http://www.w3.org/2000/01/rdf-schema#label> "tempering"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000033> <http://www.w3.org/2004/02/skos/core#definition> "a heat-treatment process used to improve the toughness and reduce the brittleness of hardened metals, especially steel, by reheating them to a controlled temperature and then cooling them."@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000033> <http://www.w3.org/2000/01/rdf-schema#label> "tempering"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000033> <http://www.w3.org/2004/02/skos/core#definition> "a heat-treatment process used to improve the toughness and reduce the brittleness of hardened metals, especially steel, by reheating them to a controlled temperature and then cooling them."@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000034
-<https://w3id.org/pmd/glass-ontology/GO_0000034> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000034> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0001010> .
-<https://w3id.org/pmd/glass-ontology/GO_0000034> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2764 .
+# https://w3id.org/pmd/glass-ontology/glasso_0000034
+<https://w3id.org/pmd/glass-ontology/glasso_0000034> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000034> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0001010> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000034> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2764 .
 _:genid2764 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/pmd/co/PMD_0080134> .
 _:genid2764 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/RO_0009006> .
 _:genid2764 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000034> <http://www.w3.org/2000/01/rdf-schema#label> "Abrasion resistance testing process"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000034> <http://www.w3.org/2004/02/skos/core#definition> "An abrasion resistance testing process is a wear testing process that measures the resistance of a material to surface wear caused by abrasive action, typically by subjecting a specimen to a defined abrasive medium under controlled load and cycles, and quantifying the loss of mass, thickness, or optical clarity."@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000034> <http://www.w3.org/2000/01/rdf-schema#label> "Abrasion resistance testing process"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000034> <http://www.w3.org/2004/02/skos/core#definition> "An abrasion resistance testing process is a wear testing process that measures the resistance of a material to surface wear caused by abrasive action, typically by subjecting a specimen to a defined abrasive medium under controlled load and cycles, and quantifying the loss of mass, thickness, or optical clarity."@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000035
-<https://w3id.org/pmd/glass-ontology/GO_0000035> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000035> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000554> .
-<https://w3id.org/pmd/glass-ontology/GO_0000035> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2765 .
+# https://w3id.org/pmd/glass-ontology/glasso_0000035
+<https://w3id.org/pmd/glass-ontology/glasso_0000035> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000035> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000554> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000035> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2765 .
 _:genid2765 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/pmd/co/PMD_0080133> .
 _:genid2765 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/RO_0009006> .
 _:genid2765 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000035> <http://www.w3.org/2000/01/rdf-schema#label> "Chemical durability analyzing process"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000035> <http://www.w3.org/2004/02/skos/core#definition> "A chemical durability analyzing process is a chemical property analyzing process that evaluates the resistance of a glass, ceramic, glass‑ceramic, or refractory material to chemical attack by exposing a specimen to a specified reagent (e.g., water, acid, alkali) under defined conditions (e.g., temperature, duration) and quantifying the degradation by mass loss, ion extraction, or surface alteration."@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000035> <http://www.w3.org/2000/01/rdf-schema#label> "Chemical durability analyzing process"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000035> <http://www.w3.org/2004/02/skos/core#definition> "A chemical durability analyzing process is a chemical property analyzing process that evaluates the resistance of a glass, ceramic, glass‑ceramic, or refractory material to chemical attack by exposing a specimen to a specified reagent (e.g., water, acid, alkali) under defined conditions (e.g., temperature, duration) and quantifying the degradation by mass loss, ion extraction, or surface alteration."@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000036
-<https://w3id.org/pmd/glass-ontology/GO_0000036> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000036> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000878> .
-<https://w3id.org/pmd/glass-ontology/GO_0000036> <http://www.w3.org/2000/01/rdf-schema#label> "Color analyzing process"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000036> <http://www.w3.org/2004/02/skos/core#definition> "A color analyzing process is an optical property analyzing process that quantifies the color of a material by measuring its spectral reflectance or transmittance under a specified illuminant and observer, and expressing the result in a standard color space (e.g., CIE L*a*b*, CIE XYZ)."@en .
+# https://w3id.org/pmd/glass-ontology/glasso_0000036
+<https://w3id.org/pmd/glass-ontology/glasso_0000036> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000036> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000878> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000036> <http://www.w3.org/2000/01/rdf-schema#label> "Color analyzing process"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000036> <http://www.w3.org/2004/02/skos/core#definition> "A color analyzing process is an optical property analyzing process that quantifies the color of a material by measuring its spectral reflectance or transmittance under a specified illuminant and observer, and expressing the result in a standard color space (e.g., CIE L*a*b*, CIE XYZ)."@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000037
-<https://w3id.org/pmd/glass-ontology/GO_0000037> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000037> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.obolibrary.org/obo/OBI_0000070> .
-<https://w3id.org/pmd/glass-ontology/GO_0000037> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2766 .
+# https://w3id.org/pmd/glass-ontology/glasso_0000037
+<https://w3id.org/pmd/glass-ontology/glasso_0000037> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000037> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.obolibrary.org/obo/OBI_0000070> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000037> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2766 .
 _:genid2766 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/pmd/co/PMD_0020293> .
 _:genid2766 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/OBI_0000293> .
 _:genid2766 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000037> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2767 .
+<https://w3id.org/pmd/glass-ontology/glasso_0000037> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2767 .
 _:genid2767 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/pmd/co/PMD_0000597> .
 _:genid2767 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/RO_0009006> .
 _:genid2767 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000037> <http://www.w3.org/2000/01/rdf-schema#label> "Density analyzing process"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000037> <http://www.w3.org/2004/02/skos/core#definition> "A density analyzing process is an assay that determines the density (mass per unit volume) of a solid material by measuring the mass of a specimen and its volume, typically using buoyancy (Archimedes method), gas pycnometry, or dimensional measurement for regular shapes."@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000037> <http://www.w3.org/2000/01/rdf-schema#label> "Density analyzing process"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000037> <http://www.w3.org/2004/02/skos/core#definition> "A density analyzing process is an assay that determines the density (mass per unit volume) of a solid material by measuring the mass of a specimen and its volume, typically using buoyancy (Archimedes method), gas pycnometry, or dimensional measurement for regular shapes."@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000038
-<https://w3id.org/pmd/glass-ontology/GO_0000038> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000038> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000957> .
-<https://w3id.org/pmd/glass-ontology/GO_0000038> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2768 .
+# https://w3id.org/pmd/glass-ontology/glasso_0000038
+<https://w3id.org/pmd/glass-ontology/glasso_0000038> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000038> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000957> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000038> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2768 .
 _:genid2768 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/pmd/co/PMD_0020289> .
 _:genid2768 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/OBI_0000293> .
 _:genid2768 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000038> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2769 .
+<https://w3id.org/pmd/glass-ontology/glasso_0000038> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2769 .
 _:genid2769 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/pmd/co/PMD_0080121> .
 _:genid2769 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/RO_0009006> .
 _:genid2769 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000038> <http://www.w3.org/2000/01/rdf-schema#label> "Gas permeability analyzing process"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000038> <http://www.w3.org/2004/02/skos/core#definition> "A gas permeability analyzing process is a chemical property analyzing process that measures the rate of gas flow through a porous material under a defined pressure gradient, and calculates the permeability coefficient (e.g., in darcy or m²) according to Darcy’s law, typically using a permeameter."@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000038> <http://www.w3.org/2000/01/rdf-schema#label> "Gas permeability analyzing process"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000038> <http://www.w3.org/2004/02/skos/core#definition> "A gas permeability analyzing process is a chemical property analyzing process that measures the rate of gas flow through a porous material under a defined pressure gradient, and calculates the permeability coefficient (e.g., in darcy or m²) according to Darcy’s law, typically using a permeameter."@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000039
-<https://w3id.org/pmd/glass-ontology/GO_0000039> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000039> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000878> .
-<https://w3id.org/pmd/glass-ontology/GO_0000039> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2770 .
+# https://w3id.org/pmd/glass-ontology/glasso_0000039
+<https://w3id.org/pmd/glass-ontology/glasso_0000039> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000039> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000878> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000039> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2770 .
 _:genid2770 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/pmd/co/PMD_0080077> .
 _:genid2770 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/RO_0009006> .
 _:genid2770 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000039> <http://www.w3.org/2000/01/rdf-schema#label> "Gloss measurement analyzing process"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000039> <http://www.w3.org/2004/02/skos/core#definition> "A gloss measurement analyzing process is an optical property analyzing process that quantifies the specular reflectance (gloss) of a surface by directing a light beam at a specified angle (e.g., 20°, 60°, or 85°) onto the specimen, measuring the reflected luminous flux, and comparing it to a calibrated standard (e.g., a black glass reference)."@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000039> <http://www.w3.org/2000/01/rdf-schema#label> "Gloss measurement analyzing process"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000039> <http://www.w3.org/2004/02/skos/core#definition> "A gloss measurement analyzing process is an optical property analyzing process that quantifies the specular reflectance (gloss) of a surface by directing a light beam at a specified angle (e.g., 20°, 60°, or 85°) onto the specimen, measuring the reflected luminous flux, and comparing it to a calibrated standard (e.g., a black glass reference)."@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000040
-<https://w3id.org/pmd/glass-ontology/GO_0000040> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000040> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000878> .
-<https://w3id.org/pmd/glass-ontology/GO_0000040> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2771 .
+# https://w3id.org/pmd/glass-ontology/glasso_0000040
+<https://w3id.org/pmd/glass-ontology/glasso_0000040> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000040> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000878> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000040> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2771 .
 _:genid2771 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/pmd/co/PMD_0080075> .
 _:genid2771 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/RO_0009006> .
 _:genid2771 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000040> <http://www.w3.org/2000/01/rdf-schema#label> "Light transmission analyzing process"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000040> <http://www.w3.org/2004/02/skos/core#definition> "An optical property analyzing process is an assay that assesses the optical characteristics of materials, such as refractive index, absorption, transmission, reflectivity, and luminescence."@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000040> <http://www.w3.org/2000/01/rdf-schema#label> "Light transmission analyzing process"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000040> <http://www.w3.org/2004/02/skos/core#definition> "An optical property analyzing process is an assay that assesses the optical characteristics of materials, such as refractive index, absorption, transmission, reflectivity, and luminescence."@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000041
-<https://w3id.org/pmd/glass-ontology/GO_0000041> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000041> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000554> .
-<https://w3id.org/pmd/glass-ontology/GO_0000041> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2772 .
+# https://w3id.org/pmd/glass-ontology/glasso_0000041
+<https://w3id.org/pmd/glass-ontology/glasso_0000041> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000041> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000554> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000041> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2772 .
 _:genid2772 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/pmd/co/PMD_0020146> .
 _:genid2772 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/RO_0009006> .
 _:genid2772 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000041> <http://www.w3.org/2000/01/rdf-schema#label> "Photocatalytic activity analyzing process"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000041> <http://www.w3.org/2004/02/skos/core#definition> "A photocatalytic activity analyzing process is a chemical property analyzing process that measures the ability of a material to accelerate a photochemical reaction upon light irradiation (typically UV or visible), by quantifying the degradation rate of a probe molecule (e.g., methylene blue, stearic acid) or the change in surface wettability under specified light intensity and wavelength conditions."@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000041> <http://www.w3.org/2000/01/rdf-schema#label> "Photocatalytic activity analyzing process"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000041> <http://www.w3.org/2004/02/skos/core#definition> "A photocatalytic activity analyzing process is a chemical property analyzing process that measures the ability of a material to accelerate a photochemical reaction upon light irradiation (typically UV or visible), by quantifying the degradation rate of a probe molecule (e.g., methylene blue, stearic acid) or the change in surface wettability under specified light intensity and wavelength conditions."@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000042
-<https://w3id.org/pmd/glass-ontology/GO_0000042> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000042> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000878> .
-<https://w3id.org/pmd/glass-ontology/GO_0000042> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2773 .
+# https://w3id.org/pmd/glass-ontology/glasso_0000042
+<https://w3id.org/pmd/glass-ontology/glasso_0000042> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000042> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000878> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000042> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2773 .
 _:genid2773 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/pmd/co/PMD_0080093> .
 _:genid2773 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/RO_0009006> .
 _:genid2773 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000042> <http://www.w3.org/2000/01/rdf-schema#label> "Polariscopic analyzing process"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000042> <http://www.w3.org/2004/02/skos/core#definition> "A polariscopic analyzing process is an optical property analyzing process that measures the optical retardation (birefringence) in a transparent material by passing polarized light through the specimen and analyzing the resulting interference pattern, thereby determining the magnitude and distribution of residual stress."@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000042> <http://www.w3.org/2000/01/rdf-schema#label> "Polariscopic analyzing process"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000042> <http://www.w3.org/2004/02/skos/core#definition> "A polariscopic analyzing process is an optical property analyzing process that measures the optical retardation (birefringence) in a transparent material by passing polarized light through the specimen and analyzing the resulting interference pattern, thereby determining the magnitude and distribution of residual stress."@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000043
-<https://w3id.org/pmd/glass-ontology/GO_0000043> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000043> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000957> .
-<https://w3id.org/pmd/glass-ontology/GO_0000043> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2774 .
+# https://w3id.org/pmd/glass-ontology/glasso_0000043
+<https://w3id.org/pmd/glass-ontology/glasso_0000043> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000043> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000957> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000043> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2774 .
 _:genid2774 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/pmd/co/PMD_0020005> .
 _:genid2774 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/RO_0009006> .
 _:genid2774 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000043> <http://www.w3.org/2000/01/rdf-schema#label> "Porosity analyzing process"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000043> <http://www.w3.org/2004/02/skos/core#definition> "A porosity analyzing process is a structural property analyzing process that determines the void fraction (open porosity, closed porosity, or total porosity) in a porous material by measuring the pore volume relative to the total volume, typically using fluid displacement (e.g., water immersion, mercury intrusion) or gas expansion (e.g., gas pycnometry) methods."@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000043> <http://www.w3.org/2000/01/rdf-schema#label> "Porosity analyzing process"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000043> <http://www.w3.org/2004/02/skos/core#definition> "A porosity analyzing process is a structural property analyzing process that determines the void fraction (open porosity, closed porosity, or total porosity) in a porous material by measuring the pore volume relative to the total volume, typically using fluid displacement (e.g., water immersion, mercury intrusion) or gas expansion (e.g., gas pycnometry) methods."@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000044
-<https://w3id.org/pmd/glass-ontology/GO_0000044> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000044> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000878> .
-<https://w3id.org/pmd/glass-ontology/GO_0000044> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2775 .
+# https://w3id.org/pmd/glass-ontology/glasso_0000044
+<https://w3id.org/pmd/glass-ontology/glasso_0000044> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000044> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000878> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000044> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2775 .
 _:genid2775 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/pmd/co/PMD_0080114> .
 _:genid2775 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/RO_0009006> .
 _:genid2775 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000044> <http://www.w3.org/2000/01/rdf-schema#label> "Refractive index analyzing process"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000044> <http://www.w3.org/2004/02/skos/core#definition> "A refractive index analyzing process is an optical property analyzing process that determines the refractive index of a transparent material by measuring the angle of refraction or the critical angle at the interface between the material and a reference medium, typically using a refractometer (e.g., Abbe, Pulfrich, or prism coupler)."@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000044> <http://www.w3.org/2000/01/rdf-schema#label> "Refractive index analyzing process"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000044> <http://www.w3.org/2004/02/skos/core#definition> "A refractive index analyzing process is an optical property analyzing process that determines the refractive index of a transparent material by measuring the angle of refraction or the critical angle at the interface between the material and a reference medium, typically using a refractometer (e.g., Abbe, Pulfrich, or prism coupler)."@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000045
-<https://w3id.org/pmd/glass-ontology/GO_0000045> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000045> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000957> .
-<https://w3id.org/pmd/glass-ontology/GO_0000045> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2776 .
+# https://w3id.org/pmd/glass-ontology/glasso_0000045
+<https://w3id.org/pmd/glass-ontology/glasso_0000045> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000045> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000957> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000045> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2776 .
 _:genid2776 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/pmd/co/PMD_0000942> .
 _:genid2776 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/RO_0009006> .
 _:genid2776 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000045> <http://www.w3.org/2000/01/rdf-schema#label> "Specific surface area analyzing process"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000045> <http://www.w3.org/2004/02/skos/core#definition> "A specific surface area analyzing process is a structural property analyzing process that determines the total surface area of a solid per unit mass (or per unit volume) by measuring the adsorption of a gas (e.g., nitrogen, krypton) at a known relative pressure and temperature, and calculating the surface area using a standard model such as the Brunauer‑Emmett‑Teller (BET) theory."@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000045> <http://www.w3.org/2000/01/rdf-schema#label> "Specific surface area analyzing process"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000045> <http://www.w3.org/2004/02/skos/core#definition> "A specific surface area analyzing process is a structural property analyzing process that determines the total surface area of a solid per unit mass (or per unit volume) by measuring the adsorption of a gas (e.g., nitrogen, krypton) at a known relative pressure and temperature, and calculating the surface area using a standard model such as the Brunauer‑Emmett‑Teller (BET) theory."@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000046
-<https://w3id.org/pmd/glass-ontology/GO_0000046> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000046> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000611> .
-<https://w3id.org/pmd/glass-ontology/GO_0000046> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2777 .
+# https://w3id.org/pmd/glass-ontology/glasso_0000046
+<https://w3id.org/pmd/glass-ontology/glasso_0000046> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000046> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000611> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000046> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2777 .
 _:genid2777 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/pmd/co/PMD_0020293> .
 _:genid2777 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/OBI_0000293> .
 _:genid2777 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000046> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2778 .
+<https://w3id.org/pmd/glass-ontology/glasso_0000046> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2778 .
 _:genid2778 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/pmd/co/PMD_0020308> .
 _:genid2778 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/RO_0009006> .
 _:genid2778 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000046> <http://www.w3.org/2000/01/rdf-schema#label> "Surface roughness testing process"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000046> <http://www.w3.org/2004/02/skos/core#definition> "A surface roughness testing process is a structural property analyzing process that measures the micro‑geometric irregularities of a material surface by tracing a stylus (contact profilometry) or using optical methods (e.g., laser scanning, white light interferometry), and calculates standard roughness parameters such as Ra, Rz, or Rq."@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000046> <http://www.w3.org/2000/01/rdf-schema#label> "Surface roughness testing process"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000046> <http://www.w3.org/2004/02/skos/core#definition> "A surface roughness testing process is a structural property analyzing process that measures the micro‑geometric irregularities of a material surface by tracing a stylus (contact profilometry) or using optical methods (e.g., laser scanning, white light interferometry), and calculates standard roughness parameters such as Ra, Rz, or Rq."@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000047
-<https://w3id.org/pmd/glass-ontology/GO_0000047> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000047> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000982> .
-<https://w3id.org/pmd/glass-ontology/GO_0000047> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2779 .
+# https://w3id.org/pmd/glass-ontology/glasso_0000047
+<https://w3id.org/pmd/glass-ontology/glasso_0000047> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000047> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000982> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000047> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2779 .
 _:genid2779 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/pmd/co/PMD_0080080> .
 _:genid2779 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/RO_0009006> .
 _:genid2779 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000047> <http://www.w3.org/2000/01/rdf-schema#label> "Thermal diffusivity analyzing process"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000047> <http://www.w3.org/2004/02/skos/core#definition> "A thermal diffusivity analyzing process is a thermal property analyzing process that determines the rate at which heat diffuses through a material by applying a short heat pulse (e.g., laser or flash lamp) to one face of a specimen, measuring the temperature rise on the opposite face over time, and calculating the thermal diffusivity from the thermal response curve, typically using the laser flash method (LFA)."@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000047> <http://www.w3.org/2000/01/rdf-schema#label> "Thermal diffusivity analyzing process"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000047> <http://www.w3.org/2004/02/skos/core#definition> "A thermal diffusivity analyzing process is a thermal property analyzing process that determines the rate at which heat diffuses through a material by applying a short heat pulse (e.g., laser or flash lamp) to one face of a specimen, measuring the temperature rise on the opposite face over time, and calculating the thermal diffusivity from the thermal response curve, typically using the laser flash method (LFA)."@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000048
-<https://w3id.org/pmd/glass-ontology/GO_0000048> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000048> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000849> .
-<https://w3id.org/pmd/glass-ontology/GO_0000048> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2780 .
+# https://w3id.org/pmd/glass-ontology/glasso_0000048
+<https://w3id.org/pmd/glass-ontology/glasso_0000048> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000048> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000849> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000048> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2780 .
 _:genid2780 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/pmd/co/PMD_0080202> .
 _:genid2780 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/RO_0009006> .
 _:genid2780 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000048> <http://www.w3.org/2000/01/rdf-schema#label> "Thermal shock resistance analyzing process"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000048> <http://www.w3.org/2004/02/skos/core#definition> "A thermal shock resistance analyzing process is a mechanical property analyzing process that evaluates the ability of a material to withstand rapid temperature changes by subjecting a specimen to a defined thermal cycle (e.g., heating followed by quenching in a liquid medium), and assessing the resulting damage such as cracking, strength loss, or mass loss, often determining the critical temperature difference (ΔT) that causes failure."@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000048> <http://www.w3.org/2000/01/rdf-schema#label> "Thermal shock resistance analyzing process"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000048> <http://www.w3.org/2004/02/skos/core#definition> "A thermal shock resistance analyzing process is a mechanical property analyzing process that evaluates the ability of a material to withstand rapid temperature changes by subjecting a specimen to a defined thermal cycle (e.g., heating followed by quenching in a liquid medium), and assessing the resulting damage such as cracking, strength loss, or mass loss, often determining the critical temperature difference (ΔT) that causes failure."@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000049
-<https://w3id.org/pmd/glass-ontology/GO_0000049> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000049> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000957> .
-<https://w3id.org/pmd/glass-ontology/GO_0000049> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2781 .
+# https://w3id.org/pmd/glass-ontology/glasso_0000049
+<https://w3id.org/pmd/glass-ontology/glasso_0000049> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000049> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000957> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000049> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2781 .
 _:genid2781 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/pmd/co/PMD_0080204> .
 _:genid2781 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/RO_0009006> .
 _:genid2781 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000049> <http://www.w3.org/2000/01/rdf-schema#label> "Water absorption analyzing process"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000049> <http://www.w3.org/2004/02/skos/core#definition> "A water absorption analyzing process is a structural property analyzing process that determines the water absorption of a porous material by measuring the mass increase of a dried specimen after immersion in water under defined conditions (e.g., boiling, vacuum saturation), and calculates the absorption as a percentage of the dry mass."@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000049> <http://www.w3.org/2000/01/rdf-schema#label> "Water absorption analyzing process"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000049> <http://www.w3.org/2004/02/skos/core#definition> "A water absorption analyzing process is a structural property analyzing process that determines the water absorption of a porous material by measuring the mass increase of a dried specimen after immersion in water under defined conditions (e.g., boiling, vacuum saturation), and calculates the absorption as a percentage of the dry mass."@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000050
-<https://w3id.org/pmd/glass-ontology/GO_0000050> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000050> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000849> .
-<https://w3id.org/pmd/glass-ontology/GO_0000050> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2782 .
+# https://w3id.org/pmd/glass-ontology/glasso_0000050
+<https://w3id.org/pmd/glass-ontology/glasso_0000050> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000050> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000849> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000050> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2782 .
 _:genid2782 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/pmd/co/PMD_0000618> .
 _:genid2782 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/RO_0009006> .
 _:genid2782 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000050> <http://purl.obolibrary.org/obo/IAO_0000119> "https://www.imce.eu/products/rfda-professional" .
-<https://w3id.org/pmd/glass-ontology/GO_0000050> <http://www.w3.org/2000/01/rdf-schema#label> "resonant frequency and damping analysis"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000050> <http://www.w3.org/2004/02/skos/core#definition> "Resonant Frequency and Damping Analysis (RFDA) professional system measures the resonant frequencies and internal friction or damping of samples and calculates the Youngs modulus, shear modulus, Poissons ratio of rectangular bars, cylindrical rods and discs according to the ASTM E1876-15 standard.  non-destructive test method.  measurement of the resonance frequency and its decay behaviour after a short mechanical impulse.  determination of elasticity and shear modulus, the lateral contraction number and damping."@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000050> <http://purl.obolibrary.org/obo/IAO_0000119> "https://www.imce.eu/products/rfda-professional" .
+<https://w3id.org/pmd/glass-ontology/glasso_0000050> <http://www.w3.org/2000/01/rdf-schema#label> "resonant frequency and damping analysis"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000050> <http://www.w3.org/2004/02/skos/core#definition> "Resonant Frequency and Damping Analysis (RFDA) professional system measures the resonant frequencies and internal friction or damping of samples and calculates the Youngs modulus, shear modulus, Poissons ratio of rectangular bars, cylindrical rods and discs according to the ASTM E1876-15 standard.  non-destructive test method.  measurement of the resonance frequency and its decay behaviour after a short mechanical impulse.  determination of elasticity and shear modulus, the lateral contraction number and damping."@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000051
-<https://w3id.org/pmd/glass-ontology/GO_0000051> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000051> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000982> .
-<https://w3id.org/pmd/glass-ontology/GO_0000051> <http://purl.obolibrary.org/obo/IAO_0000119> "https://en.wikipedia.org/wiki/Calorimetry" .
-<https://w3id.org/pmd/glass-ontology/GO_0000051> <http://www.w3.org/2000/01/rdf-schema#label> "calorimetry"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000051> <http://www.w3.org/2004/02/skos/core#definition> "Calorimetry is the science or act of measuring changes in state variables of a body for the purpose of deriving the heat transfer associated with changes of its state due, for example, to chemical reactions, physical changes, or phase transitions under specified constraints. Calorimetry is performed with a calorimeter."@en .
+# https://w3id.org/pmd/glass-ontology/glasso_0000051
+<https://w3id.org/pmd/glass-ontology/glasso_0000051> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000051> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000982> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000051> <http://purl.obolibrary.org/obo/IAO_0000119> "https://en.wikipedia.org/wiki/Calorimetry" .
+<https://w3id.org/pmd/glass-ontology/glasso_0000051> <http://www.w3.org/2000/01/rdf-schema#label> "calorimetry"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000051> <http://www.w3.org/2004/02/skos/core#definition> "Calorimetry is the science or act of measuring changes in state variables of a body for the purpose of deriving the heat transfer associated with changes of its state due, for example, to chemical reactions, physical changes, or phase transitions under specified constraints. Calorimetry is performed with a calorimeter."@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000052
-<https://w3id.org/pmd/glass-ontology/GO_0000052> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000052> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000987> .
-<https://w3id.org/pmd/glass-ontology/GO_0000052> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2783 .
+# https://w3id.org/pmd/glass-ontology/glasso_0000052
+<https://w3id.org/pmd/glass-ontology/glasso_0000052> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000052> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000987> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000052> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2783 .
 _:genid2783 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/pmd/co/PMD_0080196> .
 _:genid2783 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/RO_0009006> .
 _:genid2783 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000052> <http://www.w3.org/2000/01/rdf-schema#label> "dilatometry"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000052> <http://www.w3.org/2004/02/skos/core#definition> "A planned process that has the objective to determine the dimensional change or thermal expansion of a material as a function of temperature under controlled conditions."@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000052> <http://www.w3.org/2000/01/rdf-schema#label> "dilatometry"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000052> <http://www.w3.org/2004/02/skos/core#definition> "A planned process that has the objective to determine the dimensional change or thermal expansion of a material as a function of temperature under controlled conditions."@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000053
-<https://w3id.org/pmd/glass-ontology/GO_0000053> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000053> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0001005> .
-<https://w3id.org/pmd/glass-ontology/GO_0000053> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2784 .
+# https://w3id.org/pmd/glass-ontology/glasso_0000053
+<https://w3id.org/pmd/glass-ontology/glasso_0000053> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000053> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0001005> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000053> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2784 .
 _:genid2784 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/pmd/co/PMD_0000661> .
 _:genid2784 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/OBI_0000293> .
 _:genid2784 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000053> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2785 .
+<https://w3id.org/pmd/glass-ontology/glasso_0000053> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2785 .
 _:genid2785 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/pmd/co/PMD_0080174> .
 _:genid2785 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/RO_0009006> .
 _:genid2785 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000053> <http://www.w3.org/2000/01/rdf-schema#label> "beam bending viscometry"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000053> <http://www.w3.org/2004/02/skos/core#definition> "A planned viscometry process that has the objective to determine the viscosity of glass by measuring the rate of viscous bending of a loaded glass beam."@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000053> <http://www.w3.org/2000/01/rdf-schema#label> "beam bending viscometry"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000053> <http://www.w3.org/2004/02/skos/core#definition> "A planned viscometry process that has the objective to determine the viscosity of glass by measuring the rate of viscous bending of a loaded glass beam."@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000054
-<https://w3id.org/pmd/glass-ontology/GO_0000054> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000054> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0001005> .
-<https://w3id.org/pmd/glass-ontology/GO_0000054> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2786 .
+# https://w3id.org/pmd/glass-ontology/glasso_0000054
+<https://w3id.org/pmd/glass-ontology/glasso_0000054> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000054> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0001005> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000054> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2786 .
 _:genid2786 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/pmd/co/PMD_0000661> .
 _:genid2786 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/OBI_0000293> .
 _:genid2786 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000054> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2787 .
+<https://w3id.org/pmd/glass-ontology/glasso_0000054> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2787 .
 _:genid2787 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/pmd/co/PMD_0080174> .
 _:genid2787 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/RO_0009006> .
 _:genid2787 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000054> <http://www.w3.org/2000/01/rdf-schema#label> "parallel plate viscometry"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000054> <http://www.w3.org/2004/02/skos/core#definition> "A planned viscometry process that has the objective to determine the viscosity of glass by measuring the rate of change in thickness of a cylindrical specimen compressed between parallel plates."@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000054> <http://www.w3.org/2000/01/rdf-schema#label> "parallel plate viscometry"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000054> <http://www.w3.org/2004/02/skos/core#definition> "A planned viscometry process that has the objective to determine the viscosity of glass by measuring the rate of change in thickness of a cylindrical specimen compressed between parallel plates."@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000055
-<https://w3id.org/pmd/glass-ontology/GO_0000055> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000055> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0001005> .
-<https://w3id.org/pmd/glass-ontology/GO_0000055> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2788 .
+# https://w3id.org/pmd/glass-ontology/glasso_0000055
+<https://w3id.org/pmd/glass-ontology/glasso_0000055> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000055> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0001005> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000055> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2788 .
 _:genid2788 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/pmd/co/PMD_0080174> .
 _:genid2788 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/RO_0009006> .
 _:genid2788 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000055> <http://www.w3.org/2000/01/rdf-schema#label> "rotational viscometry"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000055> <http://www.w3.org/2004/02/skos/core#definition> "A planned viscometry process that has the objective to determine the viscosity of glass above the softening point by measuring spindle torque generated by differential rotation in molten glass."@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000055> <http://www.w3.org/2000/01/rdf-schema#label> "rotational viscometry"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000055> <http://www.w3.org/2004/02/skos/core#definition> "A planned viscometry process that has the objective to determine the viscosity of glass above the softening point by measuring spindle torque generated by differential rotation in molten glass."@en .
 # 
-# https://w3id.org/pmd/glass-ontology/GO_0000056
-<https://w3id.org/pmd/glass-ontology/GO_0000056> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://w3id.org/pmd/glass-ontology/GO_0000056> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0020194> .
-<https://w3id.org/pmd/glass-ontology/GO_0000056> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2789 .
+# https://w3id.org/pmd/glass-ontology/glasso_0000056
+<https://w3id.org/pmd/glass-ontology/glasso_0000056> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000056> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0020194> .
+<https://w3id.org/pmd/glass-ontology/glasso_0000056> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2789 .
 _:genid2789 <http://www.w3.org/2002/07/owl#someValuesFrom> <https://w3id.org/pmd/co/PMD_0000661> .
 _:genid2789 <http://www.w3.org/2002/07/owl#onProperty> <http://purl.obolibrary.org/obo/BFO_0000066> .
 _:genid2789 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
-<https://w3id.org/pmd/glass-ontology/GO_0000056> <http://purl.obolibrary.org/obo/IAO_0000119> "SciGlass 7.0" .
-<https://w3id.org/pmd/glass-ontology/GO_0000056> <http://www.w3.org/2000/01/rdf-schema#label> "ion diffusion"@en .
-<https://w3id.org/pmd/glass-ontology/GO_0000056> <http://www.w3.org/2004/02/skos/core#definition> "Diffusion of ions inside the glass or into the glass bulk from the surface."@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000056> <http://purl.obolibrary.org/obo/IAO_0000119> "SciGlass 7.0" .
+<https://w3id.org/pmd/glass-ontology/glasso_0000056> <http://www.w3.org/2000/01/rdf-schema#label> "ion diffusion"@en .
+<https://w3id.org/pmd/glass-ontology/glasso_0000056> <http://www.w3.org/2004/02/skos/core#definition> "Diffusion of ions inside the glass or into the glass bulk from the surface."@en .
 # 
 # 
 # 

@@ -1,7 +1,7 @@
 name: Deploy
 
 env:
-  ONTOLOGY_FILE_NAME: pmd_go.ttl
+  ONTOLOGY_FILE_NAME: glasso.ttl
 on:
   push:
     branches:

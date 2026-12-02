@@ -17,6 +17,7 @@ http://www.w3.org/2004/02/skos/core#altLabel
 http://www.w3.org/2004/02/skos/core#comment
 http://www.w3.org/2004/02/skos/core#definition
 https://w3id.org/pmd/co/PMD_0025006
+https://w3id.org/pmd/glass-ontology/glasso.owl
 https://w3id.org/pmd/glass-ontology/glasso_0000001
 https://w3id.org/pmd/glass-ontology/glasso_0000002
 https://w3id.org/pmd/glass-ontology/glasso_0000003

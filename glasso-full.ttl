@@ -1,4 +1,4 @@
-@prefix : <https://w3id.org/pmd/glasso/glasso-full.ttl#> .
+@prefix : <https://w3id.org/pmd/glass-ontology/glasso/glasso-full.ttl#> .
 @prefix co: <https://w3id.org/pmd/co/> .
 @prefix dce: <http://purl.org/dc/elements/1.1/> .
 @prefix obo: <http://purl.obolibrary.org/obo/> .
@@ -13,31 +13,31 @@
 @prefix swrlb: <http://www.w3.org/2003/11/swrlb#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix oboInOwl: <http://www.geneontology.org/formats/oboInOwl#> .
-@base <https://w3id.org/pmd/glasso/glasso-full.ttl> .
+@base <https://w3id.org/pmd/glass-ontology/glasso/glasso-full.ttl> .
 
-<https://w3id.org/pmd/glasso/glasso-full.ttl> rdf:type owl:Ontology ;
-                                               owl:versionIRI <https://w3id.org/pmd/glasso/releases/2026-12-02/glasso-full.ttl> ;
-                                               obo:IAO_0000116 """The initial terminology and definitions were derived mainly from the SciGlass database(https://github.com/epam/SciGlass), the GlasDigital project,  Bundesanstalt für Materialforschung und -prüfung (BAM) robotic melting and analysis workflows, and Platform MaterialDigital (PMD) Core Ontology concepts.
+<https://w3id.org/pmd/glass-ontology/glasso/glasso-full.ttl> rdf:type owl:Ontology ;
+                                                              owl:versionIRI <https://w3id.org/pmd/glass-ontology/glasso/releases/2026-12-02/glasso-full.ttl> ;
+                                                              obo:IAO_0000116 """The initial terminology and definitions were derived mainly from the SciGlass database(https://github.com/epam/SciGlass), the GlasDigital project,  Bundesanstalt für Materialforschung und -prüfung (BAM) robotic melting and analysis workflows, and Platform MaterialDigital (PMD) Core Ontology concepts.
 
 In the GlasAgent extension, additional terminology and relations are being curated from relevant DIN and ISO standards, accredited testing procedures, industrial glass manufacturing workflows, simulation methods, recycling processes, and SciGlass Next use cases. The ontology will be continuously updated through a curation process, including the addition of new concepts, refinement of existing definitions, removal of obsolete concepts, and alignment with future PMDco versions.
 
 Potential future alignments include QUDT for units and ChEBI or related chemical ontologies for the representation of chemical species and glass compositions.""" ;
-                                               dcterms:creator "Azin Mazloom Jalali (https://orcid.org/0000-0003-4015-8905)" ,
-                                                               "Hossein Beygi Nasrabadi (https://orcid.org/0000-0002-3092-0532)" ,
-                                                               "Simon Stier (https://orcid.org/0000-0003-0410-3616)" ,
-                                                               "Ya-Fan Chen (https://orcid.org/0000-0003-4295-7815)" ;
-                                               dcterms:description """A domain ontology for glass materials and glass-related processes, developed to support semantic data integration, standardization, and interoperability in digital glass research. The ontology covers glass compositions, raw materials, material properties, process parameters, manufacturing and analysis workflows, and links to SciGlass-derived data.
+                                                              dcterms:creator "Azin Mazloom Jalali (https://orcid.org/0000-0003-4015-8905)" ,
+                                                                              "Hossein Beygi Nasrabadi (https://orcid.org/0000-0002-3092-0532)" ,
+                                                                              "Simon Stier (https://orcid.org/0000-0003-0410-3616)" ,
+                                                                              "Ya-Fan Chen (https://orcid.org/0000-0003-4295-7815)" ;
+                                                              dcterms:description """A domain ontology for glass materials and glass-related processes, developed to support semantic data integration, standardization, and interoperability in digital glass research. The ontology covers glass compositions, raw materials, material properties, process parameters, manufacturing and analysis workflows, and links to SciGlass-derived data.
 In the GlasAgent project, the ontology is extended with concepts for DIN and ISO standards, testing and characterization procedures, simulation workflows, industrial glass manufacturing, recycling processes, and life-cycle representation. It supports the development of a machine-readable knowledge structure for specification-driven, data-driven, and simulation-supported glass development.""" ;
-                                               dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-                                               dcterms:title "Glass Ontology" ;
-                                               rdfs:comment """The Glass Ontology was originally developed in the GlasDigital project to provide an ontology-based digital infrastructure for data-driven glass development. It represents glass-related terminology, material properties, process parameters, manufacturing steps, analysis procedures, and SciGlass-derived data in a semantic and interoperable form.
+                                                              dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+                                                              dcterms:title "Glass Ontology" ;
+                                                              rdfs:comment """The Glass Ontology was originally developed in the GlasDigital project to provide an ontology-based digital infrastructure for data-driven glass development. It represents glass-related terminology, material properties, process parameters, manufacturing steps, analysis procedures, and SciGlass-derived data in a semantic and interoperable form.
 
 Within the GlasAgent project, the ontology is being extended to cover the full digital representation of glass development, including relevant DIN and ISO standards, raw materials, industrial glass manufacturing processes, analytical and testing methods, computer simulation workflows, recycling processes, and the life cycle of prototypical glass products.
 
 A practical use case of the ontology is its integration with the SciGlass Next platform and semantic data infrastructure, enabling structured search, data harmonization, metadata representation, and future connection to software-agent-based workflows for glass design and optimization.
 
 The ontology is based on PMD Core Ontology concepts and is intended to remain aligned with future PMDco developments.""" ;
-                                               owl:versionInfo "2026-12-02" .
+                                                              owl:versionInfo "2026-12-02" .
 
 #################################################################
 #    Annotation properties

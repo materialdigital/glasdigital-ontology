@@ -1,7 +1,7 @@
 term
 https://w3id.org/pmd/glass-ontology/glasso_0000030
-https://w3id.org/pmd/glass-ontology/glasso_0000031
 https://w3id.org/pmd/glass-ontology/glasso_0000013
+https://w3id.org/pmd/glass-ontology/glasso_0000031
 https://w3id.org/pmd/glass-ontology/glasso_0000039
 https://w3id.org/pmd/glass-ontology/glasso_0000018
 https://w3id.org/pmd/glass-ontology/glasso_0000047
@@ -14,6 +14,7 @@ https://w3id.org/pmd/glass-ontology/glasso_0000021
 https://w3id.org/pmd/glass-ontology/glasso_0000050
 https://w3id.org/pmd/glass-ontology/glasso_0000029
 https://w3id.org/pmd/glass-ontology/glasso_0000008
+https://w3id.org/pmd/glass-ontology/glasso.owl
 https://w3id.org/pmd/glass-ontology/glasso_0000037
 https://w3id.org/pmd/glass-ontology/glasso_0000016
 https://w3id.org/pmd/glass-ontology/glasso_0000045

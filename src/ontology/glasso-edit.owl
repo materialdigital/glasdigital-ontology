@@ -1,4 +1,4 @@
-Prefix(:=<https://w3id.org/pmd/glasso.owl#>)
+Prefix(:=<https://w3id.org/pmd/glass-ontology/glasso.owl#>)
 Prefix(dce:=<http://purl.org/dc/elements/1.1/>)
 Prefix(owl:=<http://www.w3.org/2002/07/owl#>)
 Prefix(rdf:=<http://www.w3.org/1999/02/22-rdf-syntax-ns#>)
@@ -8,9 +8,9 @@ Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
 Prefix(dcterms:=<http://purl.org/dc/terms/>)
 
 
-Ontology(<https://w3id.org/pmd/glasso.owl>
-Import(<https://w3id.org/pmd/glasso/components/glasso-terms.owl>)
-Import(<https://w3id.org/pmd/glasso/imports/pmdco_import.owl>)
+Ontology(<https://w3id.org/pmd/glass-ontology/glasso.owl>
+Import(<https://w3id.org/pmd/glass-ontology/glasso/components/glasso-terms.owl>)
+Import(<https://w3id.org/pmd/glass-ontology/glasso/imports/pmdco_import.owl>)
 Annotation(<http://purl.obolibrary.org/obo/IAO_0000116> "The initial terminology and definitions were derived mainly from the SciGlass database(https://github.com/epam/SciGlass), the GlasDigital project,  Bundesanstalt für Materialforschung und -prüfung (BAM) robotic melting and analysis workflows, and Platform MaterialDigital (PMD) Core Ontology concepts.
 
 In the GlasAgent extension, additional terminology and relations are being curated from relevant DIN and ISO standards, accredited testing procedures, industrial glass manufacturing workflows, simulation methods, recycling processes, and SciGlass Next use cases. The ontology will be continuously updated through a curation process, including the addition of new concepts, refinement of existing definitions, removal of obsolete concepts, and alignment with future PMDco versions.

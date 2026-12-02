@@ -3,8 +3,8 @@
 <https://w3id.org/pmd/co/PMD_0000014>		
 <https://w3id.org/pmd/co/PMD_0050029>		
 <http://purl.obolibrary.org/obo/IAO_0020010>	"A planned process that provides a reference to an individual entity shared by a group of subscribers to refer to that individual entity."@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000019>		
 <https://w3id.org/pmd/co/PMD_0050072>		
+<https://w3id.org/pmd/glass-ontology/glasso_0000019>		
 <http://purl.obolibrary.org/obo/OBI_0302911>	"a planned process with objective to check that the accuracy or the quality of a claim or prediction  satisfies some criteria and which is assessed by comparing with independent results"@en	
 <https://w3id.org/pmd/co/PMD_0000123>		
 <http://purl.obolibrary.org/obo/BFO_0000018>		
@@ -15,8 +15,8 @@
 <https://w3id.org/pmd/co/PMD_0050006>		
 <https://w3id.org/pmd/co/PMD_0000015>		
 <http://purl.obolibrary.org/obo/OBI_0003611>	"A role borne by a biological or chemical entity which serves as the core component of a chemical reaction process, upon which other reactants, like reagents or solvents, act."@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000018>		
 <https://w3id.org/pmd/co/PMD_0050071>		
+<https://w3id.org/pmd/glass-ontology/glasso_0000018>		
 <http://purl.obolibrary.org/obo/BFO_0000017>		
 <https://w3id.org/pmd/co/PMD_0000584>		
 <https://w3id.org/pmd/co/PMD_0000124>		
@@ -27,8 +27,8 @@
 <https://w3id.org/pmd/co/PMD_0050095>		
 <https://w3id.org/pmd/co/PMD_0050007>		
 <https://w3id.org/pmd/co/PMD_0000016>		
-<https://w3id.org/pmd/glass-ontology/glasso_0000017>		
 <https://w3id.org/pmd/co/PMD_0050070>		
+<https://w3id.org/pmd/glass-ontology/glasso_0000017>		
 <https://w3id.org/pmd/co/PMD_0000585>		
 <https://w3id.org/pmd/co/PMD_0000125>		
 <https://w3id.org/pmd/co/PMD_0200001>		
@@ -211,8 +211,8 @@
 <https://w3id.org/pmd/co/PMD_0000564>		
 <https://w3id.org/pmd/co/PMD_0020215>		
 <https://w3id.org/pmd/co/PMD_0000891>		
-<https://w3id.org/pmd/co/PMD_0080080>		
 <http://purl.obolibrary.org/obo/CHEBI_33319>		
+<https://w3id.org/pmd/co/PMD_0080080>		
 <https://w3id.org/pmd/co/PMD_0020239>		
 <https://w3id.org/pmd/co/PMD_0050116>		
 <https://w3id.org/pmd/co/PMD_0020106>		
@@ -244,8 +244,8 @@
 <https://w3id.org/pmd/co/PMD_0080178>		
 <https://w3id.org/pmd/co/PMD_0080045>		
 <https://w3id.org/pmd/co/PMD_0080069>		
-<https://w3id.org/pmd/glass-ontology/glasso_0000051>		
 <https://w3id.org/pmd/co/PMD_0000648>		
+<https://w3id.org/pmd/glass-ontology/glasso_0000051>		
 <https://w3id.org/pmd/co/PMD_0000539>		
 <https://w3id.org/pmd/co/PMD_0000951>		
 <https://w3id.org/pmd/co/PMD_0000624>		
@@ -268,8 +268,8 @@
 <https://w3id.org/pmd/co/PMD_0080068>		
 <https://w3id.org/pmd/co/PMD_0080177>		
 <https://w3id.org/pmd/co/PMD_0000867>		
-<https://w3id.org/pmd/glass-ontology/glasso_0000050>		
 <https://w3id.org/pmd/co/PMD_0000625>		
+<https://w3id.org/pmd/glass-ontology/glasso_0000050>		
 <https://w3id.org/pmd/co/PMD_0000649>		
 <https://w3id.org/pmd/co/PMD_0020130>		
 <https://w3id.org/pmd/co/PMD_0000952>		
@@ -334,8 +334,8 @@
 <https://w3id.org/pmd/co/PMD_0080175>		
 <http://purl.obolibrary.org/obo/CHEBI_25195>		
 <http://purl.obolibrary.org/obo/CHEBI_30513>		
-<https://w3id.org/pmd/co/PMD_0020289>		
 <https://w3id.org/pmd/co/PMD_0050134>		
+<https://w3id.org/pmd/co/PMD_0020289>		
 <https://w3id.org/pmd/co/PMD_0020047>		
 <https://w3id.org/pmd/co/PMD_0050110>		
 <https://w3id.org/pmd/co/PMD_0020023>		
@@ -362,8 +362,8 @@
 <https://w3id.org/pmd/co/PMD_0000535>		
 <https://w3id.org/pmd/co/PMD_0080150>		
 <https://w3id.org/pmd/co/PMD_0090022>		
-<https://w3id.org/pmd/co/PMD_0080174>		
 <https://w3id.org/pmd/co/PMD_0011023>		
+<https://w3id.org/pmd/co/PMD_0080174>		
 <https://w3id.org/pmd/co/PMD_0080041>		
 <https://w3id.org/pmd/co/PMD_0000971>		
 <http://purl.obolibrary.org/obo/CHEBI_30512>		
@@ -478,10 +478,10 @@
 <https://w3id.org/pmd/co/PMD_0020221>		
 <http://purl.obolibrary.org/obo/CHEBI_49631>	"A metallic element predicted as eka-aluminium by Mendeleev in 1870 and discovered by Paul-Emile Lecoq de Boisbaudran in 1875. Named in honour of France (Latin <em>Gallia</em>) and perhaps also from the Latin <em>gallus</em> cock, a translation of Lecoq."	
 <http://purl.obolibrary.org/obo/CHEBI_24061>		
-<https://w3id.org/pmd/glass-ontology/glasso_0000011>		
 <http://purl.obolibrary.org/obo/CHEBI_194531>	"A carbon group element atom with a symbol Fl and atomic number 114."	
 <https://w3id.org/pmd/co/PMD_0000608>		
 <https://w3id.org/pmd/co/PMD_0000959>		
+<https://w3id.org/pmd/glass-ontology/glasso_0000011>		
 <https://w3id.org/pmd/co/PMD_0080114>		
 <https://w3id.org/pmd/co/PMD_0023023>		
 <https://w3id.org/pmd/co/PMD_0000911>		
@@ -494,8 +494,8 @@
 <https://w3id.org/pmd/co/PMD_0050021>		
 <https://w3id.org/pmd/co/PMD_0020084>		
 <https://w3id.org/pmd/co/PMD_0020060>		
-<https://w3id.org/pmd/glass-ontology/glasso_0000035>		
 <http://purl.obolibrary.org/obo/CHEBI_33344>		
+<https://w3id.org/pmd/glass-ontology/glasso_0000035>		
 <https://w3id.org/pmd/co/PMD_0050068>		
 <https://w3id.org/pmd/co/PMD_0050044>		
 <https://w3id.org/pmd/co/PMD_0050153>		
@@ -517,8 +517,8 @@
 <https://w3id.org/pmd/co/PMD_0050022>		
 <http://purl.obolibrary.org/obo/CHEBI_33343>		
 <https://w3id.org/pmd/co/PMD_0020170>		
-<https://w3id.org/pmd/glass-ontology/glasso_0000034>		
 <http://purl.obolibrary.org/obo/CHEBI_33367>		
+<https://w3id.org/pmd/glass-ontology/glasso_0000034>		
 <https://w3id.org/pmd/co/PMD_0050067>		
 <https://w3id.org/pmd/co/PMD_0025007>		
 <https://w3id.org/pmd/co/PMD_0050043>		
@@ -527,10 +527,10 @@
 <https://w3id.org/pmd/co/PMD_0050152>		
 <https://w3id.org/pmd/co/PMD_0023046>		
 <https://w3id.org/pmd/co/PMD_0000055>		
-<https://w3id.org/pmd/glass-ontology/glasso_0000033>		
 <https://w3id.org/pmd/co/PMD_0000937>		
 <https://w3id.org/pmd/co/PMD_0080112>		
 <https://w3id.org/pmd/co/PMD_0000056>		
+<https://w3id.org/pmd/glass-ontology/glasso_0000033>		
 <https://w3id.org/pmd/co/PMD_0023021>		
 <http://purl.obolibrary.org/obo/CHEBI_81045>	"An inorganic lead salt composed from lead(2+) and oxide."	
 <https://w3id.org/pmd/co/PMD_0000828>		
@@ -539,8 +539,8 @@
 <http://purl.obolibrary.org/obo/UO_0000163>	"A dimensionless concentration unit which denotes the mass of a substance in a mixture as a percentage of the mass of the entire mixture."	
 <https://w3id.org/pmd/co/PMD_0080027>		
 <https://w3id.org/pmd/co/PMD_0000913>		
-<https://w3id.org/pmd/co/PMD_0020195>		
 <http://purl.obolibrary.org/obo/CHEBI_33346>		
+<https://w3id.org/pmd/co/PMD_0020195>		
 <https://w3id.org/pmd/co/PMD_0020086>		
 <https://w3id.org/pmd/co/PMD_0020171>		
 <https://w3id.org/pmd/co/PMD_0020062>		
@@ -560,9 +560,9 @@
 <https://w3id.org/pmd/co/PMD_0010005>		
 <https://w3id.org/pmd/co/PMD_0023020>		
 <https://w3id.org/pmd/co/PMD_0000805>		
-<https://w3id.org/pmd/glass-ontology/glasso_0000032>		
 <https://w3id.org/pmd/co/PMD_0080111>		
 <https://w3id.org/pmd/co/PMD_0000057>		
+<https://w3id.org/pmd/glass-ontology/glasso_0000032>		
 <https://w3id.org/pmd/co/PMD_0000829>		
 <https://w3id.org/pmd/co/PMD_0080026>		
 <https://w3id.org/pmd/co/PMD_0080135>		
@@ -600,12 +600,12 @@
 <https://w3id.org/pmd/co/PMD_0020173>		
 <https://w3id.org/pmd/co/PMD_0020282>		
 <https://w3id.org/pmd/co/PMD_0020064>		
-<https://w3id.org/pmd/glass-ontology/glasso_0000039>		
 <https://w3id.org/pmd/co/PMD_0000931>		
+<https://w3id.org/pmd/glass-ontology/glasso_0000039>		
 <https://w3id.org/pmd/co/PMD_0000822>		
 <https://w3id.org/pmd/co/PMD_0020040>		
-<https://w3id.org/pmd/glass-ontology/glasso_0000015>		
 <http://purl.obolibrary.org/obo/CHEBI_33364>		
+<https://w3id.org/pmd/glass-ontology/glasso_0000015>		
 <https://w3id.org/pmd/co/PMD_0095000>		
 <https://w3id.org/pmd/co/PMD_0050001>		
 <https://w3id.org/pmd/co/PMD_0080110>		
@@ -638,12 +638,12 @@
 <https://w3id.org/pmd/co/PMD_0000605>		
 <https://w3id.org/pmd/co/PMD_0020041>		
 <https://w3id.org/pmd/co/PMD_0020174>		
-<https://w3id.org/pmd/glass-ontology/glasso_0000038>		
 <https://w3id.org/pmd/co/PMD_0020283>		
 <https://w3id.org/pmd/co/PMD_0000932>		
 <https://w3id.org/pmd/co/PMD_0020150>		
-<https://w3id.org/pmd/glass-ontology/glasso_0000014>		
+<https://w3id.org/pmd/glass-ontology/glasso_0000038>		
 <http://purl.obolibrary.org/obo/CHEBI_33387>		
+<https://w3id.org/pmd/glass-ontology/glasso_0000014>		
 <http://purl.obolibrary.org/obo/CHEBI_49475>		
 <https://w3id.org/pmd/co/PMD_0050002>		
 <https://w3id.org/pmd/co/PMD_0025003>		
@@ -675,11 +675,11 @@
 <https://w3id.org/pmd/co/PMD_0020042>		
 <https://w3id.org/pmd/co/PMD_0020284>		
 <https://w3id.org/pmd/co/PMD_0000800>		
-<https://w3id.org/pmd/glass-ontology/glasso_0000037>		
 <http://purl.obolibrary.org/obo/BFO_0000028>		
 <http://purl.obolibrary.org/obo/CHEBI_33342>		
 <https://w3id.org/pmd/co/PMD_0001011>		
 <http://purl.obolibrary.org/obo/CHEBI_49696>		
+<https://w3id.org/pmd/glass-ontology/glasso_0000037>		
 <https://w3id.org/pmd/co/PMD_0025024>		
 <https://w3id.org/pmd/glass-ontology/glasso_0000013>		
 <https://w3id.org/pmd/co/PMD_0050003>		
@@ -692,9 +692,9 @@
 <https://w3id.org/pmd/co/PMD_0050062>		
 <https://w3id.org/pmd/co/PMD_0010025>		
 <https://w3id.org/pmd/co/PMD_0010001>		
-<https://w3id.org/pmd/co/PMD_0000849>		
 <https://w3id.org/pmd/co/PMD_0050004>		
 <https://w3id.org/pmd/co/PMD_0080155>		
+<https://w3id.org/pmd/co/PMD_0000849>		
 <https://w3id.org/pmd/co/PMD_0080046>		
 <https://w3id.org/pmd/co/PMD_0000607>		
 <http://purl.obolibrary.org/obo/CHEBI_18291>		
@@ -709,15 +709,15 @@
 <https://w3id.org/pmd/co/PMD_0020152>		
 <https://w3id.org/pmd/co/PMD_0020261>		
 <https://w3id.org/pmd/co/PMD_0000910>		
-<https://w3id.org/pmd/glass-ontology/glasso_0000036>		
 <http://purl.obolibrary.org/obo/BFO_0000027>		
 <https://w3id.org/pmd/co/PMD_0025001>		
+<https://w3id.org/pmd/glass-ontology/glasso_0000036>		
 <https://w3id.org/pmd/co/PMD_0080022>		
-<https://w3id.org/pmd/glass-ontology/glasso_0000012>		
 <https://w3id.org/pmd/co/PMD_0001010>		
 <http://purl.obolibrary.org/obo/CHEBI_33389>		
 <https://w3id.org/pmd/co/PMD_0025025>		
 <https://w3id.org/pmd/co/PMD_0080131>		
+<https://w3id.org/pmd/glass-ontology/glasso_0000012>		
 <http://purl.obolibrary.org/obo/BFO_0000003>		
 <https://w3id.org/pmd/co/PMD_0020067>		
 <http://purl.obolibrary.org/obo/IAO_0000003>	"A measurement unit label is as a label that is part of a scalar measurement datum and denotes a unit of measure."@en	
@@ -732,8 +732,8 @@
 <https://w3id.org/pmd/co/PMD_0000002>		
 <https://w3id.org/pmd/co/PMD_0050017>		
 <https://w3id.org/pmd/co/PMD_0000907>		
-<https://w3id.org/pmd/glass-ontology/glasso_0000007>		
 <https://w3id.org/pmd/co/PMD_0050060>		
+<https://w3id.org/pmd/glass-ontology/glasso_0000007>		
 <http://purl.obolibrary.org/obo/BFO_0000006>		
 <https://w3id.org/pmd/co/PMD_0000595>		
 <https://w3id.org/pmd/co/PMD_0000111>		
@@ -762,8 +762,8 @@
 <https://w3id.org/pmd/co/PMD_0050019>		
 <http://purl.obolibrary.org/obo/CHEBI_49648>		
 <https://w3id.org/pmd/co/PMD_0080205>		
-<https://w3id.org/pmd/glass-ontology/glasso_0000029>		
 <https://w3id.org/pmd/co/PMD_0050082>		
+<https://w3id.org/pmd/glass-ontology/glasso_0000029>		
 <https://w3id.org/pmd/glass-ontology/glasso_0000005>		
 <https://w3id.org/pmd/co/PMD_0000113>		
 <https://w3id.org/pmd/co/PMD_0000573>		
@@ -780,12 +780,12 @@
 <https://w3id.org/pmd/co/PMD_0020317>		
 <https://w3id.org/pmd/co/PMD_0000005>		
 <https://w3id.org/pmd/co/PMD_0080204>		
-<https://w3id.org/pmd/glass-ontology/glasso_0000028>		
 <http://purl.obolibrary.org/obo/UO_1000163>		
 <https://w3id.org/pmd/co/PMD_0050081>		
-<https://w3id.org/pmd/glass-ontology/glasso_0000004>		
+<https://w3id.org/pmd/glass-ontology/glasso_0000028>		
 <https://w3id.org/pmd/co/PMD_0000574>		
 <https://w3id.org/pmd/co/PMD_0000114>		
+<https://w3id.org/pmd/glass-ontology/glasso_0000004>		
 <https://w3id.org/pmd/co/PMD_0020091>		
 <https://w3id.org/pmd/co/PMD_0000550>		
 <http://purl.obolibrary.org/obo/CHEBI_30145>		
@@ -818,8 +818,8 @@
 <http://qudt.org/schema/qudt/Unit>		
 <https://w3id.org/pmd/co/PMD_0000904>		
 <https://w3id.org/pmd/co/PMD_0000928>		
-<https://w3id.org/pmd/co/PMD_0080202>		
 <https://w3id.org/pmd/co/PMD_0000819>		
+<https://w3id.org/pmd/co/PMD_0080202>		
 <http://purl.obolibrary.org/obo/BFO_0000009>		
 <http://purl.obolibrary.org/obo/BFO_0000203>		
 <https://w3id.org/pmd/co/PMD_0020093>		
@@ -859,8 +859,8 @@
 <https://w3id.org/pmd/co/PMD_0000594>		
 <http://purl.obolibrary.org/obo/IAO_0000030>	"A generically dependent continuant that is about some thing."@en	
 <https://w3id.org/pmd/co/PMD_0001006>		
-<https://w3id.org/pmd/glass-ontology/glasso_0000009>		
 <http://purl.obolibrary.org/obo/CHEBI_31344>	"A member of the class of calcium oxides of calcium and oxygen in a 1:1 ratio."	
+<https://w3id.org/pmd/glass-ontology/glasso_0000009>		
 <https://w3id.org/pmd/co/PMD_0023036>		
 <http://purl.obolibrary.org/obo/CHEBI_29287>		
 <http://purl.obolibrary.org/obo/CHEBI_49957>		
@@ -902,10 +902,10 @@
 <https://w3id.org/pmd/co/PMD_0020005>		
 <https://w3id.org/pmd/co/PMD_0020223>		
 <https://w3id.org/pmd/co/PMD_0020138>		
-<https://w3id.org/pmd/co/PMD_0020247>		
 <https://w3id.org/pmd/co/PMD_0020114>		
 <https://w3id.org/pmd/co/PMD_0011032>		
 <http://purl.obolibrary.org/obo/UO_0000000>	"A unit of measurement is a standardized quantity of a physical quality."	
+<https://w3id.org/pmd/co/PMD_0020247>		
 <https://w3id.org/pmd/co/PMD_0020332>		
 <http://purl.obolibrary.org/obo/CHEBI_194539>	"A halogen atom with a symbol Ts and atomic number 117."	
 <https://w3id.org/pmd/co/PMD_0050108>		
@@ -965,8 +965,8 @@
 <https://w3id.org/pmd/co/PMD_0080092>		
 <https://w3id.org/pmd/co/PMD_0090005>		
 <https://w3id.org/pmd/co/PMD_0000552>		
-<https://w3id.org/pmd/co/PMD_0000661>		
 <https://w3id.org/pmd/co/PMD_0000794>		
+<https://w3id.org/pmd/co/PMD_0000661>		
 <https://w3id.org/pmd/co/PMD_0000576>		
 <https://w3id.org/pmd/co/PMD_0020312>		
 <https://w3id.org/pmd/co/PMD_0020336>		
@@ -1019,18 +1019,18 @@
 <https://w3id.org/pmd/co/PMD_0080057>		
 <http://purl.obolibrary.org/obo/CHEBI_33372>		
 <http://purl.obolibrary.org/obo/CHEBI_33396>		
-<https://w3id.org/pmd/co/PMD_0000878>		
 <https://w3id.org/pmd/co/PMD_0000769>		
 <https://w3id.org/pmd/co/PMD_0000527>		
+<https://w3id.org/pmd/co/PMD_0000878>		
 <https://w3id.org/pmd/co/PMD_0000636>		
 <https://w3id.org/pmd/co/PMD_0000963>		
 <https://w3id.org/pmd/co/PMD_0020141>		
 <https://w3id.org/pmd/co/PMD_0000503>		
 <https://w3id.org/pmd/co/PMD_0000854>		
-<https://w3id.org/pmd/co/PMD_0025010>		
-<https://w3id.org/pmd/co/PMD_0000987>		
 <https://w3id.org/pmd/co/PMD_0020250>		
 <https://w3id.org/pmd/co/PMD_0000612>		
+<https://w3id.org/pmd/co/PMD_0025010>		
+<https://w3id.org/pmd/co/PMD_0000987>		
 <http://purl.obolibrary.org/obo/OBI_0000070>	"A planned process that has the objective to produce information about a material entity (the evaluant) by examining it."@en	
 <https://w3id.org/pmd/co/PMD_0025034>		
 <https://w3id.org/pmd/co/PMD_0080033>		
@@ -1057,8 +1057,8 @@
 <https://w3id.org/pmd/co/PMD_0000613>		
 <https://w3id.org/pmd/co/PMD_0000855>		
 <https://w3id.org/pmd/co/PMD_0060003>		
-<https://w3id.org/pmd/co/PMD_0025011>		
 <http://purl.obolibrary.org/obo/IAO_0000010>	"Software is a plan specification composed of a series of instructions that can be \ninterpreted by or directly executed by a processing unit."@en	
+<https://w3id.org/pmd/co/PMD_0025011>		
 <https://w3id.org/pmd/co/PMD_0025035>		
 <https://w3id.org/pmd/co/PMD_0080032>		
 <https://w3id.org/pmd/co/PMD_0050124>		
@@ -1094,17 +1094,17 @@
 <https://w3id.org/pmd/co/PMD_0020058>		
 <http://purl.obolibrary.org/obo/CHEBI_28694>		
 <https://w3id.org/pmd/co/PMD_0020034>		
-<https://w3id.org/pmd/co/PMD_0020252>		
 <https://w3id.org/pmd/co/PMD_0020167>		
+<https://w3id.org/pmd/co/PMD_0020252>		
 <https://w3id.org/pmd/co/PMD_0020276>		
 <https://w3id.org/pmd/co/PMD_0020143>		
 <https://w3id.org/pmd/co/PMD_0010033>		
 <https://w3id.org/pmd/co/PMD_0050147>		
 <https://w3id.org/pmd/co/PMD_0080078>		
 <http://purl.obolibrary.org/obo/CHEBI_33373>		
-<https://w3id.org/pmd/co/PMD_0000506>		
 <https://w3id.org/pmd/co/PMD_0000966>		
 <https://w3id.org/pmd/co/PMD_0000615>		
+<https://w3id.org/pmd/co/PMD_0000506>		
 <https://w3id.org/pmd/co/PMD_0000857>		
 <https://w3id.org/pmd/co/PMD_0000639>		
 <https://w3id.org/pmd/co/PMD_0000942>		
@@ -1133,8 +1133,8 @@
 <https://w3id.org/pmd/co/PMD_0025030>		
 <https://w3id.org/pmd/co/PMD_0000898>		
 <https://w3id.org/pmd/co/PMD_0000547>		
-<https://w3id.org/pmd/co/PMD_0000789>		
 <https://w3id.org/pmd/co/PMD_0000656>		
+<https://w3id.org/pmd/co/PMD_0000789>		
 <https://w3id.org/pmd/co/PMD_0080053>		
 <http://purl.obolibrary.org/obo/CHEBI_30415>		
 <https://w3id.org/pmd/co/PMD_0080077>		
@@ -1168,8 +1168,8 @@
 <https://w3id.org/pmd/co/PMD_0080076>		
 <https://w3id.org/pmd/co/PMD_0060007>		
 <https://w3id.org/pmd/co/PMD_0000851>		
-<https://w3id.org/pmd/co/PMD_0020146>		
 <https://w3id.org/pmd/co/PMD_0050144>		
+<https://w3id.org/pmd/co/PMD_0020146>		
 <https://w3id.org/pmd/co/PMD_0020037>		
 <https://w3id.org/pmd/co/PMD_0050120>		
 <https://w3id.org/pmd/co/PMD_0020231>		
@@ -1206,8 +1206,8 @@
 <http://purl.obolibrary.org/obo/CHEBI_194533>	"A boron group element atom with a symbol Nh and atomic number 113."	
 <http://purl.obolibrary.org/obo/CHEBI_33393>		
 <http://purl.obolibrary.org/obo/CHEBI_27560>		
-<https://w3id.org/pmd/glass-ontology/glasso_0000040>		
 <https://w3id.org/pmd/co/PMD_0000659>		
+<https://w3id.org/pmd/glass-ontology/glasso_0000040>		
 <https://w3id.org/pmd/co/PMD_0000768>		
 <https://w3id.org/pmd/co/PMD_0000526>		
 <https://w3id.org/pmd/co/PMD_0000611>		
@@ -1217,8 +1217,8 @@
 <https://w3id.org/pmd/co/PMD_0000853>		
 <https://w3id.org/pmd/co/PMD_0000986>		
 <https://w3id.org/pmd/co/PMD_0000635>		
-<https://w3id.org/pmd/co/PMD_0000877>		
 <https://w3id.org/pmd/co/PMD_0050032>		
+<https://w3id.org/pmd/co/PMD_0000877>		
 <https://w3id.org/pmd/co/PMD_0080050>		
 <https://w3id.org/pmd/co/PMD_0090011>		
 <https://w3id.org/pmd/co/PMD_0011034>		
@@ -1242,11 +1242,11 @@
 <https://w3id.org/pmd/co/PMD_0020072>		
 <http://purl.obolibrary.org/obo/OBI_0000202>	"A role borne by an entity and that is realized in a process that is part of an investigation in which an objective is achieved. These processes include, among others: planning, overseeing, funding, reviewing."@en	
 <https://w3id.org/pmd/co/PMD_0050033>		
-<https://w3id.org/pmd/glass-ontology/glasso_0000047>		
 <https://w3id.org/pmd/co/PMD_0020181>		
-<https://w3id.org/pmd/glass-ontology/glasso_0000023>		
+<https://w3id.org/pmd/glass-ontology/glasso_0000047>		
 <https://w3id.org/pmd/co/PMD_0020290>		
 <https://w3id.org/pmd/co/PMD_0001021>		
+<https://w3id.org/pmd/glass-ontology/glasso_0000023>		
 <http://purl.obolibrary.org/obo/BFO_0000034>		
 <https://w3id.org/pmd/co/PMD_0050056>		
 <https://w3id.org/pmd/co/PMD_0010019>		
@@ -1257,9 +1257,9 @@
 <https://w3id.org/pmd/co/PMD_0023035>		
 <http://purl.obolibrary.org/obo/IAO_0000591>	"A software method (also called subroutine, subprogram, procedure, method, function, or routine) is software designed to execute a specific task."@en	
 <https://w3id.org/pmd/co/PMD_0000066>		
-<https://w3id.org/pmd/glass-ontology/glasso_0000022>		
 <https://w3id.org/pmd/co/PMD_0000067>		
 <https://w3id.org/pmd/co/PMD_0080101>		
+<https://w3id.org/pmd/glass-ontology/glasso_0000022>		
 <https://w3id.org/pmd/co/PMD_0023010>		
 <https://w3id.org/pmd/co/PMD_0080125>		
 <https://w3id.org/pmd/co/PMD_0000900>		
@@ -1274,10 +1274,10 @@
 <http://purl.obolibrary.org/obo/CHEBI_33331>		
 <https://w3id.org/pmd/co/PMD_0001044>		
 <https://w3id.org/pmd/co/PMD_0050034>		
-<https://w3id.org/pmd/glass-ontology/glasso_0000046>		
 <https://w3id.org/pmd/co/PMD_0001020>		
 <https://w3id.org/pmd/co/PMD_0020291>		
 <http://purl.obolibrary.org/obo/CHEBI_33355>		
+<https://w3id.org/pmd/glass-ontology/glasso_0000046>		
 <https://w3id.org/pmd/co/PMD_0050079>		
 <https://w3id.org/pmd/co/PMD_0050055>		
 <https://w3id.org/pmd/co/PMD_0025019>		
@@ -1285,11 +1285,11 @@
 <http://purl.obolibrary.org/obo/BFO_0000142>		
 <http://purl.obolibrary.org/obo/IAO_0000100>	"A data item that is an aggregate of other data items of the same type that have something in common. Averages and distributions can be determined for data sets."@en	
 <https://w3id.org/pmd/co/PMD_0000816>		
-<https://w3id.org/pmd/glass-ontology/glasso_0000021>		
 <https://w3id.org/pmd/co/PMD_0000949>		
 <https://w3id.org/pmd/co/PMD_0000068>		
 <https://w3id.org/pmd/co/PMD_0080100>		
 <http://purl.obolibrary.org/obo/IAO_0000028>	"An information content entity that is a mark(s) or character(s) used as a conventional representation of another entity."@en	
+<https://w3id.org/pmd/glass-ontology/glasso_0000021>		
 <https://w3id.org/pmd/co/PMD_0080015>		
 <https://w3id.org/pmd/co/PMD_0080039>		
 <https://w3id.org/pmd/co/PMD_0080148>		
@@ -1316,13 +1316,13 @@
 <http://purl.obolibrary.org/obo/IAO_0000129>	"A version number is an information content entity which is a sequence of characters borne by part of each of a class of manufactured products or its packaging and indicates its order within a set of other products having the same name."@en	
 <http://purl.obolibrary.org/obo/CHEBI_25805>		
 <https://w3id.org/pmd/co/PMD_0010017>		
-<https://w3id.org/pmd/glass-ontology/glasso_0000044>		
 <http://purl.obolibrary.org/obo/UO_0000076>	"A concentration unit which denotes the number of moles of solute as a proportion of the total number of moles in a solution."	
 <https://w3id.org/pmd/co/PMD_0000926>		
 <https://w3id.org/pmd/co/PMD_0080123>		
+<https://w3id.org/pmd/glass-ontology/glasso_0000044>		
 <https://w3id.org/pmd/co/PMD_0000817>		
-<https://w3id.org/pmd/glass-ontology/glasso_0000020>		
 <https://w3id.org/pmd/co/PMD_0080147>		
+<https://w3id.org/pmd/glass-ontology/glasso_0000020>		
 <https://w3id.org/pmd/co/PMD_0080014>		
 <https://w3id.org/pmd/co/PMD_0080038>		
 <https://w3id.org/pmd/co/PMD_0000902>		
@@ -1361,13 +1361,13 @@
 <https://w3id.org/pmd/co/PMD_0020052>		
 <https://w3id.org/pmd/co/PMD_0020185>		
 <https://w3id.org/pmd/co/PMD_0000810>		
-<https://w3id.org/pmd/glass-ontology/glasso_0000027>		
 <https://w3id.org/pmd/co/PMD_0020161>		
 <http://purl.obolibrary.org/obo/OBI_0001930>	"A value specification that is specifies one category out of a fixed number of nominal categories"@en	
 <https://w3id.org/pmd/co/PMD_0020294>		
-<https://w3id.org/pmd/glass-ontology/glasso_0000003>		
+<https://w3id.org/pmd/glass-ontology/glasso_0000027>		
 <http://purl.obolibrary.org/obo/CHEBI_33376>		
 <http://purl.obolibrary.org/obo/BFO_0000038>		
+<https://w3id.org/pmd/glass-ontology/glasso_0000003>		
 <https://w3id.org/pmd/co/PMD_0050013>		
 <https://w3id.org/pmd/co/PMD_0025014>		
 <http://purl.obolibrary.org/obo/BFO_0000147>		
@@ -1400,8 +1400,8 @@
 <https://w3id.org/pmd/co/PMD_0000920>		
 <http://purl.obolibrary.org/obo/CHEBI_25585>		
 <https://w3id.org/pmd/co/PMD_0000811>		
-<https://w3id.org/pmd/glass-ontology/glasso_0000026>		
 <http://purl.obolibrary.org/obo/CHEBI_33375>		
+<https://w3id.org/pmd/glass-ontology/glasso_0000026>		
 <https://w3id.org/pmd/co/PMD_0080121>		
 <https://w3id.org/pmd/glass-ontology/glasso_0000002>		
 <https://w3id.org/pmd/co/PMD_0050014>		
@@ -1419,8 +1419,8 @@
 <https://w3id.org/pmd/co/PMD_0010016>		
 <https://w3id.org/pmd/co/PMD_0050015>		
 <https://w3id.org/pmd/co/PMD_0080035>		
-<https://w3id.org/pmd/co/PMD_0000618>		
 <https://w3id.org/pmd/co/PMD_0080144>		
+<https://w3id.org/pmd/co/PMD_0000618>		
 <https://w3id.org/pmd/co/PMD_0090052>		
 <https://w3id.org/pmd/co/PMD_0050039>		
 <https://w3id.org/pmd/co/PMD_0080168>		
@@ -1434,16 +1434,16 @@
 <https://w3id.org/pmd/co/PMD_0050050>		
 <https://w3id.org/pmd/co/PMD_0020381>		
 <https://w3id.org/pmd/co/PMD_0020163>		
-<https://w3id.org/pmd/glass-ontology/glasso_0000049>		
 <https://w3id.org/pmd/co/PMD_0020272>		
-<https://w3id.org/pmd/glass-ontology/glasso_0000025>		
+<https://w3id.org/pmd/glass-ontology/glasso_0000049>		
 <http://purl.obolibrary.org/obo/BFO_0000016>		
 <https://w3id.org/pmd/co/PMD_0025012>		
 <https://w3id.org/pmd/co/PMD_0001023>		
+<https://w3id.org/pmd/glass-ontology/glasso_0000025>		
 <https://w3id.org/pmd/co/PMD_0080011>		
-<https://w3id.org/pmd/glass-ontology/glasso_0000001>		
 <https://w3id.org/pmd/co/PMD_0080120>		
 <https://w3id.org/pmd/co/PMD_0025036>		
+<https://w3id.org/pmd/glass-ontology/glasso_0000001>		
 <https://w3id.org/pmd/co/PMD_0001047>		
 <https://w3id.org/pmd/co/PMD_0050098>		
 <https://w3id.org/pmd/co/PMD_0020078>		
@@ -1464,16 +1464,16 @@
 <https://w3id.org/pmd/co/PMD_0020031>		
 <http://purl.obolibrary.org/obo/CHEBI_27568>		
 <https://w3id.org/pmd/co/PMD_0020273>		
-<https://w3id.org/pmd/glass-ontology/glasso_0000048>		
 <http://purl.obolibrary.org/obo/CHEBI_33353>		
 <https://w3id.org/pmd/co/PMD_0001022>		
 <http://purl.obolibrary.org/obo/BFO_0000148>		
+<https://w3id.org/pmd/glass-ontology/glasso_0000048>		
 <http://purl.obolibrary.org/obo/CHEBI_33377>		
 <https://w3id.org/pmd/co/PMD_0080143>		
 <https://w3id.org/pmd/co/PMD_0080010>		
 <https://w3id.org/pmd/co/PMD_0025037>		
-<http://purl.obolibrary.org/obo/BFO_0000015>		
 <https://w3id.org/pmd/co/PMD_0001046>		
+<http://purl.obolibrary.org/obo/BFO_0000015>		
 <https://w3id.org/pmd/co/PMD_0020188>		
 <https://w3id.org/pmd/co/PMD_0020079>		
 <https://w3id.org/pmd/co/PMD_0020164>		

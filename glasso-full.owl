@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
-<rdf:RDF xmlns="https://w3id.org/pmd/glasso/glasso-full.owl#"
-     xml:base="https://w3id.org/pmd/glasso/glasso-full.owl"
+<rdf:RDF xmlns="https://w3id.org/pmd/glass-ontology/glasso/glasso-full.owl#"
+     xml:base="https://w3id.org/pmd/glass-ontology/glasso/glasso-full.owl"
      xmlns:co="https://w3id.org/pmd/co/"
      xmlns:dce="http://purl.org/dc/elements/1.1/"
      xmlns:obo="http://purl.obolibrary.org/obo/"
@@ -15,8 +15,8 @@
      xmlns:swrlb="http://www.w3.org/2003/11/swrlb#"
      xmlns:dcterms="http://purl.org/dc/terms/"
      xmlns:oboInOwl="http://www.geneontology.org/formats/oboInOwl#">
-    <owl:Ontology rdf:about="https://w3id.org/pmd/glasso/glasso-full.owl">
-        <owl:versionIRI rdf:resource="https://w3id.org/pmd/glasso/releases/2026-12-02/glasso-full.owl"/>
+    <owl:Ontology rdf:about="https://w3id.org/pmd/glass-ontology/glasso/glasso-full.owl">
+        <owl:versionIRI rdf:resource="https://w3id.org/pmd/glass-ontology/glasso/releases/2026-12-02/glasso-full.owl"/>
         <obo:IAO_0000116>The initial terminology and definitions were derived mainly from the SciGlass database(https://github.com/epam/SciGlass), the GlasDigital project,  Bundesanstalt für Materialforschung und -prüfung (BAM) robotic melting and analysis workflows, and Platform MaterialDigital (PMD) Core Ontology concepts.
 
 In the GlasAgent extension, additional terminology and relations are being curated from relevant DIN and ISO standards, accredited testing procedures, industrial glass manufacturing workflows, simulation methods, recycling processes, and SciGlass Next use cases. The ontology will be continuously updated through a curation process, including the addition of new concepts, refinement of existing definitions, removal of obsolete concepts, and alignment with future PMDco versions.

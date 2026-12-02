@@ -3,7 +3,7 @@ title: "Glass Ontology"
 github_org: materialdigital
 git_main_branch: main
 repo: glasdigital-ontology
-uribase: https://w3id.org/pmd
+uribase: https://w3id.org/pmd/glass-ontology
 uribase_suffix: glasso
 
 release_artefacts:

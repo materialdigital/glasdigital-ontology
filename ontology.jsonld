@@ -10471,7 +10471,7 @@
     "@id" : "http://purl.obolibrary.org/obo/IAO_0000136"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/pmd/co/PMD_0025022"
+    "@id" : "https://w3id.org/pmd/co/PMD_0000967"
   } ]
 }, {
   "@id" : "_:genid2738",
@@ -10480,16 +10480,16 @@
     "@id" : "http://purl.obolibrary.org/obo/RO_0000052"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/pmd/co/PMD_0000661"
+    "@id" : "https://w3id.org/pmd/co/PMD_0000001"
   } ]
 }, {
   "@id" : "_:genid2739",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/RO_0000052"
+    "@id" : "http://purl.obolibrary.org/obo/IAO_0000136"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/pmd/co/PMD_0000001"
+    "@id" : "https://w3id.org/pmd/co/PMD_0000967"
   } ]
 }, {
   "@id" : "_:genid274",
@@ -10516,16 +10516,16 @@
     "@id" : "http://purl.obolibrary.org/obo/RO_0000052"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/pmd/co/PMD_0000661"
+    "@id" : "https://w3id.org/pmd/co/PMD_0000001"
   } ]
 }, {
   "@id" : "_:genid2742",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/RO_0000052"
+    "@id" : "http://purl.obolibrary.org/obo/IAO_0000136"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/pmd/co/PMD_0000001"
+    "@id" : "https://w3id.org/pmd/co/PMD_0000967"
   } ]
 }, {
   "@id" : "_:genid2743",
@@ -10534,46 +10534,37 @@
     "@id" : "http://purl.obolibrary.org/obo/RO_0000052"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/pmd/co/PMD_0000661"
+    "@id" : "https://w3id.org/pmd/co/PMD_0000001"
   } ]
 }, {
   "@id" : "_:genid2744",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/RO_0000052"
+    "@id" : "https://w3id.org/pmd/co/PMD_0025006"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/pmd/co/PMD_0000001"
+    "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000030"
   } ]
 }, {
   "@id" : "_:genid2745",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/pmd/co/PMD_0025006"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/pmd/co/PMD_0020195"
-  } ]
-}, {
-  "@id" : "_:genid2746",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "http://purl.obolibrary.org/obo/RO_0000052"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
     "@id" : "https://w3id.org/pmd/co/PMD_0000001"
   } ]
 }, {
-  "@id" : "_:genid2747",
+  "@id" : "_:genid2746",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "https://w3id.org/pmd/co/PMD_0025006"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/pmd/co/PMD_0020195"
+    "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000031"
   } ]
 }, {
-  "@id" : "_:genid2748",
+  "@id" : "_:genid2747",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "http://purl.obolibrary.org/obo/RO_0000052"
@@ -10582,13 +10573,22 @@
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000040"
   } ]
 }, {
-  "@id" : "_:genid2749",
+  "@id" : "_:genid2748",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "http://purl.obolibrary.org/obo/RO_0000052"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
     "@id" : "https://w3id.org/pmd/co/PMD_0000001"
+  } ]
+}, {
+  "@id" : "_:genid2749",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/RO_0000052"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/BFO_0000040"
   } ]
 }, {
   "@id" : "_:genid2750",
@@ -10606,7 +10606,7 @@
     "@id" : "http://purl.obolibrary.org/obo/RO_0000052"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/BFO_0000040"
+    "@id" : "https://w3id.org/pmd/co/PMD_0000001"
   } ]
 }, {
   "@id" : "_:genid2752",
@@ -10633,25 +10633,25 @@
     "@id" : "http://purl.obolibrary.org/obo/RO_0000052"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/pmd/co/PMD_0000001"
+    "@id" : "http://purl.obolibrary.org/obo/BFO_0000040"
   } ]
 }, {
   "@id" : "_:genid2755",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/RO_0000052"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/pmd/co/PMD_0000001"
-  } ]
-}, {
-  "@id" : "_:genid2756",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "http://purl.obolibrary.org/obo/OBI_0000299"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000040"
+  } ]
+}, {
+  "@id" : "_:genid2756",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/BFO_0000132"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/pmd/co/PMD_0020195"
   } ]
 }, {
   "@id" : "_:genid2757",
@@ -10664,25 +10664,16 @@
   } ]
 }, {
   "@id" : "_:genid2758",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/BFO_0000132"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/pmd/co/PMD_0020195"
-  } ]
-}, {
-  "@id" : "_:genid2759",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#intersectionOf" : [ {
     "@list" : [ {
-      "@id" : "_:genid2763"
+      "@id" : "_:genid2762"
     }, {
-      "@id" : "_:genid2761"
+      "@id" : "_:genid2760"
     } ]
   } ]
 }, {
-  "@id" : "_:genid2761",
+  "@id" : "_:genid2760",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000117"
@@ -10691,7 +10682,7 @@
     "@id" : "https://w3id.org/pmd/co/PMD_0025011"
   } ]
 }, {
-  "@id" : "_:genid2763",
+  "@id" : "_:genid2762",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000117"
@@ -10700,7 +10691,7 @@
     "@id" : "https://w3id.org/pmd/co/PMD_0025010"
   } ]
 }, {
-  "@id" : "_:genid2764",
+  "@id" : "_:genid2763",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "http://purl.obolibrary.org/obo/RO_0009006"
@@ -10709,7 +10700,7 @@
     "@id" : "https://w3id.org/pmd/co/PMD_0080134"
   } ]
 }, {
-  "@id" : "_:genid2765",
+  "@id" : "_:genid2764",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "http://purl.obolibrary.org/obo/RO_0009006"
@@ -10718,7 +10709,7 @@
     "@id" : "https://w3id.org/pmd/co/PMD_0080133"
   } ]
 }, {
-  "@id" : "_:genid2766",
+  "@id" : "_:genid2765",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "http://purl.obolibrary.org/obo/OBI_0000293"
@@ -10727,7 +10718,7 @@
     "@id" : "https://w3id.org/pmd/co/PMD_0020293"
   } ]
 }, {
-  "@id" : "_:genid2767",
+  "@id" : "_:genid2766",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "http://purl.obolibrary.org/obo/RO_0009006"
@@ -10736,7 +10727,7 @@
     "@id" : "https://w3id.org/pmd/co/PMD_0000597"
   } ]
 }, {
-  "@id" : "_:genid2768",
+  "@id" : "_:genid2767",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "http://purl.obolibrary.org/obo/OBI_0000293"
@@ -10745,13 +10736,22 @@
     "@id" : "https://w3id.org/pmd/co/PMD_0020289"
   } ]
 }, {
-  "@id" : "_:genid2769",
+  "@id" : "_:genid2768",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "http://purl.obolibrary.org/obo/RO_0009006"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
     "@id" : "https://w3id.org/pmd/co/PMD_0080121"
+  } ]
+}, {
+  "@id" : "_:genid2769",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/RO_0009006"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/pmd/co/PMD_0080077"
   } ]
 }, {
   "@id" : "_:genid277",
@@ -10769,7 +10769,7 @@
     "@id" : "http://purl.obolibrary.org/obo/RO_0009006"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/pmd/co/PMD_0080077"
+    "@id" : "https://w3id.org/pmd/co/PMD_0080075"
   } ]
 }, {
   "@id" : "_:genid2771",
@@ -10778,7 +10778,7 @@
     "@id" : "http://purl.obolibrary.org/obo/RO_0009006"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/pmd/co/PMD_0080075"
+    "@id" : "https://w3id.org/pmd/co/PMD_0020146"
   } ]
 }, {
   "@id" : "_:genid2772",
@@ -10787,7 +10787,7 @@
     "@id" : "http://purl.obolibrary.org/obo/RO_0009006"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/pmd/co/PMD_0020146"
+    "@id" : "https://w3id.org/pmd/co/PMD_0080093"
   } ]
 }, {
   "@id" : "_:genid2773",
@@ -10796,7 +10796,7 @@
     "@id" : "http://purl.obolibrary.org/obo/RO_0009006"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/pmd/co/PMD_0080093"
+    "@id" : "https://w3id.org/pmd/co/PMD_0020005"
   } ]
 }, {
   "@id" : "_:genid2774",
@@ -10805,7 +10805,7 @@
     "@id" : "http://purl.obolibrary.org/obo/RO_0009006"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/pmd/co/PMD_0020005"
+    "@id" : "https://w3id.org/pmd/co/PMD_0080114"
   } ]
 }, {
   "@id" : "_:genid2775",
@@ -10814,19 +10814,10 @@
     "@id" : "http://purl.obolibrary.org/obo/RO_0009006"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/pmd/co/PMD_0080114"
-  } ]
-}, {
-  "@id" : "_:genid2776",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/RO_0009006"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
     "@id" : "https://w3id.org/pmd/co/PMD_0000942"
   } ]
 }, {
-  "@id" : "_:genid2777",
+  "@id" : "_:genid2776",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "http://purl.obolibrary.org/obo/OBI_0000293"
@@ -10835,7 +10826,7 @@
     "@id" : "https://w3id.org/pmd/co/PMD_0020293"
   } ]
 }, {
-  "@id" : "_:genid2778",
+  "@id" : "_:genid2777",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "http://purl.obolibrary.org/obo/RO_0009006"
@@ -10844,13 +10835,22 @@
     "@id" : "https://w3id.org/pmd/co/PMD_0020308"
   } ]
 }, {
-  "@id" : "_:genid2779",
+  "@id" : "_:genid2778",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "http://purl.obolibrary.org/obo/RO_0009006"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
     "@id" : "https://w3id.org/pmd/co/PMD_0080080"
+  } ]
+}, {
+  "@id" : "_:genid2779",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/RO_0009006"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/pmd/co/PMD_0080202"
   } ]
 }, {
   "@id" : "_:genid278",
@@ -10869,7 +10869,7 @@
     "@id" : "http://purl.obolibrary.org/obo/RO_0009006"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/pmd/co/PMD_0080202"
+    "@id" : "https://w3id.org/pmd/co/PMD_0080204"
   } ]
 }, {
   "@id" : "_:genid2781",
@@ -10878,7 +10878,7 @@
     "@id" : "http://purl.obolibrary.org/obo/RO_0009006"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/pmd/co/PMD_0080204"
+    "@id" : "https://w3id.org/pmd/co/PMD_0000618"
   } ]
 }, {
   "@id" : "_:genid2782",
@@ -10887,52 +10887,52 @@
     "@id" : "http://purl.obolibrary.org/obo/RO_0009006"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/pmd/co/PMD_0000618"
+    "@id" : "https://w3id.org/pmd/co/PMD_0080196"
   } ]
 }, {
   "@id" : "_:genid2783",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/RO_0009006"
+    "@id" : "http://purl.obolibrary.org/obo/OBI_0000293"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/pmd/co/PMD_0080196"
+    "@id" : "https://w3id.org/pmd/co/PMD_0000661"
   } ]
 }, {
   "@id" : "_:genid2784",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/OBI_0000293"
+    "@id" : "http://purl.obolibrary.org/obo/RO_0009006"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/pmd/co/PMD_0000661"
+    "@id" : "https://w3id.org/pmd/co/PMD_0080174"
   } ]
 }, {
   "@id" : "_:genid2785",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/RO_0009006"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/pmd/co/PMD_0080174"
-  } ]
-}, {
-  "@id" : "_:genid2786",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "http://purl.obolibrary.org/obo/OBI_0000293"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
     "@id" : "https://w3id.org/pmd/co/PMD_0000661"
   } ]
 }, {
-  "@id" : "_:genid2787",
+  "@id" : "_:genid2786",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
     "@id" : "http://purl.obolibrary.org/obo/RO_0009006"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
     "@id" : "https://w3id.org/pmd/co/PMD_0080174"
+  } ]
+}, {
+  "@id" : "_:genid2787",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/OBI_0000293"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/pmd/co/PMD_0000661"
   } ]
 }, {
   "@id" : "_:genid2788",
@@ -54614,9 +54614,11 @@
     "@value" : "critical cooling rate"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/pmd/co/PMD_0060009"
-  }, {
-    "@id" : "_:genid2737"
+    "@id" : "https://w3id.org/pmd/co/PMD_0020335"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#comment" : [ {
+    "@language" : "en",
+    "@value" : "The value depends on the cooling protocol and on the criterion for 'no visible signs of crystallization'. Both should be recorded with the value. Related process attribute: PMDco 'cooling rate' (PMD_0025022)."
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -54633,9 +54635,9 @@
     "@value" : "dilatometric softening temperature"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/pmd/co/PMD_0000967"
+    "@id" : "https://w3id.org/pmd/co/PMD_0060009"
   }, {
-    "@id" : "_:genid2738"
+    "@id" : "_:genid2737"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -54656,14 +54658,7 @@
   }, {
     "@id" : "https://w3id.org/pmd/co/PMD_0023004"
   }, {
-    "@id" : "_:genid2739"
-  } ],
-  "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
-    "@language" : "en",
-    "@value" : "elastic modulus"
-  }, {
-    "@language" : "en",
-    "@value" : "modulus of elasticity"
+    "@id" : "_:genid2738"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -54680,13 +54675,17 @@
     "@value" : "fictive temperature"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/pmd/co/PMD_0000967"
+    "@id" : "https://w3id.org/pmd/co/PMD_0060009"
   }, {
-    "@id" : "_:genid2740"
+    "@id" : "_:genid2739"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#comment" : [ {
+    "@language" : "en",
+    "@value" : "Symbol T_f. The value depends on the thermal history of the glass. A single fictive temperature is an approximation; the value can depend on the property used to determine it"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
-    "@value" : "a temperature that characterises the structural state of a glass, defined as the temperature at which the glass would be in equilibrium with the supercooled liquid if it were cooled infinitely slowly"
+    "@value" : "The temperature at which the structure of a glass would be in equilibrium, that is, the temperature at which the supercooled liquid has the structure that is frozen into the glass."
   } ]
 }, {
   "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000008",
@@ -54700,7 +54699,7 @@
   }, {
     "@id" : "https://w3id.org/pmd/co/PMD_0023004"
   }, {
-    "@id" : "_:genid2741"
+    "@id" : "_:genid2740"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -54721,7 +54720,7 @@
   }, {
     "@id" : "https://w3id.org/pmd/co/PMD_0023004"
   }, {
-    "@id" : "_:genid2742"
+    "@id" : "_:genid2741"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -54738,13 +54737,13 @@
     "@value" : "liquidus temperature"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/pmd/co/PMD_0000967"
+    "@id" : "https://w3id.org/pmd/co/PMD_0060009"
   }, {
-    "@id" : "_:genid2743"
+    "@id" : "_:genid2742"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
-    "@value" : "Liquidus temperature is a state of matter boundary realised by the transition from a mixture of solid crystals and liquid to a completely liquid state upon heating, or the inverse upon cooling, in a multi‑component system"
+    "@value" : "The maximum temperature at which equilibrium exists between the molten glass and its primary crystalline phase."
   } ]
 }, {
   "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000011",
@@ -54761,7 +54760,11 @@
   }, {
     "@id" : "https://w3id.org/pmd/co/PMD_0023004"
   }, {
-    "@id" : "_:genid2744"
+    "@id" : "_:genid2743"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#comment" : [ {
+    "@language" : "en",
+    "@value" : "Mechanical loss angle. Its tangent is PMDco 'loss tangent' (PMD_0080148). The dielectric loss angle is not covered by this class."
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -54780,7 +54783,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/pmd/co/PMD_0025024"
   }, {
-    "@id" : "_:genid2745"
+    "@id" : "_:genid2744"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -54836,7 +54839,7 @@
   }, {
     "@id" : "https://w3id.org/pmd/co/PMD_0023004"
   }, {
-    "@id" : "_:genid2746"
+    "@id" : "_:genid2745"
   } ],
   "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
     "@language" : "en",
@@ -54866,9 +54869,13 @@
     "@language" : "en",
     "@value" : "molar weight"
   } ],
+  "http://www.w3.org/2004/02/skos/core#comment" : [ {
+    "@language" : "en",
+    "@value" : "The value depends on the components in which the composition is expressed (for a glass usually oxides or halides). The basis must be given with the value. Typical unit: g/mol."
+  } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
-    "@value" : "Molar mass is an intensive quality of a pure substance that expresses the mass per amount of substance, typically in grams per mole"
+    "@value" : "Molar mass is an intensive property of a portion of matter that expresses its mass divided by its amount of substance; for a material of several components, such as most glasses, it is the mean of the molar masses of the components, weighted by their mole fractions"
   } ]
 }, {
   "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000017",
@@ -54885,7 +54892,7 @@
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
-    "@value" : "Molar volume is an intensive quality of a pure substance that expresses the volume occupied by one mole of the substance under specified conditions"
+    "@value" : "Molar volume is an intensive property of a portion of matter that expresses its volume divided by its amount of substance, which is equal to its molar mass divided by its density, under specified conditions."
   } ]
 }, {
   "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000018",
@@ -54895,16 +54902,20 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
-    "@value" : "nucleation rate"
+    "@value" : "crystal nucleation rate"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/pmd/co/PMD_0000008"
   }, {
-    "@id" : "_:genid2747"
+    "@id" : "_:genid2746"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
+    "@language" : "en",
+    "@value" : "nucleation rate"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
-    "@value" : "Nucleation rate is a process attribute that quantifies the number of stable nuclei formed per unit volume per unit time during a phase transformation or crystallisation process ;"
+    "@value" : "Crystal nucleation rate is a process attribute that quantifies the number of stable crystal nuclei formed per unit volume per unit time during a crystal nucleation process."
   } ]
 }, {
   "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000019",
@@ -54919,7 +54930,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/pmd/co/PMD_0000877"
   }, {
-    "@id" : "_:genid2748"
+    "@id" : "_:genid2747"
   } ],
   "http://www.w3.org/2004/02/skos/core#comment" : [ {
     "@language" : "en",
@@ -54941,7 +54952,7 @@
   }, {
     "@id" : "https://w3id.org/pmd/co/PMD_0023004"
   }, {
-    "@id" : "_:genid2749"
+    "@id" : "_:genid2748"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -54960,7 +54971,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/pmd/co/PMD_0020311"
   }, {
-    "@id" : "_:genid2750"
+    "@id" : "_:genid2749"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -54979,7 +54990,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/pmd/co/PMD_0000972"
   }, {
-    "@id" : "_:genid2751"
+    "@id" : "_:genid2750"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -54997,32 +55008,15 @@
   }, {
     "@id" : "https://w3id.org/pmd/co/PMD_0023004"
   }, {
-    "@id" : "_:genid2752"
+    "@id" : "_:genid2751"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
+    "@language" : "en",
+    "@value" : "specific electrical resistivity"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
     "@value" : "Electrical resistivity is the resistance of a material of unit length and unit cross‑sectional area"
-  } ]
-}, {
-  "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000024",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
-    "@value" : "SciGlass 7.0"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "specific electrical resistivity"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/pmd/co/PMD_0020312"
-  }, {
-    "@id" : "https://w3id.org/pmd/co/PMD_0023004"
-  }, {
-    "@id" : "_:genid2753"
-  } ],
-  "http://www.w3.org/2004/02/skos/core#definition" : [ {
-    "@language" : "en",
-    "@value" : "Specific electrical resistivity is an electrical property that quantifies a material’s opposition to electric current, defined as the reciprocal of electrical conductivity, typically expressed in ohm·metres"
   } ]
 }, {
   "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000025",
@@ -55039,7 +55033,7 @@
   }, {
     "@id" : "https://w3id.org/pmd/co/PMD_0023004"
   }, {
-    "@id" : "_:genid2754"
+    "@id" : "_:genid2752"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -55060,7 +55054,7 @@
   }, {
     "@id" : "https://w3id.org/pmd/co/PMD_0023004"
   }, {
-    "@id" : "_:genid2755"
+    "@id" : "_:genid2753"
   } ],
   "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
     "@language" : "en",
@@ -55081,11 +55075,17 @@
     "@value" : "surface electrical conductivity"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://w3id.org/pmd/co/PMD_0000620"
+    "@id" : "https://w3id.org/pmd/co/PMD_0020312"
+  }, {
+    "@id" : "_:genid2754"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#comment" : [ {
+    "@language" : "en",
+    "@value" : "Unit: siemens (S). It is the reciprocal of the surface resistivity (ohm per square) and is not a kind of bulk electrical conductivity (S/m)."
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
-    "@value" : "Surface electrical conductivity is an electrical property that quantifies the ability of a material’s surface layer to conduct electric current, often distinguished from bulk conductivity"
+    "@value" : "Surface electrical conductivity is an electromagnetic property that quantifies the ability of the surface layer of a material to conduct electric current, expressed as the electrical conductance of a square of the surface measured between two opposite sides of the square."
   } ]
 }, {
   "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000028",
@@ -55111,7 +55111,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://purl.obolibrary.org/obo/COB_0000035"
   }, {
-    "@id" : "_:genid2756"
+    "@id" : "_:genid2755"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -55130,7 +55130,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/pmd/co/PMD_0020252"
   }, {
-    "@id" : "_:genid2757"
+    "@id" : "_:genid2756"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -55144,16 +55144,20 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
-    "@value" : "nucleation"
+    "@value" : "crystal nucleation"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000015"
   }, {
-    "@id" : "_:genid2758"
+    "@id" : "_:genid2757"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
+    "@language" : "en",
+    "@value" : "nucleation"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
-    "@value" : "Nucleation is the first step in the formation of either a new thermodynamic phase or a new structure via self-assembly or self-organization. Nucleation is typically defined to be the process that determines how long an observer has to wait before the new phase or self-organized structure appears."
+    "@value" : "Crystal nucleation is the first step in the formation of a crystalline phase, in which nuclei of the new phase form that are large enough to grow, in a liquid, a melt or a glass."
   } ]
 }, {
   "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000032",
@@ -55165,9 +55169,20 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/pmd/co/PMD_0000614"
   } ],
+  "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
+    "@language" : "en",
+    "@value" : "score-and-break cutting"
+  }, {
+    "@language" : "en",
+    "@value" : "scoring and breaking"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#comment" : [ {
+    "@language" : "en",
+    "@value" : "Cutting by sawing, grinding, water jet or laser is not covered by this class. See PMDco 'separating' (PMD_0000927) and its subclasses."
+  } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
-    "@value" : "A planned process that has the objective to reduce or eliminate the release of harmful substances from a source into the atmosphere."
+    "@value" : "Cutting is a dividing process in which a glass article is separated along an intended line by first scoring its surface with a hard tool, such as a cutting wheel or a diamond, which creates a shallow crack along the line, and then applying a mechanical or thermal stress that drives this crack through the thickness of the glass."
   } ]
 }, {
   "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000033",
@@ -55179,11 +55194,22 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/pmd/co/PMD_0000779"
   }, {
-    "@id" : "_:genid2759"
+    "@id" : "_:genid2758"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
+    "@language" : "en",
+    "@value" : "thermal tempering"
+  }, {
+    "@language" : "en",
+    "@value" : "thermal toughening"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#comment" : [ {
+    "@language" : "en",
+    "@value" : "Chemical strengthening by ion exchange is a different process. See PMDco 'ion-exchange hardening' (PMD_0000104)."
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
-    "@value" : "a heat-treatment process used to improve the toughness and reduce the brittleness of hardened metals, especially steel, by reheating them to a controlled temperature and then cooling them."
+    "@value" : "Tempering is a heat treatment process in which a glass article is heated to a temperature above its glass transition temperature and then cooled rapidly at its surfaces, usually with air jets, so that the surfaces are left in permanent compressive stress, balanced by tensile stress in the interior, which increases the strength and the thermal shock resistance of the article."
   } ]
 }, {
   "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000034",
@@ -55195,7 +55221,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/pmd/co/PMD_0001010"
   }, {
-    "@id" : "_:genid2764"
+    "@id" : "_:genid2763"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -55211,7 +55237,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/pmd/co/PMD_0000554"
   }, {
-    "@id" : "_:genid2765"
+    "@id" : "_:genid2764"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -55241,9 +55267,9 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://purl.obolibrary.org/obo/OBI_0000070"
   }, {
-    "@id" : "_:genid2766"
+    "@id" : "_:genid2765"
   }, {
-    "@id" : "_:genid2767"
+    "@id" : "_:genid2766"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -55259,13 +55285,17 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/pmd/co/PMD_0000957"
   }, {
-    "@id" : "_:genid2768"
+    "@id" : "_:genid2767"
   }, {
-    "@id" : "_:genid2769"
+    "@id" : "_:genid2768"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#comment" : [ {
+    "@language" : "en",
+    "@value" : "Applies to porous materials. Gas permeation through dense glass, which takes place by solution and diffusion, is not covered by this class"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
-    "@value" : "A gas permeability analyzing process is a chemical property analyzing process that measures the rate of gas flow through a porous material under a defined pressure gradient, and calculates the permeability coefficient (e.g., in darcy or m²) according to Darcy’s law, typically using a permeameter."
+    "@value" : "A gas permeability analyzing process is a structural property analyzing process that measures the rate of gas flow through a porous material under a defined pressure gradient, and calculates the permeability coefficient (e.g., in darcy or m²) according to Darcy’s law, typically using a permeameter."
   } ]
 }, {
   "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000039",
@@ -55277,7 +55307,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/pmd/co/PMD_0000878"
   }, {
-    "@id" : "_:genid2770"
+    "@id" : "_:genid2769"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -55293,11 +55323,11 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/pmd/co/PMD_0000878"
   }, {
-    "@id" : "_:genid2771"
+    "@id" : "_:genid2770"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
-    "@value" : "An optical property analyzing process is an assay that assesses the optical characteristics of materials, such as refractive index, absorption, transmission, reflectivity, and luminescence."
+    "@value" : "A light transmission analyzing process is an optical property analyzing process that determines the optical transmittance of a specimen by measuring the radiant power transmitted through it in relation to the incident radiant power."
   } ]
 }, {
   "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000041",
@@ -55309,7 +55339,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/pmd/co/PMD_0000554"
   }, {
-    "@id" : "_:genid2772"
+    "@id" : "_:genid2771"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -55325,11 +55355,11 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/pmd/co/PMD_0000878"
   }, {
-    "@id" : "_:genid2773"
+    "@id" : "_:genid2772"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
-    "@value" : "A polariscopic analyzing process is an optical property analyzing process that measures the optical retardation (birefringence) in a transparent material by passing polarized light through the specimen and analyzing the resulting interference pattern, thereby determining the magnitude and distribution of residual stress."
+    "@value" : "A polariscopic analyzing process is an optical property analyzing process in which polarized light is passed through a transparent specimen and the resulting interference pattern is analyzed to determine the optical retardation; the birefringence of the specimen is the retardation divided by the length of the light path through it."
   } ]
 }, {
   "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000043",
@@ -55341,7 +55371,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/pmd/co/PMD_0000957"
   }, {
-    "@id" : "_:genid2774"
+    "@id" : "_:genid2773"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -55357,7 +55387,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/pmd/co/PMD_0000878"
   }, {
-    "@id" : "_:genid2775"
+    "@id" : "_:genid2774"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -55373,7 +55403,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/pmd/co/PMD_0000957"
   }, {
-    "@id" : "_:genid2776"
+    "@id" : "_:genid2775"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -55389,9 +55419,9 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/pmd/co/PMD_0000611"
   }, {
-    "@id" : "_:genid2777"
+    "@id" : "_:genid2776"
   }, {
-    "@id" : "_:genid2778"
+    "@id" : "_:genid2777"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -55407,7 +55437,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/pmd/co/PMD_0000982"
   }, {
-    "@id" : "_:genid2779"
+    "@id" : "_:genid2778"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -55423,7 +55453,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/pmd/co/PMD_0000849"
   }, {
-    "@id" : "_:genid2780"
+    "@id" : "_:genid2779"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -55439,7 +55469,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/pmd/co/PMD_0000957"
   }, {
-    "@id" : "_:genid2781"
+    "@id" : "_:genid2780"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -55448,9 +55478,6 @@
 }, {
   "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000050",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
-    "@value" : "https://www.imce.eu/products/rfda-professional"
-  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "resonant frequency and damping analysis"
@@ -55458,11 +55485,11 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/pmd/co/PMD_0000849"
   }, {
-    "@id" : "_:genid2782"
+    "@id" : "_:genid2781"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
-    "@value" : "Resonant Frequency and Damping Analysis (RFDA) professional system measures the resonant frequencies and internal friction or damping of samples and calculates the Youngs modulus, shear modulus, Poissons ratio of rectangular bars, cylindrical rods and discs according to the ASTM E1876-15 standard.  non-destructive test method.  measurement of the resonance frequency and its decay behaviour after a short mechanical impulse.  determination of elasticity and shear modulus, the lateral contraction number and damping."
+    "@value" : "A mechanical property analyzing process that determines elastic properties and damping of a specimen from its resonant frequencies and the decay of the vibration after a short mechanical impulse."
   } ]
 }, {
   "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000051",
@@ -55491,7 +55518,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/pmd/co/PMD_0000987"
   }, {
-    "@id" : "_:genid2783"
+    "@id" : "_:genid2782"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -55507,9 +55534,9 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/pmd/co/PMD_0001005"
   }, {
-    "@id" : "_:genid2784"
+    "@id" : "_:genid2783"
   }, {
-    "@id" : "_:genid2785"
+    "@id" : "_:genid2784"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -55525,9 +55552,9 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/pmd/co/PMD_0001005"
   }, {
-    "@id" : "_:genid2786"
+    "@id" : "_:genid2785"
   }, {
-    "@id" : "_:genid2787"
+    "@id" : "_:genid2786"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -55543,6 +55570,8 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/pmd/co/PMD_0001005"
   }, {
+    "@id" : "_:genid2787"
+  }, {
     "@id" : "_:genid2788"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
@@ -55557,12 +55586,16 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
-    "@value" : "ion diffusion"
+    "@value" : "glass ion diffusion"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/pmd/co/PMD_0020194"
   }, {
     "@id" : "_:genid2789"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
+    "@language" : "en",
+    "@value" : "ion diffusion"
   } ],
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
@@ -55596,10 +55629,10 @@
     "@value" : "The Glass Ontology was originally developed in the GlasDigital project to provide an ontology-based digital infrastructure for data-driven glass development. It represents glass-related terminology, material properties, process parameters, manufacturing steps, analysis procedures, and SciGlass-derived data in a semantic and interoperable form.\n\nWithin the GlasAgent project, the ontology is being extended to cover the full digital representation of glass development, including relevant DIN and ISO standards, raw materials, industrial glass manufacturing processes, analytical and testing methods, computer simulation workflows, recycling processes, and the life cycle of prototypical glass products.\n\nA practical use case of the ontology is its integration with the SciGlass Next platform and semantic data infrastructure, enabling structured search, data harmonization, metadata representation, and future connection to software-agent-based workflows for glass design and optimization.\n\nThe ontology is based on PMD Core Ontology concepts and is intended to remain aligned with future PMDco developments."
   } ],
   "http://www.w3.org/2002/07/owl#versionIRI" : [ {
-    "@id" : "https://w3id.org/pmd/glasso/releases/2026-12-01/glasso.ttl"
+    "@id" : "https://w3id.org/pmd/glasso/releases/2026-12-02/glasso.ttl"
   } ],
   "http://www.w3.org/2002/07/owl#versionInfo" : [ {
-    "@value" : "2026-12-01"
+    "@value" : "2026-12-02"
   } ]
 }, {
   "@id" : "urn:swrl:var#d",

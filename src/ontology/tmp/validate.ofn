@@ -16,7 +16,7 @@ Prefix(oboInOwl:=<http://www.geneontology.org/formats/oboInOwl#>)
 
 
 Ontology(<https://w3id.org/pmd/glasso.owl>
-<https://w3id.org/pmd/glasso/releases/2026-12-01/glasso.owl>
+<https://w3id.org/pmd/glasso/releases/2026-12-02/glasso.owl>
 Annotation(obo:IAO_0000116 "The initial terminology and definitions were derived mainly from the SciGlass database(https://github.com/epam/SciGlass), the GlasDigital project,  Bundesanstalt für Materialforschung und -prüfung (BAM) robotic melting and analysis workflows, and Platform MaterialDigital (PMD) Core Ontology concepts.
 
 In the GlasAgent extension, additional terminology and relations are being curated from relevant DIN and ISO standards, accredited testing procedures, industrial glass manufacturing workflows, simulation methods, recycling processes, and SciGlass Next use cases. The ontology will be continuously updated through a curation process, including the addition of new concepts, refinement of existing definitions, removal of obsolete concepts, and alignment with future PMDco versions.
@@ -37,7 +37,7 @@ Within the GlasAgent project, the ontology is being extended to cover the full d
 A practical use case of the ontology is its integration with the SciGlass Next platform and semantic data infrastructure, enabling structured search, data harmonization, metadata representation, and future connection to software-agent-based workflows for glass design and optimization.
 
 The ontology is based on PMD Core Ontology concepts and is intended to remain aligned with future PMDco developments.")
-Annotation(owl:versionInfo "2026-12-01")
+Annotation(owl:versionInfo "2026-12-02")
 
 Declaration(Class(obo:BFO_0000001))
 Declaration(Class(obo:BFO_0000002))
@@ -1488,7 +1488,6 @@ Declaration(Class(<https://w3id.org/pmd/glass-ontology/glasso_0000020>))
 Declaration(Class(<https://w3id.org/pmd/glass-ontology/glasso_0000021>))
 Declaration(Class(<https://w3id.org/pmd/glass-ontology/glasso_0000022>))
 Declaration(Class(<https://w3id.org/pmd/glass-ontology/glasso_0000023>))
-Declaration(Class(<https://w3id.org/pmd/glass-ontology/glasso_0000024>))
 Declaration(Class(<https://w3id.org/pmd/glass-ontology/glasso_0000025>))
 Declaration(Class(<https://w3id.org/pmd/glass-ontology/glasso_0000026>))
 Declaration(Class(<https://w3id.org/pmd/glass-ontology/glasso_0000027>))
@@ -4464,7 +4463,7 @@ EquivalentClasses(obo:IAO_0020010 ObjectIntersectionOf(obo:COB_0000035 ObjectSom
 SubClassOf(obo:IAO_0020010 obo:COB_0000035)
 SubClassOf(obo:IAO_0020010 ObjectSomeValuesFrom(obo:OBI_0000299 obo:IAO_0020000))
 
-# Class: obo:NCBITaxon_9606 (homo sapiens)
+# Class: obo:NCBITaxon_9606 (Homo sapiens)
 
 AnnotationAssertion(rdfs:label obo:NCBITaxon_9606 "Homo sapiens")
 AnnotationAssertion(rdfs:label obo:NCBITaxon_9606 "homo sapiens")
@@ -4946,7 +4945,7 @@ AnnotationAssertion(skos:example co:PMD_0000053 "The process of melting aluminum
 SubClassOf(co:PMD_0000053 obo:COB_0000035)
 SubClassOf(co:PMD_0000053 ObjectIntersectionOf(co:PMD_0000547 ObjectSomeValuesFrom(obo:OBI_0000293 obo:BFO_0000040) ObjectSomeValuesFrom(obo:OBI_0000299 co:PMD_0020139)))
 
-# Class: co:PMD_0000054 (Heizfunktion)
+# Class: co:PMD_0000054 (heating function)
 
 AnnotationAssertion(obo:IAO_0000114 co:PMD_0000054 obo:IAO_0000122)
 AnnotationAssertion(obo:IAO_0000117 co:PMD_0000054 "PERSON: Joerg Waitelonis")
@@ -5819,7 +5818,7 @@ AnnotationAssertion(skos:definition co:PMD_0000564 "Eine Unterfunktion der Besch
 AnnotationAssertion(co:PMD_0000060 co:PMD_0000564 "true"^^xsd:boolean)
 SubClassOf(co:PMD_0000564 co:PMD_0000575)
 
-# Class: co:PMD_0000565 (Beschichten Durch Löten)
+# Class: co:PMD_0000565 (coating by soldering)
 
 AnnotationAssertion(rdfs:label co:PMD_0000565 "Beschichten Durch Löten"@de)
 AnnotationAssertion(rdfs:label co:PMD_0000565 "coating by soldering"@en)
@@ -6193,7 +6192,7 @@ SubClassOf(co:PMD_0000604 co:PMD_0023004)
 SubClassOf(co:PMD_0000604 ObjectSomeValuesFrom(obo:RO_0000080 co:PMD_0000000))
 DisjointClasses(co:PMD_0000604 co:PMD_0000620)
 
-# Class: co:PMD_0000605 (differential scanning calorimeter)
+# Class: co:PMD_0000605 (Differential-Scanning-Kalorimeter)
 
 AnnotationAssertion(obo:IAO_0000114 co:PMD_0000605 obo:IAO_0000122)
 AnnotationAssertion(obo:IAO_0000117 co:PMD_0000605 "PERSON: Joerg Waitelonis")
@@ -6623,7 +6622,7 @@ AnnotationAssertion(skos:definition co:PMD_0000649 "Ein Umform Prozess, bei dem 
 AnnotationAssertion(skos:example co:PMD_0000649 "Stripping, Deep Drawing, Spinning"@en)
 SubClassOf(co:PMD_0000649 co:PMD_0000646)
 
-# Class: co:PMD_0000650 (forming under compressive conditions)
+# Class: co:PMD_0000650 (Druckumformen)
 
 AnnotationAssertion(obo:IAO_0000119 co:PMD_0000650 "Official definition can be found in: DIN 8583-1"@en)
 AnnotationAssertion(dcterms:source co:PMD_0000650 "Offizielle Definition findet man in: DIN 8583-1"@de)
@@ -6677,7 +6676,7 @@ EquivalentClasses(co:PMD_0000654 ObjectIntersectionOf(co:PMD_0000000 ObjectSomeV
 SubClassOf(co:PMD_0000654 co:PMD_0000000)
 SubClassOf(co:PMD_0000654 ObjectSomeValuesFrom(obo:BFO_0000050 ObjectIntersectionOf(obo:BFO_0000030 ObjectSomeValuesFrom(obo:RO_0000085 obo:BFO_0000034))))
 
-# Class: co:PMD_0000655 (Ofen)
+# Class: co:PMD_0000655 (furnace)
 
 AnnotationAssertion(obo:IAO_0000114 co:PMD_0000655 obo:IAO_0000122)
 AnnotationAssertion(obo:IAO_0000117 co:PMD_0000655 "PERSON: Joerg Waitelonis")
@@ -7139,7 +7138,7 @@ AnnotationAssertion(skos:definition co:PMD_0000799 "A device used for analyzing 
 AnnotationAssertion(skos:definition co:PMD_0000799 "Ein Gerät zur Analyse von Ionen in einer Probe zur Bestimmung ihrer Zusammensetzung und Konzentration."@de)
 SubClassOf(co:PMD_0000799 co:PMD_0000602)
 
-# Class: co:PMD_0000800 (Ionenspektroskopie)
+# Class: co:PMD_0000800 (ion spectroscopy)
 
 AnnotationAssertion(obo:IAO_0000114 co:PMD_0000800 obo:IAO_0000122)
 AnnotationAssertion(obo:IAO_0000117 co:PMD_0000800 "PERSON: Joerg Waitelonis")
@@ -7520,7 +7519,7 @@ AnnotationAssertion(owl:deprecated co:PMD_0000848 "true"^^xsd:boolean)
 AnnotationAssertion(skos:definition co:PMD_0000848 "DEPRECATED A mechanical property is a material property which is a characteristic of material M. Mechanical property has realization in a stimulating process (in most cases, application of mechanical load), and the stimulating process is an occurent part of another process, in which an object O that is an instance of M participates."@en)
 AnnotationAssertion(skos:definition co:PMD_0000848 "DEPRECATED Eine mechanische Eigenschaft ist eine Materialeigenschaft, die eine Eigenschaft des Materials M ist. Eine mechanische Eigenschaft wird in einem stimulierenden Prozess (in den meisten Fällen durch Anwendung einer mechanischen Belastung) verwirklicht, und der stimulierende Prozess ist ein stattfindender Teil eines anderen Prozesses, an dem ein Objekt O, das eine Instanz von M ist, teilnimmt."@de)
 
-# Class: co:PMD_0000849 (mechanical property analyzing process)
+# Class: co:PMD_0000849 (Mechanische Eigenschaften Analyseverfahren)
 
 AnnotationAssertion(obo:IAO_0000114 co:PMD_0000849 obo:IAO_0000122)
 AnnotationAssertion(obo:IAO_0000117 co:PMD_0000849 "PERSON: Joerg Waitelonis")
@@ -7712,7 +7711,7 @@ AnnotationAssertion(skos:definition co:PMD_0000874 "A microscope that uses visib
 AnnotationAssertion(skos:definition co:PMD_0000874 "Ein Mikroskop, das sichtbares Licht und Linsen verwendet, um kleine Objekte oder Details zu vergrößern und zu betrachten."@de)
 SubClassOf(co:PMD_0000874 co:PMD_0000855)
 
-# Class: co:PMD_0000875 (Optische Mikroskopie)
+# Class: co:PMD_0000875 (optical microscopy)
 
 AnnotationAssertion(obo:IAO_0000114 co:PMD_0000875 obo:IAO_0000122)
 AnnotationAssertion(obo:IAO_0000117 co:PMD_0000875 "PERSON: Joerg Waitelonis")
@@ -7905,7 +7904,7 @@ AnnotationAssertion(skos:definition co:PMD_0000899 "Ein Herstellungsprozess, der
 AnnotationAssertion(skos:example co:PMD_0000899 "Casting, Sintering"@en)
 SubClassOf(co:PMD_0000899 co:PMD_0000833)
 
-# Class: co:PMD_0000900 (Urformen Durch Additive Fertigung)
+# Class: co:PMD_0000900 (primary shaping by additive manufacturing)
 
 AnnotationAssertion(rdfs:label co:PMD_0000900 "Urformen Durch Additive Fertigung"@de)
 AnnotationAssertion(rdfs:label co:PMD_0000900 "primary shaping by additive manufacturing"@en)
@@ -8286,7 +8285,7 @@ SubClassOf(co:PMD_0000942 co:PMD_0020335)
 SubClassOf(co:PMD_0000942 co:PMD_0023004)
 SubClassOf(co:PMD_0000942 ObjectIntersectionOf(ObjectSomeValuesFrom(obo:RO_0000080 co:PMD_0000001) ObjectSomeValuesFrom(obo:RO_0002328 obo:BFO_0000020) ObjectSomeValuesFrom(obo:RO_0002328 obo:BFO_0000146)))
 
-# Class: co:PMD_0000944 (spectrometer)
+# Class: co:PMD_0000944 (Spektrometer)
 
 AnnotationAssertion(obo:IAO_0000114 co:PMD_0000944 obo:IAO_0000122)
 AnnotationAssertion(obo:IAO_0000117 co:PMD_0000944 "PERSON: Joerg Waitelonis")
@@ -8442,7 +8441,7 @@ AnnotationAssertion(skos:definition co:PMD_0000961 "The sublimation point is a s
 AnnotationAssertion(co:PMD_0000060 co:PMD_0000961 "true"^^xsd:boolean)
 SubClassOf(co:PMD_0000961 co:PMD_0020164)
 
-# Class: co:PMD_0000962 (Überkritische Fluidchromatographie Verfahren)
+# Class: co:PMD_0000962 (supercritical fluid chromatography process)
 
 AnnotationAssertion(obo:IAO_0000114 co:PMD_0000962 obo:IAO_0000122)
 AnnotationAssertion(obo:IAO_0000117 co:PMD_0000962 "PERSON: Joerg Waitelonis")
@@ -8637,7 +8636,7 @@ AnnotationAssertion(skos:example co:PMD_0000979 "Measuring the thermal conductiv
 AnnotationAssertion(co:PMD_0050117 co:PMD_0000979 "TCMP"@en)
 SubClassOf(co:PMD_0000979 co:PMD_0000982)
 
-# Class: co:PMD_0000980 (Wärmeleitfähigkeitsmessfunktion)
+# Class: co:PMD_0000980 (thermal conductivity measuring function)
 
 AnnotationAssertion(obo:IAO_0000114 co:PMD_0000980 obo:IAO_0000122)
 AnnotationAssertion(obo:IAO_0000117 co:PMD_0000980 "PERSON: Joerg Waitelonis")
@@ -8790,7 +8789,7 @@ AnnotationAssertion(skos:definition co:PMD_0000995 "Ein Mechanische Eigenschafte
 AnnotationAssertion(skos:example co:PMD_0000995 "Evaluating the torsional strength of a metal rod used in a mechanical shaft to prevent failure under rotational loads."@en)
 SubClassOf(co:PMD_0000995 co:PMD_0000849)
 
-# Class: co:PMD_0000996 (Tripelpunkt)
+# Class: co:PMD_0000996 (triple point)
 
 AnnotationAssertion(obo:IAO_0000114 co:PMD_0000996 obo:IAO_0000122)
 AnnotationAssertion(obo:IAO_0000117 co:PMD_0000996 "PERSON: Joerg Waitelonis")
@@ -9496,7 +9495,7 @@ AnnotationAssertion(rdfs:label co:PMD_0020005 "porosity"@en)
 AnnotationAssertion(skos:definition co:PMD_0020005 "itensive quality embodiying the fraction of the materials (enclosing) spatial region occupied by pores."@en)
 SubClassOf(co:PMD_0020005 co:PMD_0020353)
 
-# Class: co:PMD_0020022 (Korrosion)
+# Class: co:PMD_0020022 (corrosion)
 
 AnnotationAssertion(obo:IAO_0000114 co:PMD_0020022 obo:IAO_0000122)
 AnnotationAssertion(obo:IAO_0000117 co:PMD_0020022 "PERSON: Philipp von Hartrott")
@@ -10347,7 +10346,7 @@ AnnotationAssertion(co:PMD_0000060 co:PMD_0020133 "true"^^xsd:boolean)
 SubClassOf(co:PMD_0020133 co:PMD_0023000)
 SubClassOf(co:PMD_0020133 ObjectSomeValuesFrom(obo:RO_0000080 ObjectUnionOf(obo:BFO_0000024 obo:BFO_0000027 obo:BFO_0000030)))
 
-# Class: co:PMD_0020134 (DEPRECATED Reizrolle)
+# Class: co:PMD_0020134 (DEPRECATED stimulus role)
 
 AnnotationAssertion(rdfs:comment co:PMD_0020134 "Will deal with causality later")
 AnnotationAssertion(rdfs:label co:PMD_0020134 "DEPRECATED Reizrolle"@de)
@@ -11018,7 +11017,7 @@ EquivalentClasses(co:PMD_0020210 ObjectExactCardinality(1 obo:RO_0002351 co:PMD_
 SubClassOf(co:PMD_0020210 co:PMD_0020003)
 SubClassOf(co:PMD_0020210 ObjectSomeValuesFrom(obo:RO_0002351 co:PMD_0020140))
 
-# Class: co:PMD_0020211 (allotropy of an elemental crystal)
+# Class: co:PMD_0020211 (Allotropie eines Elementarkristalls)
 
 AnnotationAssertion(obo:IAO_0000114 co:PMD_0020211 obo:IAO_0000122)
 AnnotationAssertion(obo:IAO_0000116 co:PMD_0020211 "different structures of a crystal could be linked by a relational property 'allotrope of'"@en)
@@ -14472,7 +14471,7 @@ AnnotationAssertion(rdfs:label co:PMD_0080054 "enthalpy of vaporization"@en)
 AnnotationAssertion(skos:definition co:PMD_0080054 "the amount of energy required to convert an entity from liquid to gaseous aggregtate state at constant temperature and pressure"@en)
 SubClassOf(co:PMD_0080054 co:PMD_0080052)
 
-# Class: co:PMD_0080055 (auto-ignition temperature)
+# Class: co:PMD_0080055 (Selbstzündungstemperatur)
 
 AnnotationAssertion(obo:IAO_0000114 co:PMD_0080055 obo:IAO_0000122)
 AnnotationAssertion(obo:IAO_0000116 co:PMD_0080055 "Necessary and sufficient conditions for 'auto-ignition temperature' have not yet been formalized. The term is defined as a specific subtype of 'thermo dynamic quality'. Distinguishing criteria are domain-specific and depend on measurement conventions not yet expressed as OWL restrictions."@en)
@@ -15901,7 +15900,7 @@ AnnotationAssertion(skos:definition co:PMD_0080184 "Resilience is a mechanical c
 AnnotationAssertion(co:PMD_0000060 co:PMD_0080184 "true"^^xsd:boolean)
 SubClassOf(co:PMD_0080184 co:PMD_0020353)
 
-# Class: co:PMD_0080186 (Strahlungsreflexionsfähigkeiten)
+# Class: co:PMD_0080186 (radiation reflection capability)
 
 AnnotationAssertion(obo:IAO_0000114 co:PMD_0080186 obo:IAO_0000122)
 AnnotationAssertion(obo:IAO_0000116 co:PMD_0080186 "Necessary and sufficient conditions for 'radiation reflection capability' have not yet been formalized. The term is defined as a specific subtype of 'optical capability'. Distinguishing criteria are domain-specific and depend on measurement conventions or source terminology not yet expressed as OWL restrictions."@en)
@@ -15914,7 +15913,7 @@ AnnotationAssertion(skos:example co:PMD_0080186 "Polished aluminum foil has high
 AnnotationAssertion(co:PMD_0000060 co:PMD_0080186 "true"^^xsd:boolean)
 SubClassOf(co:PMD_0080186 co:PMD_0000877)
 
-# Class: co:PMD_0080187 (radiation absorption capability)
+# Class: co:PMD_0080187 (Strahlungsabsorptionsfähigkeit)
 
 AnnotationAssertion(obo:IAO_0000114 co:PMD_0080187 obo:IAO_0000122)
 AnnotationAssertion(obo:IAO_0000116 co:PMD_0080187 "Necessary and sufficient conditions for 'radiation absorption capability' have not yet been formalized. The term is defined as a specific subtype of 'optical capability'. Distinguishing criteria are domain-specific and depend on measurement conventions or source terminology not yet expressed as OWL restrictions."@en)
@@ -16050,7 +16049,7 @@ AnnotationAssertion(skos:example co:PMD_0080198 "Aluminum has a linear thermal e
 AnnotationAssertion(co:PMD_0000060 co:PMD_0080198 "true"^^xsd:boolean)
 SubClassOf(co:PMD_0080198 co:PMD_0080196)
 
-# Class: co:PMD_0080200 (Flammbeständigkeit)
+# Class: co:PMD_0080200 (flame resistance)
 
 AnnotationAssertion(obo:IAO_0000114 co:PMD_0080200 obo:IAO_0000122)
 AnnotationAssertion(obo:IAO_0000116 co:PMD_0080200 "Necessary and sufficient conditions for 'flame resistance' have not yet been formalized. The term is defined as a specific subtype of 'thermal capability', disjoint from 'flammability' as the inverse capability. Distinguishing criteria are domain-specific and depend on measurement conventions not yet expressed as OWL restrictions."@en)
@@ -16090,7 +16089,7 @@ AnnotationAssertion(skos:definition co:PMD_0080202 "Thermoschockbeständigkeit i
 AnnotationAssertion(co:PMD_0000060 co:PMD_0080202 "true"^^xsd:boolean)
 SubClassOf(co:PMD_0080202 co:PMD_0020353)
 
-# Class: co:PMD_0080203 (Strahlungsemissionsfähigkeit)
+# Class: co:PMD_0080203 (radiation emission capability)
 
 AnnotationAssertion(obo:IAO_0000114 co:PMD_0080203 obo:IAO_0000122)
 AnnotationAssertion(obo:IAO_0000116 co:PMD_0080203 "Necessary and sufficient conditions for 'radiation emission capability' have not yet been formalized. The term is defined as a specific subtype of 'physical capability'. Distinguishing criteria are domain-specific and depend on measurement conventions or source terminology not yet expressed as OWL restrictions."@en)
@@ -16537,24 +16536,22 @@ SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000003> ObjectSomeValues
 
 AnnotationAssertion(obo:IAO_0000119 <https://w3id.org/pmd/glass-ontology/glasso_0000004> "SciGlass 7.0")
 AnnotationAssertion(rdfs:label <https://w3id.org/pmd/glass-ontology/glasso_0000004> "critical cooling rate"@en)
+AnnotationAssertion(skos:comment <https://w3id.org/pmd/glass-ontology/glasso_0000004> "The value depends on the cooling protocol and on the criterion for 'no visible signs of crystallization'. Both should be recorded with the value. Related process attribute: PMDco 'cooling rate' (PMD_0025022)."@en)
 AnnotationAssertion(skos:definition <https://w3id.org/pmd/glass-ontology/glasso_0000004> "The minimal cooling rate of a substance initially existing in a liquid state which ensures obtaining this substance in a glassy state without visible signs of crystallization. The higher the tendency of the substance to crystallize, the higher its critical cooling rate"@en)
-SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000004> co:PMD_0060009)
-SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000004> ObjectSomeValuesFrom(obo:IAO_0000136 co:PMD_0025022))
+SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000004> co:PMD_0020335)
 
 # Class: <https://w3id.org/pmd/glass-ontology/glasso_0000005> (dilatometric softening temperature)
 
 AnnotationAssertion(obo:IAO_0000119 <https://w3id.org/pmd/glass-ontology/glasso_0000005> "SciGlass 7.0")
 AnnotationAssertion(rdfs:label <https://w3id.org/pmd/glass-ontology/glasso_0000005> "dilatometric softening temperature"@en)
 AnnotationAssertion(skos:definition <https://w3id.org/pmd/glass-ontology/glasso_0000005> "The temperature at which the length of a sample in a dilatometer, with considerable external force applied to the sample in the course of heating at constant rate, reaches a maximal value and begins to decrease with further increases in temperature. The appearance of the maximum on the dilatometric curve is connected with the parallel influence of sample dilatation with increasing temperature and sample deformation due to the viscous flow. The position of the maximum can correspond approximately to a certain viscosity of the studied glass. Usually this viscosity is assumed to be equal to 10^11 P. However this value depends a great deal on the external load applied to the sample (the greater the load the higher corresponding viscosity), on the area of sample section (the greater the area the lower viscosity), on the value of TEC for the studied substance in its liquid state (the higher TEC the lower viscosity), on the rate of heating and on the previous thermal history of the sample (the higher the heating rate the lower viscosity; the lower the fictive temperature of the substance the lower viscosity). Thus the actual viscosity values at dilatometric softening temperatures could differ from the value stated above as greatly as one order of magnitude.  See also deformation point.  unit = °C, symbol = Mg"@en)
-SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000005> co:PMD_0000967)
-SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000005> ObjectSomeValuesFrom(obo:RO_0000052 co:PMD_0000661))
+SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000005> co:PMD_0060009)
+SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000005> ObjectSomeValuesFrom(obo:IAO_0000136 co:PMD_0000967))
 
 # Class: <https://w3id.org/pmd/glass-ontology/glasso_0000006> (elastic constant)
 
 AnnotationAssertion(obo:IAO_0000119 <https://w3id.org/pmd/glass-ontology/glasso_0000006> "https://en.wikipedia.org/wiki/Elastic_modulus")
 AnnotationAssertion(rdfs:label <https://w3id.org/pmd/glass-ontology/glasso_0000006> "elastic constant"@en)
-AnnotationAssertion(skos:altLabel <https://w3id.org/pmd/glass-ontology/glasso_0000006> "elastic modulus"@en)
-AnnotationAssertion(skos:altLabel <https://w3id.org/pmd/glass-ontology/glasso_0000006> "modulus of elasticity"@en)
 AnnotationAssertion(skos:definition <https://w3id.org/pmd/glass-ontology/glasso_0000006> "a mechanical property that quantifies the linear relationship between stress and strain in a material, typically expressed as a component of the stiffness tensor or compliance tensor"@en)
 SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000006> co:PMD_0020311)
 SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000006> co:PMD_0023004)
@@ -16564,9 +16561,10 @@ SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000006> ObjectSomeValues
 
 AnnotationAssertion(obo:IAO_0000119 <https://w3id.org/pmd/glass-ontology/glasso_0000007> "SciGlass 7.0")
 AnnotationAssertion(rdfs:label <https://w3id.org/pmd/glass-ontology/glasso_0000007> "fictive temperature"@en)
-AnnotationAssertion(skos:definition <https://w3id.org/pmd/glass-ontology/glasso_0000007> "a temperature that characterises the structural state of a glass, defined as the temperature at which the glass would be in equilibrium with the supercooled liquid if it were cooled infinitely slowly"@en)
-SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000007> co:PMD_0000967)
-SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000007> ObjectSomeValuesFrom(obo:RO_0000052 co:PMD_0000661))
+AnnotationAssertion(skos:comment <https://w3id.org/pmd/glass-ontology/glasso_0000007> "Symbol T_f. The value depends on the thermal history of the glass. A single fictive temperature is an approximation; the value can depend on the property used to determine it"@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/glass-ontology/glasso_0000007> "The temperature at which the structure of a glass would be in equilibrium, that is, the temperature at which the supercooled liquid has the structure that is frozen into the glass."@en)
+SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000007> co:PMD_0060009)
+SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000007> ObjectSomeValuesFrom(obo:IAO_0000136 co:PMD_0000967))
 
 # Class: <https://w3id.org/pmd/glass-ontology/glasso_0000008> (glass homogeneity)
 
@@ -16589,14 +16587,15 @@ SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000009> ObjectSomeValues
 
 AnnotationAssertion(obo:IAO_0000119 <https://w3id.org/pmd/glass-ontology/glasso_0000010> "SciGlass 7.0")
 AnnotationAssertion(rdfs:label <https://w3id.org/pmd/glass-ontology/glasso_0000010> "liquidus temperature"@en)
-AnnotationAssertion(skos:definition <https://w3id.org/pmd/glass-ontology/glasso_0000010> "Liquidus temperature is a state of matter boundary realised by the transition from a mixture of solid crystals and liquid to a completely liquid state upon heating, or the inverse upon cooling, in a multi‑component system"@en)
-SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000010> co:PMD_0000967)
-SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000010> ObjectSomeValuesFrom(obo:RO_0000052 co:PMD_0000661))
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/glass-ontology/glasso_0000010> "The maximum temperature at which equilibrium exists between the molten glass and its primary crystalline phase."@en)
+SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000010> co:PMD_0060009)
+SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000010> ObjectSomeValuesFrom(obo:IAO_0000136 co:PMD_0000967))
 
 # Class: <https://w3id.org/pmd/glass-ontology/glasso_0000011> (loss angle)
 
 AnnotationAssertion(obo:IAO_0000119 <https://w3id.org/pmd/glass-ontology/glasso_0000011> "SciGlass 7.0")
 AnnotationAssertion(rdfs:label <https://w3id.org/pmd/glass-ontology/glasso_0000011> "loss angle"@en)
+AnnotationAssertion(skos:comment <https://w3id.org/pmd/glass-ontology/glasso_0000011> "Mechanical loss angle. Its tangent is PMDco 'loss tangent' (PMD_0080148). The dielectric loss angle is not covered by this class."@en)
 AnnotationAssertion(skos:definition <https://w3id.org/pmd/glass-ontology/glasso_0000011> "Loss angle is a mechanical property that quantifies the phase lag between applied stress and resulting strain in a viscoelastic material under cyclic loading, expressed as the angle δ where tan δ equals the ratio of loss modulus to storage modulus"@en)
 SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000011> co:PMD_0020311)
 SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000011> co:PMD_0023004)
@@ -16608,7 +16607,7 @@ AnnotationAssertion(obo:IAO_0000119 <https://w3id.org/pmd/glass-ontology/glasso_
 AnnotationAssertion(rdfs:label <https://w3id.org/pmd/glass-ontology/glasso_0000012> "crystal growth rate"@en)
 AnnotationAssertion(skos:definition <https://w3id.org/pmd/glass-ontology/glasso_0000012> "crystal growth rate is a process attribute that specifies the linear growth velocity of crystals during a crystallisation process, typically expressed in micrometres per second, occurring at a characteristic temperature"@en)
 SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000012> co:PMD_0025024)
-SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000012> ObjectSomeValuesFrom(co:PMD_0025006 co:PMD_0020195))
+SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000012> ObjectSomeValuesFrom(co:PMD_0025006 <https://w3id.org/pmd/glass-ontology/glasso_0000030>))
 
 # Class: <https://w3id.org/pmd/glass-ontology/glasso_0000013> (microhardness)
 
@@ -16640,23 +16639,25 @@ SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000015> ObjectSomeValues
 AnnotationAssertion(obo:IAO_0000119 <https://w3id.org/pmd/glass-ontology/glasso_0000016> "SciGlass 7.0")
 AnnotationAssertion(rdfs:label <https://w3id.org/pmd/glass-ontology/glasso_0000016> "molar mass"@en)
 AnnotationAssertion(skos:altLabel <https://w3id.org/pmd/glass-ontology/glasso_0000016> "molar weight"@en)
-AnnotationAssertion(skos:definition <https://w3id.org/pmd/glass-ontology/glasso_0000016> "Molar mass is an intensive quality of a pure substance that expresses the mass per amount of substance, typically in grams per mole"@en)
+AnnotationAssertion(skos:comment <https://w3id.org/pmd/glass-ontology/glasso_0000016> "The value depends on the components in which the composition is expressed (for a glass usually oxides or halides). The basis must be given with the value. Typical unit: g/mol."@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/glass-ontology/glasso_0000016> "Molar mass is an intensive property of a portion of matter that expresses its mass divided by its amount of substance; for a material of several components, such as most glasses, it is the mean of the molar masses of the components, weighted by their mole fractions"@en)
 SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000016> co:PMD_0020318)
 
 # Class: <https://w3id.org/pmd/glass-ontology/glasso_0000017> (molar volume)
 
 AnnotationAssertion(obo:IAO_0000119 <https://w3id.org/pmd/glass-ontology/glasso_0000017> "SciGlass 7.0")
 AnnotationAssertion(rdfs:label <https://w3id.org/pmd/glass-ontology/glasso_0000017> "molar volume"@en)
-AnnotationAssertion(skos:definition <https://w3id.org/pmd/glass-ontology/glasso_0000017> "Molar volume is an intensive quality of a pure substance that expresses the volume occupied by one mole of the substance under specified conditions"@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/glass-ontology/glasso_0000017> "Molar volume is an intensive property of a portion of matter that expresses its volume divided by its amount of substance, which is equal to its molar mass divided by its density, under specified conditions."@en)
 SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000017> co:PMD_0020318)
 
-# Class: <https://w3id.org/pmd/glass-ontology/glasso_0000018> (nucleation rate)
+# Class: <https://w3id.org/pmd/glass-ontology/glasso_0000018> (crystal nucleation rate)
 
 AnnotationAssertion(obo:IAO_0000119 <https://w3id.org/pmd/glass-ontology/glasso_0000018> "SciGlass 7.0")
-AnnotationAssertion(rdfs:label <https://w3id.org/pmd/glass-ontology/glasso_0000018> "nucleation rate"@en)
-AnnotationAssertion(skos:definition <https://w3id.org/pmd/glass-ontology/glasso_0000018> "Nucleation rate is a process attribute that quantifies the number of stable nuclei formed per unit volume per unit time during a phase transformation or crystallisation process ;"@en)
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/glass-ontology/glasso_0000018> "crystal nucleation rate"@en)
+AnnotationAssertion(skos:altLabel <https://w3id.org/pmd/glass-ontology/glasso_0000018> "nucleation rate"@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/glass-ontology/glasso_0000018> "Crystal nucleation rate is a process attribute that quantifies the number of stable crystal nuclei formed per unit volume per unit time during a crystal nucleation process."@en)
 SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000018> co:PMD_0000008)
-SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000018> ObjectSomeValuesFrom(co:PMD_0025006 co:PMD_0020195))
+SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000018> ObjectSomeValuesFrom(co:PMD_0025006 <https://w3id.org/pmd/glass-ontology/glasso_0000031>))
 
 # Class: <https://w3id.org/pmd/glass-ontology/glasso_0000019> (absorbance)
 
@@ -16694,19 +16695,11 @@ SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000022> ObjectSomeValues
 # Class: <https://w3id.org/pmd/glass-ontology/glasso_0000023> (electrical resistivity)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/pmd/glass-ontology/glasso_0000023> "electrical resistivity"@en)
+AnnotationAssertion(skos:altLabel <https://w3id.org/pmd/glass-ontology/glasso_0000023> "specific electrical resistivity"@en)
 AnnotationAssertion(skos:definition <https://w3id.org/pmd/glass-ontology/glasso_0000023> "Electrical resistivity is the resistance of a material of unit length and unit cross‑sectional area"@en)
 SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000023> co:PMD_0020312)
 SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000023> co:PMD_0023004)
 SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000023> ObjectSomeValuesFrom(obo:RO_0000052 co:PMD_0000001))
-
-# Class: <https://w3id.org/pmd/glass-ontology/glasso_0000024> (specific electrical resistivity)
-
-AnnotationAssertion(obo:IAO_0000119 <https://w3id.org/pmd/glass-ontology/glasso_0000024> "SciGlass 7.0")
-AnnotationAssertion(rdfs:label <https://w3id.org/pmd/glass-ontology/glasso_0000024> "specific electrical resistivity"@en)
-AnnotationAssertion(skos:definition <https://w3id.org/pmd/glass-ontology/glasso_0000024> "Specific electrical resistivity is an electrical property that quantifies a material’s opposition to electric current, defined as the reciprocal of electrical conductivity, typically expressed in ohm·metres"@en)
-SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000024> co:PMD_0020312)
-SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000024> co:PMD_0023004)
-SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000024> ObjectSomeValuesFrom(obo:RO_0000052 co:PMD_0000001))
 
 # Class: <https://w3id.org/pmd/glass-ontology/glasso_0000025> (specific volume)
 
@@ -16731,8 +16724,10 @@ SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000026> ObjectSomeValues
 
 AnnotationAssertion(obo:IAO_0000119 <https://w3id.org/pmd/glass-ontology/glasso_0000027> "SciGlass 7.0")
 AnnotationAssertion(rdfs:label <https://w3id.org/pmd/glass-ontology/glasso_0000027> "surface electrical conductivity"@en)
-AnnotationAssertion(skos:definition <https://w3id.org/pmd/glass-ontology/glasso_0000027> "Surface electrical conductivity is an electrical property that quantifies the ability of a material’s surface layer to conduct electric current, often distinguished from bulk conductivity"@en)
-SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000027> co:PMD_0000620)
+AnnotationAssertion(skos:comment <https://w3id.org/pmd/glass-ontology/glasso_0000027> "Unit: siemens (S). It is the reciprocal of the surface resistivity (ohm per square) and is not a kind of bulk electrical conductivity (S/m)."@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/glass-ontology/glasso_0000027> "Surface electrical conductivity is an electromagnetic property that quantifies the ability of the surface layer of a material to conduct electric current, expressed as the electrical conductance of a square of the surface measured between two opposite sides of the square."@en)
+SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000027> co:PMD_0020312)
+SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000027> ObjectSomeValuesFrom(obo:RO_0000052 obo:BFO_0000040))
 
 # Class: <https://w3id.org/pmd/glass-ontology/glasso_0000028> (quality control)
 
@@ -16755,24 +16750,31 @@ AnnotationAssertion(skos:definition <https://w3id.org/pmd/glass-ontology/glasso_
 SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000030> co:PMD_0020252)
 SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000030> ObjectSomeValuesFrom(obo:BFO_0000132 co:PMD_0020195))
 
-# Class: <https://w3id.org/pmd/glass-ontology/glasso_0000031> (nucleation)
+# Class: <https://w3id.org/pmd/glass-ontology/glasso_0000031> (crystal nucleation)
 
 AnnotationAssertion(obo:IAO_0000119 <https://w3id.org/pmd/glass-ontology/glasso_0000031> "https://en.wikipedia.org/wiki/Nucleation")
-AnnotationAssertion(rdfs:label <https://w3id.org/pmd/glass-ontology/glasso_0000031> "nucleation"@en)
-AnnotationAssertion(skos:definition <https://w3id.org/pmd/glass-ontology/glasso_0000031> "Nucleation is the first step in the formation of either a new thermodynamic phase or a new structure via self-assembly or self-organization. Nucleation is typically defined to be the process that determines how long an observer has to wait before the new phase or self-organized structure appears."@en)
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/glass-ontology/glasso_0000031> "crystal nucleation"@en)
+AnnotationAssertion(skos:altLabel <https://w3id.org/pmd/glass-ontology/glasso_0000031> "nucleation"@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/glass-ontology/glasso_0000031> "Crystal nucleation is the first step in the formation of a crystalline phase, in which nuclei of the new phase form that are large enough to grow, in a liquid, a melt or a glass."@en)
 SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000031> obo:BFO_0000015)
 SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000031> ObjectSomeValuesFrom(obo:BFO_0000132 co:PMD_0020195))
 
 # Class: <https://w3id.org/pmd/glass-ontology/glasso_0000032> (cutting)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/pmd/glass-ontology/glasso_0000032> "cutting"@en)
-AnnotationAssertion(skos:definition <https://w3id.org/pmd/glass-ontology/glasso_0000032> "A planned process that has the objective to reduce or eliminate the release of harmful substances from a source into the atmosphere."@en)
+AnnotationAssertion(skos:altLabel <https://w3id.org/pmd/glass-ontology/glasso_0000032> "score-and-break cutting"@en)
+AnnotationAssertion(skos:altLabel <https://w3id.org/pmd/glass-ontology/glasso_0000032> "scoring and breaking"@en)
+AnnotationAssertion(skos:comment <https://w3id.org/pmd/glass-ontology/glasso_0000032> "Cutting by sawing, grinding, water jet or laser is not covered by this class. See PMDco 'separating' (PMD_0000927) and its subclasses."@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/glass-ontology/glasso_0000032> "Cutting is a dividing process in which a glass article is separated along an intended line by first scoring its surface with a hard tool, such as a cutting wheel or a diamond, which creates a shallow crack along the line, and then applying a mechanical or thermal stress that drives this crack through the thickness of the glass."@en)
 SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000032> co:PMD_0000614)
 
 # Class: <https://w3id.org/pmd/glass-ontology/glasso_0000033> (tempering)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/pmd/glass-ontology/glasso_0000033> "tempering"@en)
-AnnotationAssertion(skos:definition <https://w3id.org/pmd/glass-ontology/glasso_0000033> "a heat-treatment process used to improve the toughness and reduce the brittleness of hardened metals, especially steel, by reheating them to a controlled temperature and then cooling them."@en)
+AnnotationAssertion(skos:altLabel <https://w3id.org/pmd/glass-ontology/glasso_0000033> "thermal tempering"@en)
+AnnotationAssertion(skos:altLabel <https://w3id.org/pmd/glass-ontology/glasso_0000033> "thermal toughening"@en)
+AnnotationAssertion(skos:comment <https://w3id.org/pmd/glass-ontology/glasso_0000033> "Chemical strengthening by ion exchange is a different process. See PMDco 'ion-exchange hardening' (PMD_0000104)."@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/glass-ontology/glasso_0000033> "Tempering is a heat treatment process in which a glass article is heated to a temperature above its glass transition temperature and then cooled rapidly at its surfaces, usually with air jets, so that the surfaces are left in permanent compressive stress, balanced by tensile stress in the interior, which increases the strength and the thermal shock resistance of the article."@en)
 SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000033> co:PMD_0000779)
 SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000033> ObjectIntersectionOf(ObjectSomeValuesFrom(obo:BFO_0000117 co:PMD_0025010) ObjectSomeValuesFrom(obo:BFO_0000117 co:PMD_0025011)))
 
@@ -16807,7 +16809,8 @@ SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000037> ObjectSomeValues
 # Class: <https://w3id.org/pmd/glass-ontology/glasso_0000038> (Gas permeability analyzing process)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/pmd/glass-ontology/glasso_0000038> "Gas permeability analyzing process"@en)
-AnnotationAssertion(skos:definition <https://w3id.org/pmd/glass-ontology/glasso_0000038> "A gas permeability analyzing process is a chemical property analyzing process that measures the rate of gas flow through a porous material under a defined pressure gradient, and calculates the permeability coefficient (e.g., in darcy or m²) according to Darcy’s law, typically using a permeameter."@en)
+AnnotationAssertion(skos:comment <https://w3id.org/pmd/glass-ontology/glasso_0000038> "Applies to porous materials. Gas permeation through dense glass, which takes place by solution and diffusion, is not covered by this class"@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/glass-ontology/glasso_0000038> "A gas permeability analyzing process is a structural property analyzing process that measures the rate of gas flow through a porous material under a defined pressure gradient, and calculates the permeability coefficient (e.g., in darcy or m²) according to Darcy’s law, typically using a permeameter."@en)
 SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000038> co:PMD_0000957)
 SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000038> ObjectSomeValuesFrom(obo:OBI_0000293 co:PMD_0020289))
 SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000038> ObjectSomeValuesFrom(obo:RO_0009006 co:PMD_0080121))
@@ -16822,7 +16825,7 @@ SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000039> ObjectSomeValues
 # Class: <https://w3id.org/pmd/glass-ontology/glasso_0000040> (Light transmission analyzing process)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/pmd/glass-ontology/glasso_0000040> "Light transmission analyzing process"@en)
-AnnotationAssertion(skos:definition <https://w3id.org/pmd/glass-ontology/glasso_0000040> "An optical property analyzing process is an assay that assesses the optical characteristics of materials, such as refractive index, absorption, transmission, reflectivity, and luminescence."@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/glass-ontology/glasso_0000040> "A light transmission analyzing process is an optical property analyzing process that determines the optical transmittance of a specimen by measuring the radiant power transmitted through it in relation to the incident radiant power."@en)
 SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000040> co:PMD_0000878)
 SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000040> ObjectSomeValuesFrom(obo:RO_0009006 co:PMD_0080075))
 
@@ -16836,7 +16839,7 @@ SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000041> ObjectSomeValues
 # Class: <https://w3id.org/pmd/glass-ontology/glasso_0000042> (Polariscopic analyzing process)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/pmd/glass-ontology/glasso_0000042> "Polariscopic analyzing process"@en)
-AnnotationAssertion(skos:definition <https://w3id.org/pmd/glass-ontology/glasso_0000042> "A polariscopic analyzing process is an optical property analyzing process that measures the optical retardation (birefringence) in a transparent material by passing polarized light through the specimen and analyzing the resulting interference pattern, thereby determining the magnitude and distribution of residual stress."@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/glass-ontology/glasso_0000042> "A polariscopic analyzing process is an optical property analyzing process in which polarized light is passed through a transparent specimen and the resulting interference pattern is analyzed to determine the optical retardation; the birefringence of the specimen is the retardation divided by the length of the light path through it."@en)
 SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000042> co:PMD_0000878)
 SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000042> ObjectSomeValuesFrom(obo:RO_0009006 co:PMD_0080093))
 
@@ -16892,9 +16895,8 @@ SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000049> ObjectSomeValues
 
 # Class: <https://w3id.org/pmd/glass-ontology/glasso_0000050> (resonant frequency and damping analysis)
 
-AnnotationAssertion(obo:IAO_0000119 <https://w3id.org/pmd/glass-ontology/glasso_0000050> "https://www.imce.eu/products/rfda-professional")
 AnnotationAssertion(rdfs:label <https://w3id.org/pmd/glass-ontology/glasso_0000050> "resonant frequency and damping analysis"@en)
-AnnotationAssertion(skos:definition <https://w3id.org/pmd/glass-ontology/glasso_0000050> "Resonant Frequency and Damping Analysis (RFDA) professional system measures the resonant frequencies and internal friction or damping of samples and calculates the Youngs modulus, shear modulus, Poissons ratio of rectangular bars, cylindrical rods and discs according to the ASTM E1876-15 standard.  non-destructive test method.  measurement of the resonance frequency and its decay behaviour after a short mechanical impulse.  determination of elasticity and shear modulus, the lateral contraction number and damping."@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/glass-ontology/glasso_0000050> "A mechanical property analyzing process that determines elastic properties and damping of a specimen from its resonant frequencies and the decay of the vibration after a short mechanical impulse."@en)
 SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000050> co:PMD_0000849)
 SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000050> ObjectSomeValuesFrom(obo:RO_0009006 co:PMD_0000618))
 
@@ -16933,12 +16935,14 @@ SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000054> ObjectSomeValues
 AnnotationAssertion(rdfs:label <https://w3id.org/pmd/glass-ontology/glasso_0000055> "rotational viscometry"@en)
 AnnotationAssertion(skos:definition <https://w3id.org/pmd/glass-ontology/glasso_0000055> "A planned viscometry process that has the objective to determine the viscosity of glass above the softening point by measuring spindle torque generated by differential rotation in molten glass."@en)
 SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000055> co:PMD_0001005)
+SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000055> ObjectSomeValuesFrom(obo:OBI_0000293 co:PMD_0000661))
 SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000055> ObjectSomeValuesFrom(obo:RO_0009006 co:PMD_0080174))
 
-# Class: <https://w3id.org/pmd/glass-ontology/glasso_0000056> (ion diffusion)
+# Class: <https://w3id.org/pmd/glass-ontology/glasso_0000056> (glass ion diffusion)
 
 AnnotationAssertion(obo:IAO_0000119 <https://w3id.org/pmd/glass-ontology/glasso_0000056> "SciGlass 7.0")
-AnnotationAssertion(rdfs:label <https://w3id.org/pmd/glass-ontology/glasso_0000056> "ion diffusion"@en)
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/glass-ontology/glasso_0000056> "glass ion diffusion"@en)
+AnnotationAssertion(skos:altLabel <https://w3id.org/pmd/glass-ontology/glasso_0000056> "ion diffusion"@en)
 AnnotationAssertion(skos:definition <https://w3id.org/pmd/glass-ontology/glasso_0000056> "Diffusion of ions inside the glass or into the glass bulk from the surface."@en)
 SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000056> co:PMD_0020194)
 SubClassOf(<https://w3id.org/pmd/glass-ontology/glasso_0000056> ObjectSomeValuesFrom(obo:BFO_0000066 co:PMD_0000661))
@@ -16970,7 +16974,7 @@ AnnotationAssertion(skos:definition co:PMD_0020007 "Monoklines Bravais-Gitter mi
 AnnotationAssertion(skos:definition co:PMD_0020007 "monoclinic Bravais lattice with primitive centering (mP), having one 2-fold rotation axis with one oblique angle and two right angles between unit cell axes"@en)
 AnnotationAssertion(co:PMD_0000060 co:PMD_0020007 "true"^^xsd:boolean)
 
-# Individual: co:PMD_0020008 (OBSOLETE bravais lattice monoclinic base-centered)
+# Individual: co:PMD_0020008 (Bravais-Gitter monoklin basiszentriert)
 
 AnnotationAssertion(rdfs:label co:PMD_0020008 "Bravais-Gitter monoklin basiszentriert"@de)
 AnnotationAssertion(rdfs:label co:PMD_0020008 "OBSOLETE bravais lattice monoclinic base-centered"@en)

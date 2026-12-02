@@ -16,20 +16,19 @@ WARN	missing_definition	Knoop hardness	IAO:0000115
 WARN	missing_definition	molar extinction coefficient	IAO:0000115	
 WARN	missing_definition	molar mass	IAO:0000115	
 WARN	missing_definition	molar volume	IAO:0000115	
-WARN	missing_definition	nucleation rate	IAO:0000115	
+WARN	missing_definition	crystal nucleation rate	IAO:0000115	
 WARN	missing_definition	absorbance	IAO:0000115	
 WARN	missing_definition	mean dispersion	IAO:0000115	
 WARN	missing_definition	quality factor	IAO:0000115	
 WARN	missing_definition	relaxation time	IAO:0000115	
 WARN	missing_definition	electrical resistivity	IAO:0000115	
-WARN	missing_definition	specific electrical resistivity	IAO:0000115	
 WARN	missing_definition	specific volume	IAO:0000115	
 WARN	missing_definition	stress-optic coefficient	IAO:0000115	
 WARN	missing_definition	surface electrical conductivity	IAO:0000115	
 WARN	missing_definition	quality control	IAO:0000115	
 WARN	missing_definition	recycling	IAO:0000115	
 WARN	missing_definition	crystal growth	IAO:0000115	
-WARN	missing_definition	nucleation	IAO:0000115	
+WARN	missing_definition	crystal nucleation	IAO:0000115	
 WARN	missing_definition	cutting	IAO:0000115	
 WARN	missing_definition	tempering	IAO:0000115	
 WARN	missing_definition	Abrasion resistance testing process	IAO:0000115	
@@ -54,4 +53,4 @@ WARN	missing_definition	dilatometry	IAO:0000115
 WARN	missing_definition	beam bending viscometry	IAO:0000115	
 WARN	missing_definition	parallel plate viscometry	IAO:0000115	
 WARN	missing_definition	rotational viscometry	IAO:0000115	
-WARN	missing_definition	ion diffusion	IAO:0000115	
+WARN	missing_definition	glass ion diffusion	IAO:0000115	

@@ -16,7 +16,7 @@
 @base <https://w3id.org/pmd/glasso.ttl> .
 
 <https://w3id.org/pmd/glasso.ttl> rdf:type owl:Ontology ;
-                                   owl:versionIRI <https://w3id.org/pmd/glasso/releases/2026-12-01/glasso.ttl> ;
+                                   owl:versionIRI <https://w3id.org/pmd/glasso/releases/2026-12-02/glasso.ttl> ;
                                    obo:IAO_0000116 """The initial terminology and definitions were derived mainly from the SciGlass database(https://github.com/epam/SciGlass), the GlasDigital project,  Bundesanstalt für Materialforschung und -prüfung (BAM) robotic melting and analysis workflows, and Platform MaterialDigital (PMD) Core Ontology concepts.
 
 In the GlasAgent extension, additional terminology and relations are being curated from relevant DIN and ISO standards, accredited testing procedures, industrial glass manufacturing workflows, simulation methods, recycling processes, and SciGlass Next use cases. The ontology will be continuously updated through a curation process, including the addition of new concepts, refinement of existing definitions, removal of obsolete concepts, and alignment with future PMDco versions.
@@ -37,7 +37,7 @@ Within the GlasAgent project, the ontology is being extended to cover the full d
 A practical use case of the ontology is its integration with the SciGlass Next platform and semantic data infrastructure, enabling structured search, data harmonization, metadata representation, and future connection to software-agent-based workflows for glass design and optimization.
 
 The ontology is based on PMD Core Ontology concepts and is intended to remain aligned with future PMDco developments.""" ;
-                                   owl:versionInfo "2026-12-01" .
+                                   owl:versionInfo "2026-12-02" .
 
 #################################################################
 #    Annotation properties
@@ -21876,22 +21876,19 @@ co:PMD_0200008 rdf:type owl:Class ;
 
 ###  https://w3id.org/pmd/glass-ontology/glasso_0000004
 <https://w3id.org/pmd/glass-ontology/glasso_0000004> rdf:type owl:Class ;
-                                                     rdfs:subClassOf co:PMD_0060009 ,
-                                                                     [ rdf:type owl:Restriction ;
-                                                                       owl:onProperty obo:IAO_0000136 ;
-                                                                       owl:someValuesFrom co:PMD_0025022
-                                                                     ] ;
+                                                     rdfs:subClassOf co:PMD_0020335 ;
                                                      obo:IAO_0000119 "SciGlass 7.0" ;
                                                      rdfs:label "critical cooling rate"@en ;
+                                                     skos:comment "The value depends on the cooling protocol and on the criterion for 'no visible signs of crystallization'. Both should be recorded with the value. Related process attribute: PMDco 'cooling rate' (PMD_0025022)."@en ;
                                                      skos:definition "The minimal cooling rate of a substance initially existing in a liquid state which ensures obtaining this substance in a glassy state without visible signs of crystallization. The higher the tendency of the substance to crystallize, the higher its critical cooling rate"@en .
 
 
 ###  https://w3id.org/pmd/glass-ontology/glasso_0000005
 <https://w3id.org/pmd/glass-ontology/glasso_0000005> rdf:type owl:Class ;
-                                                     rdfs:subClassOf co:PMD_0000967 ,
+                                                     rdfs:subClassOf co:PMD_0060009 ,
                                                                      [ rdf:type owl:Restriction ;
-                                                                       owl:onProperty obo:RO_0000052 ;
-                                                                       owl:someValuesFrom co:PMD_0000661
+                                                                       owl:onProperty obo:IAO_0000136 ;
+                                                                       owl:someValuesFrom co:PMD_0000967
                                                                      ] ;
                                                      obo:IAO_0000119 "SciGlass 7.0" ;
                                                      rdfs:label "dilatometric softening temperature"@en ;
@@ -21908,21 +21905,20 @@ co:PMD_0200008 rdf:type owl:Class ;
                                                                      ] ;
                                                      obo:IAO_0000119 "https://en.wikipedia.org/wiki/Elastic_modulus" ;
                                                      rdfs:label "elastic constant"@en ;
-                                                     skos:altLabel "elastic modulus"@en ,
-                                                                   "modulus of elasticity"@en ;
                                                      skos:definition "a mechanical property that quantifies the linear relationship between stress and strain in a material, typically expressed as a component of the stiffness tensor or compliance tensor"@en .
 
 
 ###  https://w3id.org/pmd/glass-ontology/glasso_0000007
 <https://w3id.org/pmd/glass-ontology/glasso_0000007> rdf:type owl:Class ;
-                                                     rdfs:subClassOf co:PMD_0000967 ,
+                                                     rdfs:subClassOf co:PMD_0060009 ,
                                                                      [ rdf:type owl:Restriction ;
-                                                                       owl:onProperty obo:RO_0000052 ;
-                                                                       owl:someValuesFrom co:PMD_0000661
+                                                                       owl:onProperty obo:IAO_0000136 ;
+                                                                       owl:someValuesFrom co:PMD_0000967
                                                                      ] ;
                                                      obo:IAO_0000119 "SciGlass 7.0" ;
                                                      rdfs:label "fictive temperature"@en ;
-                                                     skos:definition "a temperature that characterises the structural state of a glass, defined as the temperature at which the glass would be in equilibrium with the supercooled liquid if it were cooled infinitely slowly"@en .
+                                                     skos:comment "Symbol T_f. The value depends on the thermal history of the glass. A single fictive temperature is an approximation; the value can depend on the property used to determine it"@en ;
+                                                     skos:definition "The temperature at which the structure of a glass would be in equilibrium, that is, the temperature at which the supercooled liquid has the structure that is frozen into the glass."@en .
 
 
 ###  https://w3id.org/pmd/glass-ontology/glasso_0000008
@@ -21952,14 +21948,14 @@ co:PMD_0200008 rdf:type owl:Class ;
 
 ###  https://w3id.org/pmd/glass-ontology/glasso_0000010
 <https://w3id.org/pmd/glass-ontology/glasso_0000010> rdf:type owl:Class ;
-                                                     rdfs:subClassOf co:PMD_0000967 ,
+                                                     rdfs:subClassOf co:PMD_0060009 ,
                                                                      [ rdf:type owl:Restriction ;
-                                                                       owl:onProperty obo:RO_0000052 ;
-                                                                       owl:someValuesFrom co:PMD_0000661
+                                                                       owl:onProperty obo:IAO_0000136 ;
+                                                                       owl:someValuesFrom co:PMD_0000967
                                                                      ] ;
                                                      obo:IAO_0000119 "SciGlass 7.0" ;
                                                      rdfs:label "liquidus temperature"@en ;
-                                                     skos:definition "Liquidus temperature is a state of matter boundary realised by the transition from a mixture of solid crystals and liquid to a completely liquid state upon heating, or the inverse upon cooling, in a multi‑component system"@en .
+                                                     skos:definition "The maximum temperature at which equilibrium exists between the molten glass and its primary crystalline phase."@en .
 
 
 ###  https://w3id.org/pmd/glass-ontology/glasso_0000011
@@ -21972,6 +21968,7 @@ co:PMD_0200008 rdf:type owl:Class ;
                                                                      ] ;
                                                      obo:IAO_0000119 "SciGlass 7.0" ;
                                                      rdfs:label "loss angle"@en ;
+                                                     skos:comment "Mechanical loss angle. Its tangent is PMDco 'loss tangent' (PMD_0080148). The dielectric loss angle is not covered by this class."@en ;
                                                      skos:definition "Loss angle is a mechanical property that quantifies the phase lag between applied stress and resulting strain in a viscoelastic material under cyclic loading, expressed as the angle δ where tan δ equals the ratio of loss modulus to storage modulus"@en .
 
 
@@ -21980,7 +21977,7 @@ co:PMD_0200008 rdf:type owl:Class ;
                                                      rdfs:subClassOf co:PMD_0025024 ,
                                                                      [ rdf:type owl:Restriction ;
                                                                        owl:onProperty co:PMD_0025006 ;
-                                                                       owl:someValuesFrom co:PMD_0020195
+                                                                       owl:someValuesFrom <https://w3id.org/pmd/glass-ontology/glasso_0000030>
                                                                      ] ;
                                                      obo:IAO_0000119 "SciGlass 7.0" ;
                                                      rdfs:label "crystal growth rate"@en ;
@@ -22024,7 +22021,8 @@ co:PMD_0200008 rdf:type owl:Class ;
                                                      obo:IAO_0000119 "SciGlass 7.0" ;
                                                      rdfs:label "molar mass"@en ;
                                                      skos:altLabel "molar weight"@en ;
-                                                     skos:definition "Molar mass is an intensive quality of a pure substance that expresses the mass per amount of substance, typically in grams per mole"@en .
+                                                     skos:comment "The value depends on the components in which the composition is expressed (for a glass usually oxides or halides). The basis must be given with the value. Typical unit: g/mol."@en ;
+                                                     skos:definition "Molar mass is an intensive property of a portion of matter that expresses its mass divided by its amount of substance; for a material of several components, such as most glasses, it is the mean of the molar masses of the components, weighted by their mole fractions"@en .
 
 
 ###  https://w3id.org/pmd/glass-ontology/glasso_0000017
@@ -22032,7 +22030,7 @@ co:PMD_0200008 rdf:type owl:Class ;
                                                      rdfs:subClassOf co:PMD_0020318 ;
                                                      obo:IAO_0000119 "SciGlass 7.0" ;
                                                      rdfs:label "molar volume"@en ;
-                                                     skos:definition "Molar volume is an intensive quality of a pure substance that expresses the volume occupied by one mole of the substance under specified conditions"@en .
+                                                     skos:definition "Molar volume is an intensive property of a portion of matter that expresses its volume divided by its amount of substance, which is equal to its molar mass divided by its density, under specified conditions."@en .
 
 
 ###  https://w3id.org/pmd/glass-ontology/glasso_0000018
@@ -22040,11 +22038,12 @@ co:PMD_0200008 rdf:type owl:Class ;
                                                      rdfs:subClassOf co:PMD_0000008 ,
                                                                      [ rdf:type owl:Restriction ;
                                                                        owl:onProperty co:PMD_0025006 ;
-                                                                       owl:someValuesFrom co:PMD_0020195
+                                                                       owl:someValuesFrom <https://w3id.org/pmd/glass-ontology/glasso_0000031>
                                                                      ] ;
                                                      obo:IAO_0000119 "SciGlass 7.0" ;
-                                                     rdfs:label "nucleation rate"@en ;
-                                                     skos:definition "Nucleation rate is a process attribute that quantifies the number of stable nuclei formed per unit volume per unit time during a phase transformation or crystallisation process ;"@en .
+                                                     rdfs:label "crystal nucleation rate"@en ;
+                                                     skos:altLabel "nucleation rate"@en ;
+                                                     skos:definition "Crystal nucleation rate is a process attribute that quantifies the number of stable crystal nuclei formed per unit volume per unit time during a crystal nucleation process."@en .
 
 
 ###  https://w3id.org/pmd/glass-ontology/glasso_0000019
@@ -22105,20 +22104,8 @@ co:PMD_0200008 rdf:type owl:Class ;
                                                                        owl:someValuesFrom co:PMD_0000001
                                                                      ] ;
                                                      rdfs:label "electrical resistivity"@en ;
+                                                     skos:altLabel "specific electrical resistivity"@en ;
                                                      skos:definition "Electrical resistivity is the resistance of a material of unit length and unit cross‑sectional area"@en .
-
-
-###  https://w3id.org/pmd/glass-ontology/glasso_0000024
-<https://w3id.org/pmd/glass-ontology/glasso_0000024> rdf:type owl:Class ;
-                                                     rdfs:subClassOf co:PMD_0020312 ,
-                                                                     co:PMD_0023004 ,
-                                                                     [ rdf:type owl:Restriction ;
-                                                                       owl:onProperty obo:RO_0000052 ;
-                                                                       owl:someValuesFrom co:PMD_0000001
-                                                                     ] ;
-                                                     obo:IAO_0000119 "SciGlass 7.0" ;
-                                                     rdfs:label "specific electrical resistivity"@en ;
-                                                     skos:definition "Specific electrical resistivity is an electrical property that quantifies a material’s opposition to electric current, defined as the reciprocal of electrical conductivity, typically expressed in ohm·metres"@en .
 
 
 ###  https://w3id.org/pmd/glass-ontology/glasso_0000025
@@ -22150,10 +22137,15 @@ co:PMD_0200008 rdf:type owl:Class ;
 
 ###  https://w3id.org/pmd/glass-ontology/glasso_0000027
 <https://w3id.org/pmd/glass-ontology/glasso_0000027> rdf:type owl:Class ;
-                                                     rdfs:subClassOf co:PMD_0000620 ;
+                                                     rdfs:subClassOf co:PMD_0020312 ,
+                                                                     [ rdf:type owl:Restriction ;
+                                                                       owl:onProperty obo:RO_0000052 ;
+                                                                       owl:someValuesFrom obo:BFO_0000040
+                                                                     ] ;
                                                      obo:IAO_0000119 "SciGlass 7.0" ;
                                                      rdfs:label "surface electrical conductivity"@en ;
-                                                     skos:definition "Surface electrical conductivity is an electrical property that quantifies the ability of a material’s surface layer to conduct electric current, often distinguished from bulk conductivity"@en .
+                                                     skos:comment "Unit: siemens (S). It is the reciprocal of the surface resistivity (ohm per square) and is not a kind of bulk electrical conductivity (S/m)."@en ;
+                                                     skos:definition "Surface electrical conductivity is an electromagnetic property that quantifies the ability of the surface layer of a material to conduct electric current, expressed as the electrical conductance of a square of the surface measured between two opposite sides of the square."@en .
 
 
 ###  https://w3id.org/pmd/glass-ontology/glasso_0000028
@@ -22194,15 +22186,19 @@ co:PMD_0200008 rdf:type owl:Class ;
                                                                        owl:someValuesFrom co:PMD_0020195
                                                                      ] ;
                                                      obo:IAO_0000119 "https://en.wikipedia.org/wiki/Nucleation" ;
-                                                     rdfs:label "nucleation"@en ;
-                                                     skos:definition "Nucleation is the first step in the formation of either a new thermodynamic phase or a new structure via self-assembly or self-organization. Nucleation is typically defined to be the process that determines how long an observer has to wait before the new phase or self-organized structure appears."@en .
+                                                     rdfs:label "crystal nucleation"@en ;
+                                                     skos:altLabel "nucleation"@en ;
+                                                     skos:definition "Crystal nucleation is the first step in the formation of a crystalline phase, in which nuclei of the new phase form that are large enough to grow, in a liquid, a melt or a glass."@en .
 
 
 ###  https://w3id.org/pmd/glass-ontology/glasso_0000032
 <https://w3id.org/pmd/glass-ontology/glasso_0000032> rdf:type owl:Class ;
                                                      rdfs:subClassOf co:PMD_0000614 ;
                                                      rdfs:label "cutting"@en ;
-                                                     skos:definition "A planned process that has the objective to reduce or eliminate the release of harmful substances from a source into the atmosphere."@en .
+                                                     skos:altLabel "score-and-break cutting"@en ,
+                                                                   "scoring and breaking"@en ;
+                                                     skos:comment "Cutting by sawing, grinding, water jet or laser is not covered by this class. See PMDco 'separating' (PMD_0000927) and its subclasses."@en ;
+                                                     skos:definition "Cutting is a dividing process in which a glass article is separated along an intended line by first scoring its surface with a hard tool, such as a cutting wheel or a diamond, which creates a shallow crack along the line, and then applying a mechanical or thermal stress that drives this crack through the thickness of the glass."@en .
 
 
 ###  https://w3id.org/pmd/glass-ontology/glasso_0000033
@@ -22220,7 +22216,10 @@ co:PMD_0200008 rdf:type owl:Class ;
                                                                        rdf:type owl:Class
                                                                      ] ;
                                                      rdfs:label "tempering"@en ;
-                                                     skos:definition "a heat-treatment process used to improve the toughness and reduce the brittleness of hardened metals, especially steel, by reheating them to a controlled temperature and then cooling them."@en .
+                                                     skos:altLabel "thermal tempering"@en ,
+                                                                   "thermal toughening"@en ;
+                                                     skos:comment "Chemical strengthening by ion exchange is a different process. See PMDco 'ion-exchange hardening' (PMD_0000104)."@en ;
+                                                     skos:definition "Tempering is a heat treatment process in which a glass article is heated to a temperature above its glass transition temperature and then cooled rapidly at its surfaces, usually with air jets, so that the surfaces are left in permanent compressive stress, balanced by tensile stress in the interior, which increases the strength and the thermal shock resistance of the article."@en .
 
 
 ###  https://w3id.org/pmd/glass-ontology/glasso_0000034
@@ -22279,7 +22278,8 @@ co:PMD_0200008 rdf:type owl:Class ;
                                                                        owl:someValuesFrom co:PMD_0080121
                                                                      ] ;
                                                      rdfs:label "Gas permeability analyzing process"@en ;
-                                                     skos:definition "A gas permeability analyzing process is a chemical property analyzing process that measures the rate of gas flow through a porous material under a defined pressure gradient, and calculates the permeability coefficient (e.g., in darcy or m²) according to Darcy’s law, typically using a permeameter."@en .
+                                                     skos:comment "Applies to porous materials. Gas permeation through dense glass, which takes place by solution and diffusion, is not covered by this class"@en ;
+                                                     skos:definition "A gas permeability analyzing process is a structural property analyzing process that measures the rate of gas flow through a porous material under a defined pressure gradient, and calculates the permeability coefficient (e.g., in darcy or m²) according to Darcy’s law, typically using a permeameter."@en .
 
 
 ###  https://w3id.org/pmd/glass-ontology/glasso_0000039
@@ -22301,7 +22301,7 @@ co:PMD_0200008 rdf:type owl:Class ;
                                                                        owl:someValuesFrom co:PMD_0080075
                                                                      ] ;
                                                      rdfs:label "Light transmission analyzing process"@en ;
-                                                     skos:definition "An optical property analyzing process is an assay that assesses the optical characteristics of materials, such as refractive index, absorption, transmission, reflectivity, and luminescence."@en .
+                                                     skos:definition "A light transmission analyzing process is an optical property analyzing process that determines the optical transmittance of a specimen by measuring the radiant power transmitted through it in relation to the incident radiant power."@en .
 
 
 ###  https://w3id.org/pmd/glass-ontology/glasso_0000041
@@ -22323,7 +22323,7 @@ co:PMD_0200008 rdf:type owl:Class ;
                                                                        owl:someValuesFrom co:PMD_0080093
                                                                      ] ;
                                                      rdfs:label "Polariscopic analyzing process"@en ;
-                                                     skos:definition "A polariscopic analyzing process is an optical property analyzing process that measures the optical retardation (birefringence) in a transparent material by passing polarized light through the specimen and analyzing the resulting interference pattern, thereby determining the magnitude and distribution of residual stress."@en .
+                                                     skos:definition "A polariscopic analyzing process is an optical property analyzing process in which polarized light is passed through a transparent specimen and the resulting interference pattern is analyzed to determine the optical retardation; the birefringence of the specimen is the retardation divided by the length of the light path through it."@en .
 
 
 ###  https://w3id.org/pmd/glass-ontology/glasso_0000043
@@ -22414,9 +22414,8 @@ co:PMD_0200008 rdf:type owl:Class ;
                                                                        owl:onProperty obo:RO_0009006 ;
                                                                        owl:someValuesFrom co:PMD_0000618
                                                                      ] ;
-                                                     obo:IAO_0000119 "https://www.imce.eu/products/rfda-professional" ;
                                                      rdfs:label "resonant frequency and damping analysis"@en ;
-                                                     skos:definition "Resonant Frequency and Damping Analysis (RFDA) professional system measures the resonant frequencies and internal friction or damping of samples and calculates the Youngs modulus, shear modulus, Poissons ratio of rectangular bars, cylindrical rods and discs according to the ASTM E1876-15 standard.  non-destructive test method.  measurement of the resonance frequency and its decay behaviour after a short mechanical impulse.  determination of elasticity and shear modulus, the lateral contraction number and damping."@en .
+                                                     skos:definition "A mechanical property analyzing process that determines elastic properties and damping of a specimen from its resonant frequencies and the decay of the vibration after a short mechanical impulse."@en .
 
 
 ###  https://w3id.org/pmd/glass-ontology/glasso_0000051
@@ -22472,6 +22471,10 @@ co:PMD_0200008 rdf:type owl:Class ;
 <https://w3id.org/pmd/glass-ontology/glasso_0000055> rdf:type owl:Class ;
                                                      rdfs:subClassOf co:PMD_0001005 ,
                                                                      [ rdf:type owl:Restriction ;
+                                                                       owl:onProperty obo:OBI_0000293 ;
+                                                                       owl:someValuesFrom co:PMD_0000661
+                                                                     ] ,
+                                                                     [ rdf:type owl:Restriction ;
                                                                        owl:onProperty obo:RO_0009006 ;
                                                                        owl:someValuesFrom co:PMD_0080174
                                                                      ] ;
@@ -22487,7 +22490,8 @@ co:PMD_0200008 rdf:type owl:Class ;
                                                                        owl:someValuesFrom co:PMD_0000661
                                                                      ] ;
                                                      obo:IAO_0000119 "SciGlass 7.0" ;
-                                                     rdfs:label "ion diffusion"@en ;
+                                                     rdfs:label "glass ion diffusion"@en ;
+                                                     skos:altLabel "ion diffusion"@en ;
                                                      skos:definition "Diffusion of ions inside the glass or into the glass bulk from the surface."@en .
 
 

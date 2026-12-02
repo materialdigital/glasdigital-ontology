@@ -40,7 +40,6 @@ https://w3id.org/pmd/glass-ontology/glasso_0000020
 https://w3id.org/pmd/glass-ontology/glasso_0000021
 https://w3id.org/pmd/glass-ontology/glasso_0000022
 https://w3id.org/pmd/glass-ontology/glasso_0000023
-https://w3id.org/pmd/glass-ontology/glasso_0000024
 https://w3id.org/pmd/glass-ontology/glasso_0000025
 https://w3id.org/pmd/glass-ontology/glasso_0000026
 https://w3id.org/pmd/glass-ontology/glasso_0000027

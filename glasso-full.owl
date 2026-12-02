@@ -16,7 +16,7 @@
      xmlns:dcterms="http://purl.org/dc/terms/"
      xmlns:oboInOwl="http://www.geneontology.org/formats/oboInOwl#">
     <owl:Ontology rdf:about="https://w3id.org/pmd/glasso/glasso-full.owl">
-        <owl:versionIRI rdf:resource="https://w3id.org/pmd/glasso/releases/2026-12-01/glasso-full.owl"/>
+        <owl:versionIRI rdf:resource="https://w3id.org/pmd/glasso/releases/2026-12-02/glasso-full.owl"/>
         <obo:IAO_0000116>The initial terminology and definitions were derived mainly from the SciGlass database(https://github.com/epam/SciGlass), the GlasDigital project,  Bundesanstalt für Materialforschung und -prüfung (BAM) robotic melting and analysis workflows, and Platform MaterialDigital (PMD) Core Ontology concepts.
 
 In the GlasAgent extension, additional terminology and relations are being curated from relevant DIN and ISO standards, accredited testing procedures, industrial glass manufacturing workflows, simulation methods, recycling processes, and SciGlass Next use cases. The ontology will be continuously updated through a curation process, including the addition of new concepts, refinement of existing definitions, removal of obsolete concepts, and alignment with future PMDco versions.
@@ -37,7 +37,7 @@ Within the GlasAgent project, the ontology is being extended to cover the full d
 A practical use case of the ontology is its integration with the SciGlass Next platform and semantic data infrastructure, enabling structured search, data harmonization, metadata representation, and future connection to software-agent-based workflows for glass design and optimization.
 
 The ontology is based on PMD Core Ontology concepts and is intended to remain aligned with future PMDco developments.</rdfs:comment>
-        <owl:versionInfo>2026-12-01</owl:versionInfo>
+        <owl:versionInfo>2026-12-02</owl:versionInfo>
     </owl:Ontology>
     
 
@@ -29046,15 +29046,10 @@ European Commission: Directorate-General for Research and Innovation, Biodegrada
     <!-- https://w3id.org/pmd/glass-ontology/glasso_0000004 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000004">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0060009"/>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000136"/>
-                <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/co/PMD_0025022"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020335"/>
         <obo:IAO_0000119>SciGlass 7.0</obo:IAO_0000119>
         <rdfs:label xml:lang="en">critical cooling rate</rdfs:label>
+        <skos:comment xml:lang="en">The value depends on the cooling protocol and on the criterion for &apos;no visible signs of crystallization&apos;. Both should be recorded with the value. Related process attribute: PMDco &apos;cooling rate&apos; (PMD_0025022).</skos:comment>
         <skos:definition xml:lang="en">The minimal cooling rate of a substance initially existing in a liquid state which ensures obtaining this substance in a glassy state without visible signs of crystallization. The higher the tendency of the substance to crystallize, the higher its critical cooling rate</skos:definition>
     </owl:Class>
     
@@ -29063,11 +29058,11 @@ European Commission: Directorate-General for Research and Innovation, Biodegrada
     <!-- https://w3id.org/pmd/glass-ontology/glasso_0000005 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000005">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000967"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0060009"/>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0000052"/>
-                <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/co/PMD_0000661"/>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000136"/>
+                <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/co/PMD_0000967"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <obo:IAO_0000119>SciGlass 7.0</obo:IAO_0000119>
@@ -29090,8 +29085,6 @@ European Commission: Directorate-General for Research and Innovation, Biodegrada
         </rdfs:subClassOf>
         <obo:IAO_0000119>https://en.wikipedia.org/wiki/Elastic_modulus</obo:IAO_0000119>
         <rdfs:label xml:lang="en">elastic constant</rdfs:label>
-        <skos:altLabel xml:lang="en">elastic modulus</skos:altLabel>
-        <skos:altLabel xml:lang="en">modulus of elasticity</skos:altLabel>
         <skos:definition xml:lang="en">a mechanical property that quantifies the linear relationship between stress and strain in a material, typically expressed as a component of the stiffness tensor or compliance tensor</skos:definition>
     </owl:Class>
     
@@ -29100,16 +29093,17 @@ European Commission: Directorate-General for Research and Innovation, Biodegrada
     <!-- https://w3id.org/pmd/glass-ontology/glasso_0000007 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000007">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000967"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0060009"/>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0000052"/>
-                <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/co/PMD_0000661"/>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000136"/>
+                <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/co/PMD_0000967"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <obo:IAO_0000119>SciGlass 7.0</obo:IAO_0000119>
         <rdfs:label xml:lang="en">fictive temperature</rdfs:label>
-        <skos:definition xml:lang="en">a temperature that characterises the structural state of a glass, defined as the temperature at which the glass would be in equilibrium with the supercooled liquid if it were cooled infinitely slowly</skos:definition>
+        <skos:comment xml:lang="en">Symbol T_f. The value depends on the thermal history of the glass. A single fictive temperature is an approximation; the value can depend on the property used to determine it</skos:comment>
+        <skos:definition xml:lang="en">The temperature at which the structure of a glass would be in equilibrium, that is, the temperature at which the supercooled liquid has the structure that is frozen into the glass.</skos:definition>
     </owl:Class>
     
 
@@ -29152,16 +29146,16 @@ European Commission: Directorate-General for Research and Innovation, Biodegrada
     <!-- https://w3id.org/pmd/glass-ontology/glasso_0000010 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000010">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000967"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0060009"/>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0000052"/>
-                <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/co/PMD_0000661"/>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000136"/>
+                <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/co/PMD_0000967"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <obo:IAO_0000119>SciGlass 7.0</obo:IAO_0000119>
         <rdfs:label xml:lang="en">liquidus temperature</rdfs:label>
-        <skos:definition xml:lang="en">Liquidus temperature is a state of matter boundary realised by the transition from a mixture of solid crystals and liquid to a completely liquid state upon heating, or the inverse upon cooling, in a multi‑component system</skos:definition>
+        <skos:definition xml:lang="en">The maximum temperature at which equilibrium exists between the molten glass and its primary crystalline phase.</skos:definition>
     </owl:Class>
     
 
@@ -29179,6 +29173,7 @@ European Commission: Directorate-General for Research and Innovation, Biodegrada
         </rdfs:subClassOf>
         <obo:IAO_0000119>SciGlass 7.0</obo:IAO_0000119>
         <rdfs:label xml:lang="en">loss angle</rdfs:label>
+        <skos:comment xml:lang="en">Mechanical loss angle. Its tangent is PMDco &apos;loss tangent&apos; (PMD_0080148). The dielectric loss angle is not covered by this class.</skos:comment>
         <skos:definition xml:lang="en">Loss angle is a mechanical property that quantifies the phase lag between applied stress and resulting strain in a viscoelastic material under cyclic loading, expressed as the angle δ where tan δ equals the ratio of loss modulus to storage modulus</skos:definition>
     </owl:Class>
     
@@ -29191,7 +29186,7 @@ European Commission: Directorate-General for Research and Innovation, Biodegrada
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="https://w3id.org/pmd/co/PMD_0025006"/>
-                <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/co/PMD_0020195"/>
+                <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/glass-ontology/glasso_0000030"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <obo:IAO_0000119>SciGlass 7.0</obo:IAO_0000119>
@@ -29250,7 +29245,8 @@ European Commission: Directorate-General for Research and Innovation, Biodegrada
         <obo:IAO_0000119>SciGlass 7.0</obo:IAO_0000119>
         <rdfs:label xml:lang="en">molar mass</rdfs:label>
         <skos:altLabel xml:lang="en">molar weight</skos:altLabel>
-        <skos:definition xml:lang="en">Molar mass is an intensive quality of a pure substance that expresses the mass per amount of substance, typically in grams per mole</skos:definition>
+        <skos:comment xml:lang="en">The value depends on the components in which the composition is expressed (for a glass usually oxides or halides). The basis must be given with the value. Typical unit: g/mol.</skos:comment>
+        <skos:definition xml:lang="en">Molar mass is an intensive property of a portion of matter that expresses its mass divided by its amount of substance; for a material of several components, such as most glasses, it is the mean of the molar masses of the components, weighted by their mole fractions</skos:definition>
     </owl:Class>
     
 
@@ -29261,7 +29257,7 @@ European Commission: Directorate-General for Research and Innovation, Biodegrada
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020318"/>
         <obo:IAO_0000119>SciGlass 7.0</obo:IAO_0000119>
         <rdfs:label xml:lang="en">molar volume</rdfs:label>
-        <skos:definition xml:lang="en">Molar volume is an intensive quality of a pure substance that expresses the volume occupied by one mole of the substance under specified conditions</skos:definition>
+        <skos:definition xml:lang="en">Molar volume is an intensive property of a portion of matter that expresses its volume divided by its amount of substance, which is equal to its molar mass divided by its density, under specified conditions.</skos:definition>
     </owl:Class>
     
 
@@ -29273,12 +29269,13 @@ European Commission: Directorate-General for Research and Innovation, Biodegrada
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="https://w3id.org/pmd/co/PMD_0025006"/>
-                <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/co/PMD_0020195"/>
+                <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/glass-ontology/glasso_0000031"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <obo:IAO_0000119>SciGlass 7.0</obo:IAO_0000119>
-        <rdfs:label xml:lang="en">nucleation rate</rdfs:label>
-        <skos:definition xml:lang="en">Nucleation rate is a process attribute that quantifies the number of stable nuclei formed per unit volume per unit time during a phase transformation or crystallisation process ;</skos:definition>
+        <rdfs:label xml:lang="en">crystal nucleation rate</rdfs:label>
+        <skos:altLabel xml:lang="en">nucleation rate</skos:altLabel>
+        <skos:definition xml:lang="en">Crystal nucleation rate is a process attribute that quantifies the number of stable crystal nuclei formed per unit volume per unit time during a crystal nucleation process.</skos:definition>
     </owl:Class>
     
 
@@ -29364,25 +29361,8 @@ European Commission: Directorate-General for Research and Innovation, Biodegrada
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:label xml:lang="en">electrical resistivity</rdfs:label>
+        <skos:altLabel xml:lang="en">specific electrical resistivity</skos:altLabel>
         <skos:definition xml:lang="en">Electrical resistivity is the resistance of a material of unit length and unit cross‑sectional area</skos:definition>
-    </owl:Class>
-    
-
-
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000024 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000024">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020312"/>
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0023004"/>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0000052"/>
-                <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/co/PMD_0000001"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <obo:IAO_0000119>SciGlass 7.0</obo:IAO_0000119>
-        <rdfs:label xml:lang="en">specific electrical resistivity</rdfs:label>
-        <skos:definition xml:lang="en">Specific electrical resistivity is an electrical property that quantifies a material’s opposition to electric current, defined as the reciprocal of electrical conductivity, typically expressed in ohm·metres</skos:definition>
     </owl:Class>
     
 
@@ -29427,10 +29407,17 @@ European Commission: Directorate-General for Research and Innovation, Biodegrada
     <!-- https://w3id.org/pmd/glass-ontology/glasso_0000027 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000027">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000620"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020312"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0000052"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/BFO_0000040"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <obo:IAO_0000119>SciGlass 7.0</obo:IAO_0000119>
         <rdfs:label xml:lang="en">surface electrical conductivity</rdfs:label>
-        <skos:definition xml:lang="en">Surface electrical conductivity is an electrical property that quantifies the ability of a material’s surface layer to conduct electric current, often distinguished from bulk conductivity</skos:definition>
+        <skos:comment xml:lang="en">Unit: siemens (S). It is the reciprocal of the surface resistivity (ohm per square) and is not a kind of bulk electrical conductivity (S/m).</skos:comment>
+        <skos:definition xml:lang="en">Surface electrical conductivity is an electromagnetic property that quantifies the ability of the surface layer of a material to conduct electric current, expressed as the electrical conductance of a square of the surface measured between two opposite sides of the square.</skos:definition>
     </owl:Class>
     
 
@@ -29489,8 +29476,9 @@ European Commission: Directorate-General for Research and Innovation, Biodegrada
             </owl:Restriction>
         </rdfs:subClassOf>
         <obo:IAO_0000119>https://en.wikipedia.org/wiki/Nucleation</obo:IAO_0000119>
-        <rdfs:label xml:lang="en">nucleation</rdfs:label>
-        <skos:definition xml:lang="en">Nucleation is the first step in the formation of either a new thermodynamic phase or a new structure via self-assembly or self-organization. Nucleation is typically defined to be the process that determines how long an observer has to wait before the new phase or self-organized structure appears.</skos:definition>
+        <rdfs:label xml:lang="en">crystal nucleation</rdfs:label>
+        <skos:altLabel xml:lang="en">nucleation</skos:altLabel>
+        <skos:definition xml:lang="en">Crystal nucleation is the first step in the formation of a crystalline phase, in which nuclei of the new phase form that are large enough to grow, in a liquid, a melt or a glass.</skos:definition>
     </owl:Class>
     
 
@@ -29500,7 +29488,10 @@ European Commission: Directorate-General for Research and Innovation, Biodegrada
     <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000032">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000614"/>
         <rdfs:label xml:lang="en">cutting</rdfs:label>
-        <skos:definition xml:lang="en">A planned process that has the objective to reduce or eliminate the release of harmful substances from a source into the atmosphere.</skos:definition>
+        <skos:altLabel xml:lang="en">score-and-break cutting</skos:altLabel>
+        <skos:altLabel xml:lang="en">scoring and breaking</skos:altLabel>
+        <skos:comment xml:lang="en">Cutting by sawing, grinding, water jet or laser is not covered by this class. See PMDco &apos;separating&apos; (PMD_0000927) and its subclasses.</skos:comment>
+        <skos:definition xml:lang="en">Cutting is a dividing process in which a glass article is separated along an intended line by first scoring its surface with a hard tool, such as a cutting wheel or a diamond, which creates a shallow crack along the line, and then applying a mechanical or thermal stress that drives this crack through the thickness of the glass.</skos:definition>
     </owl:Class>
     
 
@@ -29524,7 +29515,10 @@ European Commission: Directorate-General for Research and Innovation, Biodegrada
             </owl:Class>
         </rdfs:subClassOf>
         <rdfs:label xml:lang="en">tempering</rdfs:label>
-        <skos:definition xml:lang="en">a heat-treatment process used to improve the toughness and reduce the brittleness of hardened metals, especially steel, by reheating them to a controlled temperature and then cooling them.</skos:definition>
+        <skos:altLabel xml:lang="en">thermal tempering</skos:altLabel>
+        <skos:altLabel xml:lang="en">thermal toughening</skos:altLabel>
+        <skos:comment xml:lang="en">Chemical strengthening by ion exchange is a different process. See PMDco &apos;ion-exchange hardening&apos; (PMD_0000104).</skos:comment>
+        <skos:definition xml:lang="en">Tempering is a heat treatment process in which a glass article is heated to a temperature above its glass transition temperature and then cooled rapidly at its surfaces, usually with air jets, so that the surfaces are left in permanent compressive stress, balanced by tensile stress in the interior, which increases the strength and the thermal shock resistance of the article.</skos:definition>
     </owl:Class>
     
 
@@ -29610,7 +29604,8 @@ European Commission: Directorate-General for Research and Innovation, Biodegrada
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:label xml:lang="en">Gas permeability analyzing process</rdfs:label>
-        <skos:definition xml:lang="en">A gas permeability analyzing process is a chemical property analyzing process that measures the rate of gas flow through a porous material under a defined pressure gradient, and calculates the permeability coefficient (e.g., in darcy or m²) according to Darcy’s law, typically using a permeameter.</skos:definition>
+        <skos:comment xml:lang="en">Applies to porous materials. Gas permeation through dense glass, which takes place by solution and diffusion, is not covered by this class</skos:comment>
+        <skos:definition xml:lang="en">A gas permeability analyzing process is a structural property analyzing process that measures the rate of gas flow through a porous material under a defined pressure gradient, and calculates the permeability coefficient (e.g., in darcy or m²) according to Darcy’s law, typically using a permeameter.</skos:definition>
     </owl:Class>
     
 
@@ -29642,7 +29637,7 @@ European Commission: Directorate-General for Research and Innovation, Biodegrada
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:label xml:lang="en">Light transmission analyzing process</rdfs:label>
-        <skos:definition xml:lang="en">An optical property analyzing process is an assay that assesses the optical characteristics of materials, such as refractive index, absorption, transmission, reflectivity, and luminescence.</skos:definition>
+        <skos:definition xml:lang="en">A light transmission analyzing process is an optical property analyzing process that determines the optical transmittance of a specimen by measuring the radiant power transmitted through it in relation to the incident radiant power.</skos:definition>
     </owl:Class>
     
 
@@ -29674,7 +29669,7 @@ European Commission: Directorate-General for Research and Innovation, Biodegrada
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:label xml:lang="en">Polariscopic analyzing process</rdfs:label>
-        <skos:definition xml:lang="en">A polariscopic analyzing process is an optical property analyzing process that measures the optical retardation (birefringence) in a transparent material by passing polarized light through the specimen and analyzing the resulting interference pattern, thereby determining the magnitude and distribution of residual stress.</skos:definition>
+        <skos:definition xml:lang="en">A polariscopic analyzing process is an optical property analyzing process in which polarized light is passed through a transparent specimen and the resulting interference pattern is analyzed to determine the optical retardation; the birefringence of the specimen is the retardation divided by the length of the light path through it.</skos:definition>
     </owl:Class>
     
 
@@ -29807,9 +29802,8 @@ European Commission: Directorate-General for Research and Innovation, Biodegrada
                 <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/co/PMD_0000618"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000119>https://www.imce.eu/products/rfda-professional</obo:IAO_0000119>
         <rdfs:label xml:lang="en">resonant frequency and damping analysis</rdfs:label>
-        <skos:definition xml:lang="en">Resonant Frequency and Damping Analysis (RFDA) professional system measures the resonant frequencies and internal friction or damping of samples and calculates the Youngs modulus, shear modulus, Poissons ratio of rectangular bars, cylindrical rods and discs according to the ASTM E1876-15 standard.  non-destructive test method.  measurement of the resonance frequency and its decay behaviour after a short mechanical impulse.  determination of elasticity and shear modulus, the lateral contraction number and damping.</skos:definition>
+        <skos:definition xml:lang="en">A mechanical property analyzing process that determines elastic properties and damping of a specimen from its resonant frequencies and the decay of the vibration after a short mechanical impulse.</skos:definition>
     </owl:Class>
     
 
@@ -29891,6 +29885,12 @@ European Commission: Directorate-General for Research and Innovation, Biodegrada
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0001005"/>
         <rdfs:subClassOf>
             <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/OBI_0000293"/>
+                <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/co/PMD_0000661"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0009006"/>
                 <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/co/PMD_0080174"/>
             </owl:Restriction>
@@ -29912,7 +29912,8 @@ European Commission: Directorate-General for Research and Innovation, Biodegrada
             </owl:Restriction>
         </rdfs:subClassOf>
         <obo:IAO_0000119>SciGlass 7.0</obo:IAO_0000119>
-        <rdfs:label xml:lang="en">ion diffusion</rdfs:label>
+        <rdfs:label xml:lang="en">glass ion diffusion</rdfs:label>
+        <skos:altLabel xml:lang="en">ion diffusion</skos:altLabel>
         <skos:definition xml:lang="en">Diffusion of ions inside the glass or into the glass bulk from the surface.</skos:definition>
     </owl:Class>
     

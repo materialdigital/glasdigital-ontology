@@ -1,4 +1,6 @@
 term
+https://w3id.org/pmd/glass-ontology/glasso_0000030
+https://w3id.org/pmd/glass-ontology/glasso_0000031
 https://w3id.org/pmd/glass-ontology/glasso_0000013
 https://w3id.org/pmd/glass-ontology/glasso_0000039
 https://w3id.org/pmd/glass-ontology/glasso_0000018
@@ -15,7 +17,6 @@ https://w3id.org/pmd/glass-ontology/glasso_0000008
 https://w3id.org/pmd/glass-ontology/glasso_0000037
 https://w3id.org/pmd/glass-ontology/glasso_0000016
 https://w3id.org/pmd/glass-ontology/glasso_0000045
-https://w3id.org/pmd/glass-ontology/glasso_0000024
 https://w3id.org/pmd/glass-ontology/glasso_0000003
 https://w3id.org/pmd/glass-ontology/glasso_0000053
 https://w3id.org/pmd/glass-ontology/glasso_0000032
@@ -32,7 +33,6 @@ https://w3id.org/pmd/glass-ontology/glasso_0000043
 https://w3id.org/pmd/glass-ontology/glasso_0000022
 https://w3id.org/pmd/glass-ontology/glasso_0000001
 https://w3id.org/pmd/glass-ontology/glasso_0000051
-https://w3id.org/pmd/glass-ontology/glasso_0000030
 https://w3id.org/pmd/glass-ontology/glasso_0000009
 https://w3id.org/pmd/glass-ontology/glasso_0000038
 https://w3id.org/pmd/glass-ontology/glasso_0000017
@@ -53,5 +53,4 @@ https://w3id.org/pmd/glass-ontology/glasso_0000044
 https://w3id.org/pmd/glass-ontology/glasso_0000023
 https://w3id.org/pmd/glass-ontology/glasso_0000002
 https://w3id.org/pmd/glass-ontology/glasso_0000052
-https://w3id.org/pmd/glass-ontology/glasso_0000031
 https://w3id.org/pmd/glass-ontology/glasso_0000010

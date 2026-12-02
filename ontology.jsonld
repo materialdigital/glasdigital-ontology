@@ -54542,6 +54542,39 @@
     "@value" : "Hand modelling of clay prior to firing (e.g. pottery, sculptures); modelling of wax or plasticine for casting patterns."
   } ]
 }, {
+  "@id" : "https://w3id.org/pmd/glass-ontology/glasso.ttl",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Ontology" ],
+  "http://purl.obolibrary.org/obo/IAO_0000116" : [ {
+    "@value" : "The initial terminology and definitions were derived mainly from the SciGlass database(https://github.com/epam/SciGlass), the GlasDigital project,  Bundesanstalt für Materialforschung und -prüfung (BAM) robotic melting and analysis workflows, and Platform MaterialDigital (PMD) Core Ontology concepts.\n\nIn the GlasAgent extension, additional terminology and relations are being curated from relevant DIN and ISO standards, accredited testing procedures, industrial glass manufacturing workflows, simulation methods, recycling processes, and SciGlass Next use cases. The ontology will be continuously updated through a curation process, including the addition of new concepts, refinement of existing definitions, removal of obsolete concepts, and alignment with future PMDco versions.\n\nPotential future alignments include QUDT for units and ChEBI or related chemical ontologies for the representation of chemical species and glass compositions."
+  } ],
+  "http://purl.org/dc/terms/creator" : [ {
+    "@value" : "Azin Mazloom Jalali (https://orcid.org/0000-0003-4015-8905)"
+  }, {
+    "@value" : "Hossein Beygi Nasrabadi (https://orcid.org/0000-0002-3092-0532)"
+  }, {
+    "@value" : "Simon Stier (https://orcid.org/0000-0003-0410-3616)"
+  }, {
+    "@value" : "Ya-Fan Chen (https://orcid.org/0000-0003-4295-7815)"
+  } ],
+  "http://purl.org/dc/terms/description" : [ {
+    "@value" : "A domain ontology for glass materials and glass-related processes, developed to support semantic data integration, standardization, and interoperability in digital glass research. The ontology covers glass compositions, raw materials, material properties, process parameters, manufacturing and analysis workflows, and links to SciGlass-derived data.\nIn the GlasAgent project, the ontology is extended with concepts for DIN and ISO standards, testing and characterization procedures, simulation workflows, industrial glass manufacturing, recycling processes, and life-cycle representation. It supports the development of a machine-readable knowledge structure for specification-driven, data-driven, and simulation-supported glass development."
+  } ],
+  "http://purl.org/dc/terms/license" : [ {
+    "@id" : "https://creativecommons.org/licenses/by/4.0/"
+  } ],
+  "http://purl.org/dc/terms/title" : [ {
+    "@value" : "Glass Ontology"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "The Glass Ontology was originally developed in the GlasDigital project to provide an ontology-based digital infrastructure for data-driven glass development. It represents glass-related terminology, material properties, process parameters, manufacturing steps, analysis procedures, and SciGlass-derived data in a semantic and interoperable form.\n\nWithin the GlasAgent project, the ontology is being extended to cover the full digital representation of glass development, including relevant DIN and ISO standards, raw materials, industrial glass manufacturing processes, analytical and testing methods, computer simulation workflows, recycling processes, and the life cycle of prototypical glass products.\n\nA practical use case of the ontology is its integration with the SciGlass Next platform and semantic data infrastructure, enabling structured search, data harmonization, metadata representation, and future connection to software-agent-based workflows for glass design and optimization.\n\nThe ontology is based on PMD Core Ontology concepts and is intended to remain aligned with future PMDco developments."
+  } ],
+  "http://www.w3.org/2002/07/owl#versionIRI" : [ {
+    "@id" : "https://w3id.org/pmd/glass-ontology/glasso/releases/2026-12-02/glasso.ttl"
+  } ],
+  "http://www.w3.org/2002/07/owl#versionInfo" : [ {
+    "@value" : "2026-12-02"
+  } ]
+}, {
   "@id" : "https://w3id.org/pmd/glass-ontology/glasso_0000001",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
@@ -55600,39 +55633,6 @@
   "http://www.w3.org/2004/02/skos/core#definition" : [ {
     "@language" : "en",
     "@value" : "Diffusion of ions inside the glass or into the glass bulk from the surface."
-  } ]
-}, {
-  "@id" : "https://w3id.org/pmd/glasso.ttl",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Ontology" ],
-  "http://purl.obolibrary.org/obo/IAO_0000116" : [ {
-    "@value" : "The initial terminology and definitions were derived mainly from the SciGlass database(https://github.com/epam/SciGlass), the GlasDigital project,  Bundesanstalt für Materialforschung und -prüfung (BAM) robotic melting and analysis workflows, and Platform MaterialDigital (PMD) Core Ontology concepts.\n\nIn the GlasAgent extension, additional terminology and relations are being curated from relevant DIN and ISO standards, accredited testing procedures, industrial glass manufacturing workflows, simulation methods, recycling processes, and SciGlass Next use cases. The ontology will be continuously updated through a curation process, including the addition of new concepts, refinement of existing definitions, removal of obsolete concepts, and alignment with future PMDco versions.\n\nPotential future alignments include QUDT for units and ChEBI or related chemical ontologies for the representation of chemical species and glass compositions."
-  } ],
-  "http://purl.org/dc/terms/creator" : [ {
-    "@value" : "Azin Mazloom Jalali (https://orcid.org/0000-0003-4015-8905)"
-  }, {
-    "@value" : "Hossein Beygi Nasrabadi (https://orcid.org/0000-0002-3092-0532)"
-  }, {
-    "@value" : "Simon Stier (https://orcid.org/0000-0003-0410-3616)"
-  }, {
-    "@value" : "Ya-Fan Chen (https://orcid.org/0000-0003-4295-7815)"
-  } ],
-  "http://purl.org/dc/terms/description" : [ {
-    "@value" : "A domain ontology for glass materials and glass-related processes, developed to support semantic data integration, standardization, and interoperability in digital glass research. The ontology covers glass compositions, raw materials, material properties, process parameters, manufacturing and analysis workflows, and links to SciGlass-derived data.\nIn the GlasAgent project, the ontology is extended with concepts for DIN and ISO standards, testing and characterization procedures, simulation workflows, industrial glass manufacturing, recycling processes, and life-cycle representation. It supports the development of a machine-readable knowledge structure for specification-driven, data-driven, and simulation-supported glass development."
-  } ],
-  "http://purl.org/dc/terms/license" : [ {
-    "@id" : "https://creativecommons.org/licenses/by/4.0/"
-  } ],
-  "http://purl.org/dc/terms/title" : [ {
-    "@value" : "Glass Ontology"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "The Glass Ontology was originally developed in the GlasDigital project to provide an ontology-based digital infrastructure for data-driven glass development. It represents glass-related terminology, material properties, process parameters, manufacturing steps, analysis procedures, and SciGlass-derived data in a semantic and interoperable form.\n\nWithin the GlasAgent project, the ontology is being extended to cover the full digital representation of glass development, including relevant DIN and ISO standards, raw materials, industrial glass manufacturing processes, analytical and testing methods, computer simulation workflows, recycling processes, and the life cycle of prototypical glass products.\n\nA practical use case of the ontology is its integration with the SciGlass Next platform and semantic data infrastructure, enabling structured search, data harmonization, metadata representation, and future connection to software-agent-based workflows for glass design and optimization.\n\nThe ontology is based on PMD Core Ontology concepts and is intended to remain aligned with future PMDco developments."
-  } ],
-  "http://www.w3.org/2002/07/owl#versionIRI" : [ {
-    "@id" : "https://w3id.org/pmd/glasso/releases/2026-12-02/glasso.ttl"
-  } ],
-  "http://www.w3.org/2002/07/owl#versionInfo" : [ {
-    "@value" : "2026-12-02"
   } ]
 }, {
   "@id" : "urn:swrl:var#d",

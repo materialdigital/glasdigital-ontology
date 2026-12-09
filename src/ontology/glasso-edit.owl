@@ -24,6 +24,7 @@ Annotation(dcterms:description "A domain ontology for glass materials and glass-
 In the GlasAgent project, the ontology is extended with concepts for DIN and ISO standards, testing and characterization procedures, simulation workflows, industrial glass manufacturing, recycling processes, and life-cycle representation. It supports the development of a machine-readable knowledge structure for specification-driven, data-driven, and simulation-supported glass development.")
 Annotation(dcterms:license <https://creativecommons.org/licenses/by/4.0/>)
 Annotation(dcterms:title "Glass Ontology")
+Annotation(<http://usefulinc.com/ns/doap#repository> <https://github.com/materialdigital/glasdigital-ontology>)
 Annotation(rdfs:comment "The Glass Ontology was originally developed in the GlasDigital project to provide an ontology-based digital infrastructure for data-driven glass development. It represents glass-related terminology, material properties, process parameters, manufacturing steps, analysis procedures, and SciGlass-derived data in a semantic and interoperable form.
 
 Within the GlasAgent project, the ontology is being extended to cover the full digital representation of glass development, including relevant DIN and ISO standards, raw materials, industrial glass manufacturing processes, analytical and testing methods, computer simulation workflows, recycling processes, and the life cycle of prototypical glass products.

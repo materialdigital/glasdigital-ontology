@@ -7,11 +7,12 @@
      xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
      xmlns:xml="http://www.w3.org/XML/1998/namespace"
      xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:doap="http://usefulinc.com/ns/doap#"
      xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
      xmlns:skos="http://www.w3.org/2004/02/skos/core#"
      xmlns:dcterms="http://purl.org/dc/terms/">
     <owl:Ontology rdf:about="https://w3id.org/pmd/glass-ontology/glasso/glasso-base.owl">
-        <owl:versionIRI rdf:resource="https://w3id.org/pmd/glass-ontology/glasso/releases/2026-12-02/glasso-base.owl"/>
+        <owl:versionIRI rdf:resource="https://w3id.org/pmd/glass-ontology/glasso/releases/2026-12-08/glasso-base.owl"/>
         <obo:IAO_0000116>The initial terminology and definitions were derived mainly from the SciGlass database(https://github.com/epam/SciGlass), the GlasDigital project,  Bundesanstalt für Materialforschung und -prüfung (BAM) robotic melting and analysis workflows, and Platform MaterialDigital (PMD) Core Ontology concepts.
 
 In the GlasAgent extension, additional terminology and relations are being curated from relevant DIN and ISO standards, accredited testing procedures, industrial glass manufacturing workflows, simulation methods, recycling processes, and SciGlass Next use cases. The ontology will be continuously updated through a curation process, including the addition of new concepts, refinement of existing definitions, removal of obsolete concepts, and alignment with future PMDco versions.
@@ -26,6 +27,7 @@ Potential future alignments include QUDT for units and ChEBI or related chemical
 In the GlasAgent project, the ontology is extended with concepts for DIN and ISO standards, testing and characterization procedures, simulation workflows, industrial glass manufacturing, recycling processes, and life-cycle representation. It supports the development of a machine-readable knowledge structure for specification-driven, data-driven, and simulation-supported glass development.</dcterms:description>
         <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
         <dcterms:title>Glass Ontology</dcterms:title>
+        <doap:repository rdf:resource="https://github.com/materialdigital/glasdigital-ontology"/>
         <rdfs:comment>The Glass Ontology was originally developed in the GlasDigital project to provide an ontology-based digital infrastructure for data-driven glass development. It represents glass-related terminology, material properties, process parameters, manufacturing steps, analysis procedures, and SciGlass-derived data in a semantic and interoperable form.
 
 Within the GlasAgent project, the ontology is being extended to cover the full digital representation of glass development, including relevant DIN and ISO standards, raw materials, industrial glass manufacturing processes, analytical and testing methods, computer simulation workflows, recycling processes, and the life cycle of prototypical glass products.
@@ -33,7 +35,7 @@ Within the GlasAgent project, the ontology is being extended to cover the full d
 A practical use case of the ontology is its integration with the SciGlass Next platform and semantic data infrastructure, enabling structured search, data harmonization, metadata representation, and future connection to software-agent-based workflows for glass design and optimization.
 
 The ontology is based on PMD Core Ontology concepts and is intended to remain aligned with future PMDco developments.</rdfs:comment>
-        <owl:versionInfo>2026-12-02</owl:versionInfo>
+        <owl:versionInfo>2026-12-08</owl:versionInfo>
     </owl:Ontology>
     
 
@@ -88,6 +90,12 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     <!-- http://purl.org/dc/terms/title -->
 
     <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/title"/>
+    
+
+
+    <!-- http://usefulinc.com/ns/doap#repository -->
+
+    <owl:AnnotationProperty rdf:about="http://usefulinc.com/ns/doap#repository"/>
     
 
 
@@ -521,9 +529,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000001 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000001 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000001">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000001">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000877"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0023004"/>
         <rdfs:subClassOf>
@@ -540,9 +548,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000002 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000002 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000002">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000002">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000506"/>
         <rdfs:subClassOf>
             <owl:Restriction>
@@ -556,9 +564,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000003 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000003 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000003">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000003">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020311"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0023004"/>
         <rdfs:subClassOf>
@@ -574,9 +582,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000004 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000004 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000004">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000004">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020335"/>
         <obo:IAO_0000119>SciGlass 7.0</obo:IAO_0000119>
         <rdfs:label xml:lang="en">critical cooling rate</rdfs:label>
@@ -586,9 +594,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000005 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000005 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000005">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000005">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0060009"/>
         <rdfs:subClassOf>
             <owl:Restriction>
@@ -603,9 +611,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000006 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000006 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000006">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000006">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020311"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0023004"/>
         <rdfs:subClassOf>
@@ -621,9 +629,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000007 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000007 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000007">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000007">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0060009"/>
         <rdfs:subClassOf>
             <owl:Restriction>
@@ -639,9 +647,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000008 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000008 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000008">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000008">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020318"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0023004"/>
         <rdfs:subClassOf>
@@ -656,9 +664,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000009 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000009 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000009">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000009">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020311"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0023004"/>
         <rdfs:subClassOf>
@@ -674,9 +682,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000010 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000010 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000010">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000010">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0060009"/>
         <rdfs:subClassOf>
             <owl:Restriction>
@@ -691,9 +699,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000011 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000011 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000011">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000011">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020311"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0023004"/>
         <rdfs:subClassOf>
@@ -710,14 +718,14 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000012 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000012 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000012">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000012">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0025024"/>
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="https://w3id.org/pmd/co/PMD_0025006"/>
-                <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/glass-ontology/glasso_0000030"/>
+                <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/glass-ontology/GLASSO_0000029"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <obo:IAO_0000119>SciGlass 7.0</obo:IAO_0000119>
@@ -727,9 +735,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000013 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000013 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000013">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000013">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000789"/>
         <obo:IAO_0000119>SciGlass 7.0</obo:IAO_0000119>
         <rdfs:label xml:lang="en">microhardness</rdfs:label>
@@ -739,19 +747,19 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000014 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000014 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000014">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/glass-ontology/glasso_0000013"/>
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000014">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/glass-ontology/GLASSO_0000013"/>
         <rdfs:label xml:lang="en">Knoop hardness</rdfs:label>
         <skos:definition xml:lang="en">Knoop hardness is a microhardness value obtained with a rhombic‑based diamond pyramid indenter under a specified load, expressed as the ratio of load to the projected indentation area ;</skos:definition>
     </owl:Class>
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000015 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000015 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000015">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000015">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000877"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0023004"/>
         <rdfs:subClassOf>
@@ -769,9 +777,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000016 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000016 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000016">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000016">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020318"/>
         <obo:IAO_0000119>SciGlass 7.0</obo:IAO_0000119>
         <rdfs:label xml:lang="en">molar mass</rdfs:label>
@@ -782,9 +790,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000017 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000017 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000017">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000017">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020318"/>
         <obo:IAO_0000119>SciGlass 7.0</obo:IAO_0000119>
         <rdfs:label xml:lang="en">molar volume</rdfs:label>
@@ -793,14 +801,14 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000018 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000018 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000018">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000018">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000008"/>
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="https://w3id.org/pmd/co/PMD_0025006"/>
-                <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/glass-ontology/glasso_0000031"/>
+                <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/glass-ontology/GLASSO_0000030"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <obo:IAO_0000119>SciGlass 7.0</obo:IAO_0000119>
@@ -811,9 +819,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000019 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000019 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000019">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000019">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000877"/>
         <rdfs:subClassOf>
             <owl:Restriction>
@@ -829,9 +837,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000020 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000020 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000020">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000020">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020247"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0023004"/>
         <rdfs:subClassOf>
@@ -846,9 +854,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000021 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000021 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000021">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000021">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020311"/>
         <rdfs:subClassOf>
             <owl:Restriction>
@@ -863,9 +871,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000022 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000022 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000022">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000022">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000972"/>
         <rdfs:subClassOf>
             <owl:Restriction>
@@ -880,9 +888,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000023 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000023 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000023">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000023">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020312"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0023004"/>
         <rdfs:subClassOf>
@@ -898,9 +906,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000025 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000024 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000025">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000024">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020318"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0023004"/>
         <rdfs:subClassOf>
@@ -916,9 +924,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000026 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000025 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000026">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000025">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000877"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0023004"/>
         <rdfs:subClassOf>
@@ -935,9 +943,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000027 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000026 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000027">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000026">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020312"/>
         <rdfs:subClassOf>
             <owl:Restriction>
@@ -953,9 +961,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000028 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000027 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000028">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000027">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/COB_0000035"/>
         <rdfs:label xml:lang="en">quality control</rdfs:label>
         <skos:definition xml:lang="en">A planned process that has the objective to check, monitor, and evaluate product or process characteristics in order to determine whether specified quality requirements are met.</skos:definition>
@@ -963,9 +971,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000029 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000028 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000029">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000028">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/COB_0000035"/>
         <rdfs:subClassOf>
             <owl:Restriction>
@@ -979,9 +987,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000030 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000029 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000030">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000029">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020252"/>
         <rdfs:subClassOf>
             <owl:Restriction>
@@ -996,9 +1004,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000031 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000030 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000031">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000030">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000015"/>
         <rdfs:subClassOf>
             <owl:Restriction>
@@ -1014,9 +1022,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000032 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000031 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000032">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000031">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000614"/>
         <rdfs:label xml:lang="en">cutting</rdfs:label>
         <skos:altLabel xml:lang="en">score-and-break cutting</skos:altLabel>
@@ -1027,9 +1035,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000033 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000032 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000033">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000032">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000779"/>
         <rdfs:subClassOf>
             <owl:Class>
@@ -1054,9 +1062,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000034 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000033 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000034">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000033">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0001010"/>
         <rdfs:subClassOf>
             <owl:Restriction>
@@ -1070,9 +1078,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000035 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000034 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000035">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000034">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000554"/>
         <rdfs:subClassOf>
             <owl:Restriction>
@@ -1086,9 +1094,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000036 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000035 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000036">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000035">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000878"/>
         <rdfs:label xml:lang="en">Color analyzing process</rdfs:label>
         <skos:definition xml:lang="en">A color analyzing process is an optical property analyzing process that quantifies the color of a material by measuring its spectral reflectance or transmittance under a specified illuminant and observer, and expressing the result in a standard color space (e.g., CIE L*a*b*, CIE XYZ).</skos:definition>
@@ -1096,9 +1104,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000037 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000036 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000037">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000036">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/OBI_0000070"/>
         <rdfs:subClassOf>
             <owl:Restriction>
@@ -1118,9 +1126,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000038 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000037 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000038">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000037">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000957"/>
         <rdfs:subClassOf>
             <owl:Restriction>
@@ -1141,9 +1149,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000039 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000038 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000039">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000038">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000878"/>
         <rdfs:subClassOf>
             <owl:Restriction>
@@ -1157,9 +1165,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000040 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000039 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000040">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000039">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000878"/>
         <rdfs:subClassOf>
             <owl:Restriction>
@@ -1173,9 +1181,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000041 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000040 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000041">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000040">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000554"/>
         <rdfs:subClassOf>
             <owl:Restriction>
@@ -1189,9 +1197,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000042 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000041 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000042">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000041">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000878"/>
         <rdfs:subClassOf>
             <owl:Restriction>
@@ -1205,9 +1213,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000043 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000042 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000043">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000042">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000957"/>
         <rdfs:subClassOf>
             <owl:Restriction>
@@ -1221,9 +1229,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000044 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000043 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000044">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000043">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000878"/>
         <rdfs:subClassOf>
             <owl:Restriction>
@@ -1237,9 +1245,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000045 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000044 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000045">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000044">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000957"/>
         <rdfs:subClassOf>
             <owl:Restriction>
@@ -1253,9 +1261,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000046 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000045 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000046">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000045">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000611"/>
         <rdfs:subClassOf>
             <owl:Restriction>
@@ -1275,9 +1283,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000047 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000046 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000047">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000046">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000982"/>
         <rdfs:subClassOf>
             <owl:Restriction>
@@ -1291,9 +1299,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000048 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000047 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000048">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000047">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000849"/>
         <rdfs:subClassOf>
             <owl:Restriction>
@@ -1307,9 +1315,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000049 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000048 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000049">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000048">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000957"/>
         <rdfs:subClassOf>
             <owl:Restriction>
@@ -1323,9 +1331,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000050 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000049 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000050">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000049">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000849"/>
         <rdfs:subClassOf>
             <owl:Restriction>
@@ -1339,9 +1347,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000051 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000050 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000051">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000050">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000982"/>
         <obo:IAO_0000119>https://en.wikipedia.org/wiki/Calorimetry</obo:IAO_0000119>
         <rdfs:label xml:lang="en">calorimetry</rdfs:label>
@@ -1350,9 +1358,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000052 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000051 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000052">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000051">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000987"/>
         <rdfs:subClassOf>
             <owl:Restriction>
@@ -1366,9 +1374,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000053 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000052 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000053">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000052">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0001005"/>
         <rdfs:subClassOf>
             <owl:Restriction>
@@ -1388,9 +1396,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000054 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000053 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000054">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000053">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0001005"/>
         <rdfs:subClassOf>
             <owl:Restriction>
@@ -1410,9 +1418,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000055 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000054 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000055">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000054">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0001005"/>
         <rdfs:subClassOf>
             <owl:Restriction>
@@ -1432,9 +1440,9 @@ The ontology is based on PMD Core Ontology concepts and is intended to remain al
     
 
 
-    <!-- https://w3id.org/pmd/glass-ontology/glasso_0000056 -->
+    <!-- https://w3id.org/pmd/glass-ontology/GLASSO_0000055 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/glasso_0000056">
+    <owl:Class rdf:about="https://w3id.org/pmd/glass-ontology/GLASSO_0000055">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020194"/>
         <rdfs:subClassOf>
             <owl:Restriction>

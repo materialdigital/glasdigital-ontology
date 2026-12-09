@@ -1,4 +1,4 @@
-Prefix(:=<https://w3id.org/pmd/glasso/imports/pmdco_import.owl#>)
+Prefix(:=<https://w3id.org/pmd/glass-ontology/glasso/imports/pmdco_import.owl#>)
 Prefix(co:=<https://w3id.org/pmd/co/>)
 Prefix(dc:=<http://purl.org/dc/elements/1.1/>)
 Prefix(obo:=<http://purl.obolibrary.org/obo/>)
@@ -15,10 +15,10 @@ Prefix(terms:=<http://purl.org/dc/terms/>)
 Prefix(oboInOwl:=<http://www.geneontology.org/formats/oboInOwl#>)
 
 
-Ontology(<https://w3id.org/pmd/glasso/imports/pmdco_import.owl>
-<https://w3id.org/pmd/glasso/releases/2026-12-01/imports/pmdco_import.owl>
+Ontology(<https://w3id.org/pmd/glass-ontology/glasso/imports/pmdco_import.owl>
+<https://w3id.org/pmd/glass-ontology/glasso/releases/2026-12-08/imports/pmdco_import.owl>
 Annotation(dc:source <https://w3id.org/pmd/co/3.1.2>)
-Annotation(owl:versionInfo "2026-12-01")
+Annotation(owl:versionInfo "2026-12-08")
 
 Declaration(Class(obo:BFO_0000001))
 Declaration(Class(obo:BFO_0000002))
@@ -2910,7 +2910,7 @@ AnnotationAssertion(rdfs:label co:PMD_0025006 "process attribute of"@en)
 AnnotationAssertion(skos:definition co:PMD_0025006 "A relation between a process attribute and a process, which \"bears\" the attribute."@en)
 AnnotationAssertion(skos:example co:PMD_0025006 "Tensile rate is a process attribute of tensile test"@en)
 
-# Object Property: co:PMD_0025013 (changes quality)
+# Object Property: co:PMD_0025013 (verändert die Qualität)
 
 AnnotationAssertion(obo:IAO_0000114 co:PMD_0025013 obo:IAO_0000122)
 AnnotationAssertion(obo:IAO_0000117 co:PMD_0025013 "PERSON: Kamilla Zaripova")
@@ -5392,7 +5392,7 @@ AnnotationAssertion(skos:definition co:PMD_0000530 "Ein Mechanische Eigenschafte
 AnnotationAssertion(skos:example co:PMD_0000530 "Testing the flexural strength of a plastic beam to ensure it can withstand the required load in an engineering application."@en)
 SubClassOf(co:PMD_0000530 co:PMD_0000849)
 
-# Class: co:PMD_0000531 (biocompatibility analyzing process)
+# Class: co:PMD_0000531 (Analyseverfahren der Biokompatibilität)
 
 AnnotationAssertion(obo:IAO_0000114 co:PMD_0000531 obo:IAO_0000122)
 AnnotationAssertion(obo:IAO_0000117 co:PMD_0000531 "PERSON: Joerg Waitelonis")
@@ -5500,7 +5500,7 @@ AnnotationAssertion(skos:definition co:PMD_0000541 "A CNC machine is a forming m
 AnnotationAssertion(skos:definition co:PMD_0000541 "Eine CNC-Maschine ist eine Formmaschine, die zur präzisen Steuerung von Bearbeitungswerkzeugen für Schneid-, Bohr-, Fräs- und andere Aufgaben computergestützte numerische Steuerung verwendet."@de)
 SubClassOf(co:PMD_0000541 co:PMD_0000648)
 
-# Class: co:PMD_0000542 (cnc welding machine)
+# Class: co:PMD_0000542 (CNC-Schweißmaschine)
 
 AnnotationAssertion(obo:IAO_0000114 co:PMD_0000542 obo:IAO_0000122)
 AnnotationAssertion(obo:IAO_0000117 co:PMD_0000542 "PERSON: Joerg Waitelonis")
@@ -6539,7 +6539,7 @@ AnnotationAssertion(skos:definition co:PMD_0000649 "Ein Umform Prozess, bei dem 
 AnnotationAssertion(skos:example co:PMD_0000649 "Stripping, Deep Drawing, Spinning"@en)
 SubClassOf(co:PMD_0000649 co:PMD_0000646)
 
-# Class: co:PMD_0000650 (Druckumformen)
+# Class: co:PMD_0000650 (forming under compressive conditions)
 
 AnnotationAssertion(obo:IAO_0000119 co:PMD_0000650 "Official definition can be found in: DIN 8583-1"@en)
 AnnotationAssertion(terms:source co:PMD_0000650 "Offizielle Definition findet man in: DIN 8583-1"@de)
@@ -6593,7 +6593,7 @@ EquivalentClasses(co:PMD_0000654 ObjectIntersectionOf(co:PMD_0000000 ObjectSomeV
 SubClassOf(co:PMD_0000654 co:PMD_0000000)
 SubClassOf(co:PMD_0000654 ObjectSomeValuesFrom(obo:BFO_0000050 ObjectIntersectionOf(obo:BFO_0000030 ObjectSomeValuesFrom(obo:RO_0000085 obo:BFO_0000034))))
 
-# Class: co:PMD_0000655 (Ofen)
+# Class: co:PMD_0000655 (furnace)
 
 AnnotationAssertion(obo:IAO_0000114 co:PMD_0000655 obo:IAO_0000122)
 AnnotationAssertion(obo:IAO_0000117 co:PMD_0000655 "PERSON: Joerg Waitelonis")
@@ -6625,7 +6625,7 @@ AnnotationAssertion(skos:definition co:PMD_0000657 "A chromatography system used
 AnnotationAssertion(skos:definition co:PMD_0000657 "Ein Chromatographiesystem zur Trennung und Analyse von Verbindungen in einem Gasgemisch unter Verwendung einer chromatographischen Säule."@de)
 SubClassOf(co:PMD_0000657 co:PMD_0000557)
 
-# Class: co:PMD_0000658 (gel permeation chromatography process)
+# Class: co:PMD_0000658 (Gel-Permeations-Chromatographie Verfahren)
 
 AnnotationAssertion(obo:IAO_0000114 co:PMD_0000658 obo:IAO_0000122)
 AnnotationAssertion(obo:IAO_0000117 co:PMD_0000658 "PERSON: Joerg Waitelonis")
@@ -7055,7 +7055,7 @@ AnnotationAssertion(skos:definition co:PMD_0000799 "A device used for analyzing 
 AnnotationAssertion(skos:definition co:PMD_0000799 "Ein Gerät zur Analyse von Ionen in einer Probe zur Bestimmung ihrer Zusammensetzung und Konzentration."@de)
 SubClassOf(co:PMD_0000799 co:PMD_0000602)
 
-# Class: co:PMD_0000800 (Ionenspektroskopie)
+# Class: co:PMD_0000800 (ion spectroscopy)
 
 AnnotationAssertion(obo:IAO_0000114 co:PMD_0000800 obo:IAO_0000122)
 AnnotationAssertion(obo:IAO_0000117 co:PMD_0000800 "PERSON: Joerg Waitelonis")
@@ -7436,7 +7436,7 @@ AnnotationAssertion(owl:deprecated co:PMD_0000848 "true"^^xsd:boolean)
 AnnotationAssertion(skos:definition co:PMD_0000848 "DEPRECATED A mechanical property is a material property which is a characteristic of material M. Mechanical property has realization in a stimulating process (in most cases, application of mechanical load), and the stimulating process is an occurent part of another process, in which an object O that is an instance of M participates."@en)
 AnnotationAssertion(skos:definition co:PMD_0000848 "DEPRECATED Eine mechanische Eigenschaft ist eine Materialeigenschaft, die eine Eigenschaft des Materials M ist. Eine mechanische Eigenschaft wird in einem stimulierenden Prozess (in den meisten Fällen durch Anwendung einer mechanischen Belastung) verwirklicht, und der stimulierende Prozess ist ein stattfindender Teil eines anderen Prozesses, an dem ein Objekt O, das eine Instanz von M ist, teilnimmt."@de)
 
-# Class: co:PMD_0000849 (mechanical property analyzing process)
+# Class: co:PMD_0000849 (Mechanische Eigenschaften Analyseverfahren)
 
 AnnotationAssertion(obo:IAO_0000114 co:PMD_0000849 obo:IAO_0000122)
 AnnotationAssertion(obo:IAO_0000117 co:PMD_0000849 "PERSON: Joerg Waitelonis")
@@ -7639,7 +7639,7 @@ AnnotationAssertion(skos:definition co:PMD_0000875 "Ein Mikroskopieverfahren, da
 AnnotationAssertion(skos:example co:PMD_0000875 "An example is Light Microscopy."@en)
 SubClassOf(co:PMD_0000875 co:PMD_0000856)
 
-# Class: co:PMD_0000876 (optical profilometer)
+# Class: co:PMD_0000876 (Optisches Profilometer)
 
 AnnotationAssertion(obo:IAO_0000114 co:PMD_0000876 obo:IAO_0000122)
 AnnotationAssertion(obo:IAO_0000117 co:PMD_0000876 "PERSON: Joerg Waitelonis")
@@ -8316,7 +8316,7 @@ AnnotationAssertion(skos:definition co:PMD_0000956 "Ein Simulationsprozess, der 
 AnnotationAssertion(skos:example co:PMD_0000956 "Optimizing the atomic structure of a catalyst to enhance its performance."@en)
 SubClassOf(co:PMD_0000956 co:PMD_0000933)
 
-# Class: co:PMD_0000957 (structural property analyzing process)
+# Class: co:PMD_0000957 (Struktur Eigenschaften Analyseverfahren)
 
 AnnotationAssertion(obo:IAO_0000114 co:PMD_0000957 obo:IAO_0000122)
 AnnotationAssertion(obo:IAO_0000117 co:PMD_0000957 "PERSON: Joerg Waitelonis")
@@ -8358,7 +8358,7 @@ AnnotationAssertion(skos:definition co:PMD_0000961 "The sublimation point is a s
 AnnotationAssertion(co:PMD_0000060 co:PMD_0000961 "true"^^xsd:boolean)
 SubClassOf(co:PMD_0000961 co:PMD_0020164)
 
-# Class: co:PMD_0000962 (Überkritische Fluidchromatographie Verfahren)
+# Class: co:PMD_0000962 (supercritical fluid chromatography process)
 
 AnnotationAssertion(obo:IAO_0000114 co:PMD_0000962 obo:IAO_0000122)
 AnnotationAssertion(obo:IAO_0000117 co:PMD_0000962 "PERSON: Joerg Waitelonis")
@@ -8706,7 +8706,7 @@ AnnotationAssertion(skos:definition co:PMD_0000995 "Ein Mechanische Eigenschafte
 AnnotationAssertion(skos:example co:PMD_0000995 "Evaluating the torsional strength of a metal rod used in a mechanical shaft to prevent failure under rotational loads."@en)
 SubClassOf(co:PMD_0000995 co:PMD_0000849)
 
-# Class: co:PMD_0000996 (triple point)
+# Class: co:PMD_0000996 (Tripelpunkt)
 
 AnnotationAssertion(obo:IAO_0000114 co:PMD_0000996 obo:IAO_0000122)
 AnnotationAssertion(obo:IAO_0000117 co:PMD_0000996 "PERSON: Joerg Waitelonis")
@@ -9412,7 +9412,7 @@ AnnotationAssertion(rdfs:label co:PMD_0020005 "porosity"@en)
 AnnotationAssertion(skos:definition co:PMD_0020005 "itensive quality embodiying the fraction of the materials (enclosing) spatial region occupied by pores."@en)
 SubClassOf(co:PMD_0020005 co:PMD_0020353)
 
-# Class: co:PMD_0020022 (Korrosion)
+# Class: co:PMD_0020022 (corrosion)
 
 AnnotationAssertion(obo:IAO_0000114 co:PMD_0020022 obo:IAO_0000122)
 AnnotationAssertion(obo:IAO_0000117 co:PMD_0020022 "PERSON: Philipp von Hartrott")
@@ -10263,7 +10263,7 @@ AnnotationAssertion(co:PMD_0000060 co:PMD_0020133 "true"^^xsd:boolean)
 SubClassOf(co:PMD_0020133 co:PMD_0023000)
 SubClassOf(co:PMD_0020133 ObjectSomeValuesFrom(obo:RO_0000080 ObjectUnionOf(obo:BFO_0000024 obo:BFO_0000027 obo:BFO_0000030)))
 
-# Class: co:PMD_0020134 (DEPRECATED Reizrolle)
+# Class: co:PMD_0020134 (DEPRECATED stimulus role)
 
 AnnotationAssertion(rdfs:comment co:PMD_0020134 "Will deal with causality later")
 AnnotationAssertion(rdfs:label co:PMD_0020134 "DEPRECATED Reizrolle"@de)
@@ -15486,7 +15486,7 @@ AnnotationAssertion(co:PMD_0000060 co:PMD_0080154 "true"^^xsd:boolean)
 SubClassOf(co:PMD_0080154 obo:BFO_0000017)
 SubClassOf(co:PMD_0080154 ObjectIntersectionOf(co:PMD_0000952 ObjectSomeValuesFrom(obo:BFO_0000054 co:PMD_0020339) ObjectSomeValuesFrom(obo:RO_0002328 co:PMD_0020336)))
 
-# Class: co:PMD_0080155 (Druckfestigkeit)
+# Class: co:PMD_0080155 (ultimate compressive strength)
 
 AnnotationAssertion(obo:IAO_0000117 co:PMD_0080155 "PERSON: Thomas Hanke")
 AnnotationAssertion(rdfs:label co:PMD_0080155 "Druckfestigkeit"@de)
@@ -15964,7 +15964,7 @@ AnnotationAssertion(skos:example co:PMD_0080198 "Aluminum has a linear thermal e
 AnnotationAssertion(co:PMD_0000060 co:PMD_0080198 "true"^^xsd:boolean)
 SubClassOf(co:PMD_0080198 co:PMD_0080196)
 
-# Class: co:PMD_0080200 (Flammbeständigkeit)
+# Class: co:PMD_0080200 (flame resistance)
 
 AnnotationAssertion(obo:IAO_0000114 co:PMD_0080200 obo:IAO_0000122)
 AnnotationAssertion(obo:IAO_0000116 co:PMD_0080200 "Necessary and sufficient conditions for 'flame resistance' have not yet been formalized. The term is defined as a specific subtype of 'thermal capability', disjoint from 'flammability' as the inverse capability. Distinguishing criteria are domain-specific and depend on measurement conventions not yet expressed as OWL restrictions."@en)
@@ -16448,7 +16448,7 @@ AnnotationAssertion(skos:definition co:PMD_0020007 "Monoklines Bravais-Gitter mi
 AnnotationAssertion(skos:definition co:PMD_0020007 "monoclinic Bravais lattice with primitive centering (mP), having one 2-fold rotation axis with one oblique angle and two right angles between unit cell axes"@en)
 AnnotationAssertion(co:PMD_0000060 co:PMD_0020007 "true"^^xsd:boolean)
 
-# Individual: co:PMD_0020008 (OBSOLETE bravais lattice monoclinic base-centered)
+# Individual: co:PMD_0020008 (Bravais-Gitter monoklin basiszentriert)
 
 AnnotationAssertion(rdfs:label co:PMD_0020008 "Bravais-Gitter monoklin basiszentriert"@de)
 AnnotationAssertion(rdfs:label co:PMD_0020008 "OBSOLETE bravais lattice monoclinic base-centered"@en)

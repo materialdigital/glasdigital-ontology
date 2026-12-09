@@ -19,7 +19,7 @@ remove_owl_nothing: true
 import_group:
   products:
   - id: pmdco
-    mirror_from: https://materialdigital.github.io/core-ontology/ontology.owl
+    mirror_from: https://w3id.org/pmd/co/3.1.2
     module_type: mirror
 #  - id: mwo
 #   mirror_from: https://raw.githubusercontent.com/ISE-FIZKarlsruhe/mwo/refs/heads/main/mwo.owl

@@ -11,12 +11,12 @@ Prefix: rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 Prefix: idrange: <http://purl.obolibrary.org/obo/ro/idrange/>
 Prefix: owl: <http://www.w3.org/2002/07/owl#>
 
-Ontology: <https://w3id.org/pmd/glasso/glasso-idranges.owl>
+Ontology: <https://w3id.org/pmd/glass-ontology/glasso/glasso-idranges.owl>
 
 
 Annotations: 
     idsfor: "GLASSO",
-    idprefix: "https://w3id.org/pmd/glass-ontology/glasso_",
+    idprefix: "https://w3id.org/pmd/glass-ontology/GLASSO_",
     iddigits: 7
 
 AnnotationProperty: idprefix:

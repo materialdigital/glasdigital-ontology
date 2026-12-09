@@ -84,9 +84,9 @@
 <https://w3id.org/pmd/co/PMD_0080202>	<http://www.w3.org/2000/01/rdf-schema#label>	"thermal shock resistance"@en	
 <https://w3id.org/pmd/co/PMD_0020154>	<http://www.w3.org/2000/01/rdf-schema#label>	"precipitation (phase)"@en	
 <https://w3id.org/pmd/co/PMD_0090022>	<http://www.w3.org/2000/01/rdf-schema#label>	"resin role"@en	
+<http://purl.obolibrary.org/obo/CHEBI_33390>	<http://www.w3.org/2000/01/rdf-schema#label>	"curium atom"	
 <https://w3id.org/pmd/co/PMD_0080134>	<http://www.w3.org/2000/01/rdf-schema#label>	"Verschleißfestigkeit"@de	
 <https://w3id.org/pmd/co/PMD_0080134>	<http://www.w3.org/2000/01/rdf-schema#label>	"wear resistance"@en	
-<http://purl.obolibrary.org/obo/CHEBI_33390>	<http://www.w3.org/2000/01/rdf-schema#label>	"curium atom"	
 <https://w3id.org/pmd/co/PMD_0000944>	<http://www.w3.org/2000/01/rdf-schema#label>	"spectrometer"@en	
 <https://w3id.org/pmd/co/PMD_0000944>	<http://www.w3.org/2000/01/rdf-schema#label>	"Spektrometer"@de	
 <https://w3id.org/pmd/co/PMD_0050007>	<http://www.w3.org/2000/01/rdf-schema#label>	"high-density polyethylene"@en	
@@ -112,10 +112,10 @@
 <https://w3id.org/pmd/co/PMD_0000895>	<http://www.w3.org/2000/01/rdf-schema#label>	"pressing on - in"@en	
 <https://w3id.org/pmd/co/PMD_0000895>	<http://www.w3.org/2000/01/rdf-schema#label>	"Anpressen - Einpressen"@de	
 <http://purl.obolibrary.org/obo/CHEBI_33319>	<http://www.w3.org/2000/01/rdf-schema#label>	"lanthanoid atom"	
+<https://w3id.org/pmd/co/PMD_0023019>	<http://www.w3.org/2000/01/rdf-schema#label>	"transversely isotropic property"@en	
 <https://w3id.org/pmd/co/PMD_0010020>	<http://www.w3.org/2000/01/rdf-schema#label>	"portion of rhodium"@en	
 <http://purl.obolibrary.org/obo/BFO_0000030>	<http://www.w3.org/2000/01/rdf-schema#label>	"object"@en	
 <https://w3id.org/pmd/co/PMD_0020052>	<http://www.w3.org/2000/01/rdf-schema#label>	"portion of yttrium"@en	
-<https://w3id.org/pmd/co/PMD_0023019>	<http://www.w3.org/2000/01/rdf-schema#label>	"transversely isotropic property"@en	
 <https://w3id.org/pmd/co/PMD_0000502>	<http://www.w3.org/2000/01/rdf-schema#label>	"2D"@en	
 <https://w3id.org/pmd/co/PMD_0050023>	<http://www.w3.org/2000/01/rdf-schema#label>	"epoxy resin"@en	
 <https://w3id.org/pmd/co/PMD_0000624>	<http://www.w3.org/2000/01/rdf-schema#label>	"electron microscope"@en	
@@ -166,22 +166,22 @@
 <https://w3id.org/pmd/co/PMD_0000862>	<http://www.w3.org/2000/01/rdf-schema#label>	"monte carlo simulation"@en	
 <https://w3id.org/pmd/co/PMD_0000862>	<http://www.w3.org/2000/01/rdf-schema#label>	"Monte Carlo Simulation"@de	
 <https://w3id.org/pmd/co/PMD_0025020>	<http://www.w3.org/2000/01/rdf-schema#label>	"single fatigue testing process"@en	
-<https://w3id.org/pmd/co/PMD_0020379>	<http://www.w3.org/2000/01/rdf-schema#label>	"uniaxial strain"@en	
 <http://purl.obolibrary.org/obo/CHEBI_33374>	<http://www.w3.org/2000/01/rdf-schema#label>	"samarium atom"	
+<https://w3id.org/pmd/co/PMD_0020379>	<http://www.w3.org/2000/01/rdf-schema#label>	"uniaxial strain"@en	
 <https://w3id.org/pmd/co/PMD_0000591>	<http://www.w3.org/2000/01/rdf-schema#label>	"OBSOLETE crystal structure"@en	
 <https://w3id.org/pmd/co/PMD_0000591>	<http://www.w3.org/2000/01/rdf-schema#label>	"Kristallstruktur"@de	
 <https://w3id.org/pmd/co/PMD_0000991>	<http://www.w3.org/2000/01/rdf-schema#label>	"3d printer"@en	
 <https://w3id.org/pmd/co/PMD_0000991>	<http://www.w3.org/2000/01/rdf-schema#label>	"3D-Drucker"@de	
-<https://w3id.org/pmd/co/PMD_0200003>	<http://www.w3.org/2000/01/rdf-schema#label>	"Spritzpressen"@de	
-<https://w3id.org/pmd/co/PMD_0200003>	<http://www.w3.org/2000/01/rdf-schema#label>	"injection-compression molding"@en	
 <http://purl.obolibrary.org/obo/BFO_0000017>	<http://www.w3.org/2000/01/rdf-schema#label>	"realizable entity"@en	
 <https://w3id.org/pmd/co/PMD_0000142>	<http://www.w3.org/2000/01/rdf-schema#label>	"crystal grain size"@en	
 <https://w3id.org/pmd/co/PMD_0060018>	<http://www.w3.org/2000/01/rdf-schema#label>	"percentage reduction of area"@en	
 <https://w3id.org/pmd/co/PMD_0020161>	<http://www.w3.org/2000/01/rdf-schema#label>	"activity (thermodynamic)"@en	
 <https://w3id.org/pmd/co/PMD_0020161>	<http://www.w3.org/2000/01/rdf-schema#label>	"thermodynamische Aktivität"@de	
+<https://w3id.org/pmd/co/PMD_0200003>	<http://www.w3.org/2000/01/rdf-schema#label>	"Spritzpressen"@de	
+<https://w3id.org/pmd/co/PMD_0200003>	<http://www.w3.org/2000/01/rdf-schema#label>	"injection-compression molding"@en	
+<https://w3id.org/pmd/co/PMD_0060024>	<http://www.w3.org/2000/01/rdf-schema#label>	"fracture surface"@en	
 <https://w3id.org/pmd/co/PMD_0080189>	<http://www.w3.org/2000/01/rdf-schema#label>	"Strahlungsübertragungsfähigkeit"@de	
 <https://w3id.org/pmd/co/PMD_0080189>	<http://www.w3.org/2000/01/rdf-schema#label>	"radiation transmission capability"@en	
-<https://w3id.org/pmd/co/PMD_0060024>	<http://www.w3.org/2000/01/rdf-schema#label>	"fracture surface"@en	
 <https://w3id.org/pmd/co/PMD_0000650>	<http://www.w3.org/2000/01/rdf-schema#label>	"forming under compressive conditions"@en	
 <https://w3id.org/pmd/co/PMD_0000650>	<http://www.w3.org/2000/01/rdf-schema#label>	"Druckumformen"@de	
 <https://w3id.org/pmd/co/PMD_0080082>	<http://www.w3.org/2000/01/rdf-schema#label>	"Reibungskoeffizient"@de	
@@ -306,9 +306,9 @@
 <https://w3id.org/pmd/co/PMD_0000608>	<http://www.w3.org/2000/01/rdf-schema#label>	"Differentialthermometer"@de	
 <https://w3id.org/pmd/co/PMD_0020106>	<http://www.w3.org/2000/01/rdf-schema#label>	"polycrystal"@en	
 <https://w3id.org/pmd/co/PMD_0020337>	<http://www.w3.org/2000/01/rdf-schema#label>	"compressive force"@en	
-<http://purl.obolibrary.org/obo/COB_0000083>	<http://www.w3.org/2000/01/rdf-schema#label>	"failed planned process"@en	
 <https://w3id.org/pmd/co/PMD_0080031>	<http://www.w3.org/2000/01/rdf-schema#label>	"creep strain"@en	
 <https://w3id.org/pmd/co/PMD_0080031>	<http://www.w3.org/2000/01/rdf-schema#label>	"Kriechdehnung"@de	
+<http://purl.obolibrary.org/obo/COB_0000083>	<http://www.w3.org/2000/01/rdf-schema#label>	"failed planned process"@en	
 <https://w3id.org/pmd/co/PMD_0020228>	<http://www.w3.org/2000/01/rdf-schema#label>	"solvent role"@en	
 <https://w3id.org/pmd/co/PMD_0020228>	<http://www.w3.org/2000/01/rdf-schema#label>	"Lösungsmittelrolle"@de	
 <https://w3id.org/pmd/co/PMD_0023020>	<http://www.w3.org/2000/01/rdf-schema#label>	"orthotropic property"@en	
@@ -360,9 +360,9 @@
 <http://purl.obolibrary.org/obo/CHEBI_33331>	<http://www.w3.org/2000/01/rdf-schema#label>	"yttrium atom"	
 <https://w3id.org/pmd/co/PMD_0050057>	<http://www.w3.org/2000/01/rdf-schema#label>	"zirconia ceramic"@en	
 <http://purl.obolibrary.org/obo/CHEBI_30512>	<http://www.w3.org/2000/01/rdf-schema#label>	"silver atom"	
+<https://w3id.org/pmd/co/PMD_0080044>	<http://www.w3.org/2000/01/rdf-schema#label>	"aging temperature"@en	
 <https://w3id.org/pmd/co/PMD_0000000>	<http://www.w3.org/2000/01/rdf-schema#label>	"Material"@de	
 <https://w3id.org/pmd/co/PMD_0000000>	<http://www.w3.org/2000/01/rdf-schema#label>	"material"@en	
-<https://w3id.org/pmd/co/PMD_0080044>	<http://www.w3.org/2000/01/rdf-schema#label>	"aging temperature"@en	
 <https://w3id.org/pmd/co/PMD_0001044>	<http://www.w3.org/2000/01/rdf-schema#label>	"DEPRECATED date value specification"@en	
 <https://w3id.org/pmd/co/PMD_0050066>	<http://www.w3.org/2000/01/rdf-schema#label>	"boron carbide ceramic"@en	
 <https://w3id.org/pmd/co/PMD_0090001>	<http://www.w3.org/2000/01/rdf-schema#label>	"semiconductivity"@en	
@@ -374,12 +374,12 @@
 <https://w3id.org/pmd/co/PMD_0020232>	<http://www.w3.org/2000/01/rdf-schema#label>	"substitutional solid solution"@en	
 <https://w3id.org/pmd/co/PMD_0200008>	<http://www.w3.org/2000/01/rdf-schema#label>	"modelling"@en	
 <https://w3id.org/pmd/co/PMD_0200008>	<http://www.w3.org/2000/01/rdf-schema#label>	"Modellieren"@de	
+<https://w3id.org/pmd/co/PMD_0000655>	<http://www.w3.org/2000/01/rdf-schema#label>	"furnace"@en	
+<https://w3id.org/pmd/co/PMD_0000655>	<http://www.w3.org/2000/01/rdf-schema#label>	"Ofen"@de	
 <https://w3id.org/pmd/co/PMD_0000513>	<http://www.w3.org/2000/01/rdf-schema#label>	"aging process"@en	
 <https://w3id.org/pmd/co/PMD_0000513>	<http://www.w3.org/2000/01/rdf-schema#label>	"Alterungsprozess"@de	
 <https://w3id.org/pmd/co/PMD_0000913>	<http://www.w3.org/2000/01/rdf-schema#label>	"reinforcement learning"@en	
 <https://w3id.org/pmd/co/PMD_0000913>	<http://www.w3.org/2000/01/rdf-schema#label>	"Reinforcement Learning"@de	
-<https://w3id.org/pmd/co/PMD_0000655>	<http://www.w3.org/2000/01/rdf-schema#label>	"furnace"@en	
-<https://w3id.org/pmd/co/PMD_0000655>	<http://www.w3.org/2000/01/rdf-schema#label>	"Ofen"@de	
 <https://w3id.org/pmd/co/PMD_0050140>	<http://www.w3.org/2000/01/rdf-schema#label>	"nonlinear optical glass"@en	
 <https://w3id.org/pmd/co/PMD_0060016>	<http://www.w3.org/2000/01/rdf-schema#label>	"original gauge length"@en	
 <https://w3id.org/pmd/co/PMD_0080187>	<http://www.w3.org/2000/01/rdf-schema#label>	"Strahlungsabsorptionsfähigkeit"@de	
@@ -397,9 +397,9 @@
 <http://purl.obolibrary.org/obo/UO_1000180>	<http://www.w3.org/2000/01/rdf-schema#label>	"mass per unit volume based unit"	
 <https://w3id.org/pmd/co/PMD_0000628>	<http://www.w3.org/2000/01/rdf-schema#label>	"emission of corpuscular radiation"@en	
 <https://w3id.org/pmd/co/PMD_0000628>	<http://www.w3.org/2000/01/rdf-schema#label>	"Emission von Korpuskularstrahlung"@de	
-<https://w3id.org/pmd/co/PMD_0020130>	<http://www.w3.org/2000/01/rdf-schema#label>	"thermodynamic driving force"@en	
 <https://w3id.org/pmd/co/PMD_0025017>	<http://www.w3.org/2000/01/rdf-schema#label>	"outer diameter"@en	
 <https://w3id.org/pmd/co/PMD_0025017>	<http://www.w3.org/2000/01/rdf-schema#label>	"Außendurchmesser"@de	
+<https://w3id.org/pmd/co/PMD_0020130>	<http://www.w3.org/2000/01/rdf-schema#label>	"thermodynamic driving force"@en	
 <https://w3id.org/pmd/co/PMD_0020099>	<http://www.w3.org/2000/01/rdf-schema#label>	"Bravais-Gitter (3D)"@de	
 <https://w3id.org/pmd/co/PMD_0020099>	<http://www.w3.org/2000/01/rdf-schema#label>	"OBSOLETE bravais lattice (3D)"@en	
 <https://w3id.org/pmd/co/PMD_0080051>	<http://www.w3.org/2000/01/rdf-schema#label>	"surface energy"@en	
@@ -428,11 +428,11 @@
 <http://purl.obolibrary.org/obo/CHEBI_25195>	<http://www.w3.org/2000/01/rdf-schema#label>	"mercury atom"	
 <https://w3id.org/pmd/co/PMD_0050013>	<http://www.w3.org/2000/01/rdf-schema#label>	"polyvinyl chloride"@en	
 <https://w3id.org/pmd/co/PMD_0023039>	<http://www.w3.org/2000/01/rdf-schema#label>	"quantile property"@en	
-<https://w3id.org/pmd/co/PMD_0090014>	<http://www.w3.org/2000/01/rdf-schema#label>	"biopolymer"@en	
 <https://w3id.org/pmd/co/PMD_0000900>	<http://www.w3.org/2000/01/rdf-schema#label>	"primary shaping by additive manufacturing"@en	
 <https://w3id.org/pmd/co/PMD_0000900>	<http://www.w3.org/2000/01/rdf-schema#label>	"Urformen Durch Additive Fertigung"@de	
-<https://w3id.org/pmd/co/PMD_0090012>	<http://www.w3.org/2000/01/rdf-schema#label>	"biological material"@en	
 <https://w3id.org/pmd/co/PMD_0025024>	<http://www.w3.org/2000/01/rdf-schema#label>	"growth rate"@en	
+<https://w3id.org/pmd/co/PMD_0090012>	<http://www.w3.org/2000/01/rdf-schema#label>	"biological material"@en	
+<https://w3id.org/pmd/co/PMD_0090014>	<http://www.w3.org/2000/01/rdf-schema#label>	"biopolymer"@en	
 <https://w3id.org/pmd/co/PMD_0000519>	<http://www.w3.org/2000/01/rdf-schema#label>	"flow of electric charge"@en	
 <https://w3id.org/pmd/co/PMD_0000519>	<http://www.w3.org/2000/01/rdf-schema#label>	"Fluss elektrischer Ladung"@de	
 <http://purl.obolibrary.org/obo/CHEBI_30415>	<http://www.w3.org/2000/01/rdf-schema#label>	"astatine atom"	
@@ -459,10 +459,10 @@
 <https://w3id.org/pmd/co/PMD_0050124>	<http://www.w3.org/2000/01/rdf-schema#label>	"ion-exchanged glass"@en	
 <https://w3id.org/pmd/co/PMD_0060008>	<http://www.w3.org/2000/01/rdf-schema#label>	"recipe"@en	
 <http://purl.obolibrary.org/obo/CHEBI_28694>	<http://www.w3.org/2000/01/rdf-schema#label>	"copper atom"	
+<https://w3id.org/pmd/co/PMD_0050090>	<http://www.w3.org/2000/01/rdf-schema#label>	"bismuth strontium calcium copper oxide ceramic"@en	
 <https://w3id.org/pmd/co/PMD_0050084>	<http://www.w3.org/2000/01/rdf-schema#label>	"lead zirconate titanate ceramic"@en	
 <https://w3id.org/pmd/co/PMD_0000649>	<http://www.w3.org/2000/01/rdf-schema#label>	"forming under compressive and tensile conditions"@en	
 <https://w3id.org/pmd/co/PMD_0000649>	<http://www.w3.org/2000/01/rdf-schema#label>	"Zugdruckumformen"@de	
-<https://w3id.org/pmd/co/PMD_0050090>	<http://www.w3.org/2000/01/rdf-schema#label>	"bismuth strontium calcium copper oxide ceramic"@en	
 <https://w3id.org/pmd/co/PMD_0025040>	<http://www.w3.org/2000/01/rdf-schema#label>	"length number density"@en	
 <https://w3id.org/pmd/co/PMD_0080072>	<http://www.w3.org/2000/01/rdf-schema#label>	"relative isotopic mass"@en	
 <https://w3id.org/pmd/co/PMD_0080072>	<http://www.w3.org/2000/01/rdf-schema#label>	"relative Isotopenmasse"@de	
@@ -561,8 +561,8 @@
 <https://w3id.org/pmd/co/PMD_0000558>	<http://www.w3.org/2000/01/rdf-schema#label>	"circular saw"@en	
 <https://w3id.org/pmd/co/PMD_0000558>	<http://www.w3.org/2000/01/rdf-schema#label>	"Kreissäge"@de	
 <http://purl.obolibrary.org/obo/BFO_0000040>	<http://www.w3.org/2000/01/rdf-schema#label>	"material entity"@en	
-<http://purl.obolibrary.org/obo/CHEBI_30682>	<http://www.w3.org/2000/01/rdf-schema#label>	"ruthenium atom"	
 <https://w3id.org/pmd/co/PMD_0020180>	<http://www.w3.org/2000/01/rdf-schema#label>	"tube"@en	
+<http://purl.obolibrary.org/obo/CHEBI_30682>	<http://www.w3.org/2000/01/rdf-schema#label>	"ruthenium atom"	
 <https://w3id.org/pmd/co/PMD_0080035>	<http://www.w3.org/2000/01/rdf-schema#label>	"plastische Deformation"@de	
 <https://w3id.org/pmd/co/PMD_0080035>	<http://www.w3.org/2000/01/rdf-schema#label>	"plastic strain"@en	
 <https://w3id.org/pmd/co/PMD_0023024>	<http://www.w3.org/2000/01/rdf-schema#label>	"viscous fluid property"@en	
@@ -626,10 +626,10 @@
 <https://w3id.org/pmd/co/PMD_0000614>	<http://www.w3.org/2000/01/rdf-schema#label>	"Zerteilen"@de	
 <https://w3id.org/pmd/co/PMD_0080048>	<http://www.w3.org/2000/01/rdf-schema#label>	"ductile-brittle transition temperature"@en	
 <https://w3id.org/pmd/co/PMD_0080048>	<http://www.w3.org/2000/01/rdf-schema#label>	"Duktil-Spröd-Übergangstemperatur"@de	
-<https://w3id.org/pmd/co/PMD_0050020>	<http://www.w3.org/2000/01/rdf-schema#label>	"amorphous polyethylene terephthalate"@en	
 <https://w3id.org/pmd/co/PMD_0023037>	<http://www.w3.org/2000/01/rdf-schema#label>	"minimum value property"@en	
 <https://w3id.org/pmd/co/PMD_0025029>	<http://www.w3.org/2000/01/rdf-schema#label>	"reducing agent role"@en	
 <https://w3id.org/pmd/co/PMD_0020369>	<http://www.w3.org/2000/01/rdf-schema#label>	"per mol property"@en	
+<https://w3id.org/pmd/co/PMD_0050020>	<http://www.w3.org/2000/01/rdf-schema#label>	"amorphous polyethylene terephthalate"@en	
 <https://w3id.org/pmd/co/PMD_0000013>	<http://www.w3.org/2000/01/rdf-schema#label>	"parameter specification"@en	
 <https://w3id.org/pmd/co/PMD_0050110>	<http://www.w3.org/2000/01/rdf-schema#label>	"potash lead glass"@en	
 <https://w3id.org/pmd/co/PMD_0000858>	<http://www.w3.org/2000/01/rdf-schema#label>	"microtome"@en	
@@ -717,11 +717,11 @@
 <https://w3id.org/pmd/co/PMD_0010102>	<http://www.w3.org/2000/01/rdf-schema#label>	"organic semiconductor"@en	
 <https://w3id.org/pmd/co/PMD_0080076>	<http://www.w3.org/2000/01/rdf-schema#label>	"diffusion coefficient"@en	
 <https://w3id.org/pmd/co/PMD_0020046>	<http://www.w3.org/2000/01/rdf-schema#label>	"portion of potassium"@en	
-<https://w3id.org/pmd/co/PMD_0080198>	<http://www.w3.org/2000/01/rdf-schema#label>	"linearer thermischer Ausdehnungkoeffizient"@de	
-<https://w3id.org/pmd/co/PMD_0080198>	<http://www.w3.org/2000/01/rdf-schema#label>	"linear thermal expansion coefficient"@en	
 <https://w3id.org/pmd/co/PMD_0020164>	<http://www.w3.org/2000/01/rdf-schema#label>	"state of matter boundary"@en	
 <https://w3id.org/pmd/co/PMD_0020164>	<http://www.w3.org/2000/01/rdf-schema#label>	"Zustandsgrenze der Materie"@de	
 <https://w3id.org/pmd/co/PMD_0000891>	<http://www.w3.org/2000/01/rdf-schema#label>	"disconnected material entity aggregate"@en	
+<https://w3id.org/pmd/co/PMD_0080198>	<http://www.w3.org/2000/01/rdf-schema#label>	"linearer thermischer Ausdehnungkoeffizient"@de	
+<https://w3id.org/pmd/co/PMD_0080198>	<http://www.w3.org/2000/01/rdf-schema#label>	"linear thermal expansion coefficient"@en	
 <https://w3id.org/pmd/co/PMD_0080085>	<http://www.w3.org/2000/01/rdf-schema#label>	"weight"@en	
 <https://w3id.org/pmd/co/PMD_0080085>	<http://www.w3.org/2000/01/rdf-schema#label>	"Gewichtskraft"@de	
 <https://w3id.org/pmd/co/PMD_0020313>	<http://www.w3.org/2000/01/rdf-schema#label>	"thermodynamic property"@en	
@@ -749,11 +749,11 @@
 <https://w3id.org/pmd/co/PMD_0080169>	<http://www.w3.org/2000/01/rdf-schema#label>	"adhesion strength"@en	
 <https://w3id.org/pmd/co/PMD_0080056>	<http://www.w3.org/2000/01/rdf-schema#label>	"Reynolds number"@en	
 <https://w3id.org/pmd/co/PMD_0080056>	<http://www.w3.org/2000/01/rdf-schema#label>	"Reynolds-Zahl"@de	
+<http://purl.obolibrary.org/obo/BFO_0000006>	<http://www.w3.org/2000/01/rdf-schema#label>	"spatial region"@en	
 <https://w3id.org/pmd/co/PMD_0020091>	<http://www.w3.org/2000/01/rdf-schema#label>	"portion of oxygen"@en	
 <https://w3id.org/pmd/co/PMD_0020135>	<http://www.w3.org/2000/01/rdf-schema#label>	"DEPRECATED stimulation target role"@en	
 <https://w3id.org/pmd/co/PMD_0020135>	<http://www.w3.org/2000/01/rdf-schema#label>	"DEPRECATED Stimulationszielrolle"@de	
 <https://w3id.org/pmd/co/PMD_0020137>	<http://www.w3.org/2000/01/rdf-schema#label>	"stable phase"@en	
-<http://purl.obolibrary.org/obo/BFO_0000006>	<http://www.w3.org/2000/01/rdf-schema#label>	"spatial region"@en	
 <https://w3id.org/pmd/co/PMD_0000580>	<http://www.w3.org/2000/01/rdf-schema#label>	"compression testing machine"@en	
 <https://w3id.org/pmd/co/PMD_0000580>	<http://www.w3.org/2000/01/rdf-schema#label>	"Druckprüfmaschine"@de	
 <https://w3id.org/pmd/co/PMD_0000980>	<http://www.w3.org/2000/01/rdf-schema#label>	"thermal conductivity measuring function"@en	
@@ -768,8 +768,6 @@
 <https://w3id.org/pmd/co/PMD_0001006>	<http://www.w3.org/2000/01/rdf-schema#label>	"Wasseraufbereitungssystem"@de	
 <https://w3id.org/pmd/co/PMD_0080171>	<http://www.w3.org/2000/01/rdf-schema#label>	"yield stress"@en	
 <https://w3id.org/pmd/co/PMD_0080171>	<http://www.w3.org/2000/01/rdf-schema#label>	"Fließgrenze"@de	
-<https://w3id.org/pmd/co/PMD_0080092>	<http://www.w3.org/2000/01/rdf-schema#label>	"elektrische Flussdichte"@de	
-<https://w3id.org/pmd/co/PMD_0080092>	<http://www.w3.org/2000/01/rdf-schema#label>	"electric flux density"@en	
 <http://purl.obolibrary.org/obo/IAO_0000027>	<http://www.w3.org/2000/01/rdf-schema#label>	"data item"@en	
 <http://purl.obolibrary.org/obo/IAO_0000027>	<http://www.w3.org/2000/01/rdf-schema#label>	"data entity"@en	
 <https://w3id.org/pmd/co/PMD_0010015>	<http://www.w3.org/2000/01/rdf-schema#label>	"gold metal"@en	
@@ -781,6 +779,8 @@
 <https://w3id.org/pmd/co/PMD_0020171>	<http://www.w3.org/2000/01/rdf-schema#label>	"phase boundary (spatial)"@en	
 <http://purl.obolibrary.org/obo/CHEBI_30687>	<http://www.w3.org/2000/01/rdf-schema#label>	"osmium atom"	
 <http://purl.obolibrary.org/obo/CHEBI_74236>	<http://www.w3.org/2000/01/rdf-schema#label>	"polymerisation monomer"	
+<https://w3id.org/pmd/co/PMD_0080092>	<http://www.w3.org/2000/01/rdf-schema#label>	"elektrische Flussdichte"@de	
+<https://w3id.org/pmd/co/PMD_0080092>	<http://www.w3.org/2000/01/rdf-schema#label>	"electric flux density"@en	
 <http://purl.obolibrary.org/obo/CHEBI_27998>	<http://www.w3.org/2000/01/rdf-schema#label>	"tungsten atom"	
 <https://w3id.org/pmd/co/PMD_0020062>	<http://www.w3.org/2000/01/rdf-schema#label>	"portion of bismuth"@en	
 <https://w3id.org/pmd/co/PMD_0020339>	<http://www.w3.org/2000/01/rdf-schema#label>	"fission"@en	
@@ -872,9 +872,9 @@
 <http://purl.obolibrary.org/obo/CHEBI_59999>	<http://www.w3.org/2000/01/rdf-schema#label>	"chemical substance"	
 <https://w3id.org/pmd/co/PMD_0050032>	<http://www.w3.org/2000/01/rdf-schema#label>	"synthetic rubber"@en	
 <https://w3id.org/pmd/co/PMD_0050122>	<http://www.w3.org/2000/01/rdf-schema#label>	"specialty glass"@en	
-<https://w3id.org/pmd/co/PMD_0020366>	<http://www.w3.org/2000/01/rdf-schema#label>	"per mass property"@en	
 <https://w3id.org/pmd/co/PMD_0000988>	<http://www.w3.org/2000/01/rdf-schema#label>	"thermomechanical treatment"@en	
 <https://w3id.org/pmd/co/PMD_0000988>	<http://www.w3.org/2000/01/rdf-schema#label>	"Thermomechanisches Behandeln"@de	
+<https://w3id.org/pmd/co/PMD_0020366>	<http://www.w3.org/2000/01/rdf-schema#label>	"per mass property"@en	
 <https://w3id.org/pmd/co/PMD_0020141>	<http://www.w3.org/2000/01/rdf-schema#label>	"fatigue (reaction to repetitive loading)"@en	
 <https://w3id.org/pmd/co/PMD_0000929>	<http://www.w3.org/2000/01/rdf-schema#label>	"shear testing process"@en	
 <https://w3id.org/pmd/co/PMD_0000929>	<http://www.w3.org/2000/01/rdf-schema#label>	"Schubprüfverfahren"@de	
@@ -985,9 +985,9 @@
 <https://w3id.org/pmd/co/PMD_0010013>	<http://www.w3.org/2000/01/rdf-schema#label>	"hardenable"	
 <https://w3id.org/pmd/co/PMD_0000556>	<http://www.w3.org/2000/01/rdf-schema#label>	"chromatography process"@en	
 <https://w3id.org/pmd/co/PMD_0000556>	<http://www.w3.org/2000/01/rdf-schema#label>	"Chromatographieverfahren"@de	
+<https://w3id.org/pmd/co/PMD_0023027>	<http://www.w3.org/2000/01/rdf-schema#label>	"driving force"@en	
 <http://purl.obolibrary.org/obo/CHEBI_31344>	<http://www.w3.org/2000/01/rdf-schema#label>	"calcium oxide"	
 <https://w3id.org/pmd/co/PMD_0020060>	<http://www.w3.org/2000/01/rdf-schema#label>	"portion of lead"@en	
-<https://w3id.org/pmd/co/PMD_0023027>	<http://www.w3.org/2000/01/rdf-schema#label>	"driving force"@en	
 <https://w3id.org/pmd/co/PMD_0020291>	<http://www.w3.org/2000/01/rdf-schema#label>	"mesomorphic"@en	
 <https://w3id.org/pmd/co/PMD_0001047>	<http://www.w3.org/2000/01/rdf-schema#label>	"diagonal"@en	
 <https://w3id.org/pmd/co/PMD_0000966>	<http://www.w3.org/2000/01/rdf-schema#label>	"surface profilometer"@en	
@@ -1001,33 +1001,33 @@
 <https://w3id.org/pmd/co/PMD_0025021>	<http://www.w3.org/2000/01/rdf-schema#label>	"Stanzmachine"@de	
 <http://purl.obolibrary.org/obo/OBI_0000260>	<http://www.w3.org/2000/01/rdf-schema#label>	"plan"@en	
 <https://w3id.org/pmd/co/PMD_0020149>	<http://www.w3.org/2000/01/rdf-schema#label>	"metastable phase"@en	
+<https://w3id.org/pmd/co/PMD_0000992>	<http://www.w3.org/2000/01/rdf-schema#label>	"time series"@en	
 <https://w3id.org/pmd/co/PMD_0000592>	<http://www.w3.org/2000/01/rdf-schema#label>	"Trennen Funktion"@de	
 <https://w3id.org/pmd/co/PMD_0000592>	<http://www.w3.org/2000/01/rdf-schema#label>	"cut function"@en	
-<https://w3id.org/pmd/co/PMD_0000992>	<http://www.w3.org/2000/01/rdf-schema#label>	"time series"@en	
-<https://w3id.org/pmd/co/PMD_0200004>	<http://www.w3.org/2000/01/rdf-schema#label>	"strangpressen (extrudieren)"@de	
-<https://w3id.org/pmd/co/PMD_0200004>	<http://www.w3.org/2000/01/rdf-schema#label>	"extrusion"@en	
 <https://w3id.org/pmd/co/PMD_0060019>	<http://www.w3.org/2000/01/rdf-schema#label>	"cross section area"@en	
 <http://qudt.org/schema/qudt/QuantityValue>	<http://www.w3.org/2000/01/rdf-schema#label>	"Quantity value"	
+<https://w3id.org/pmd/co/PMD_0200004>	<http://www.w3.org/2000/01/rdf-schema#label>	"strangpressen (extrudieren)"@de	
+<https://w3id.org/pmd/co/PMD_0200004>	<http://www.w3.org/2000/01/rdf-schema#label>	"extrusion"@en	
 <https://w3id.org/pmd/co/PMD_0090017>	<http://www.w3.org/2000/01/rdf-schema#label>	"engineered biopolymer"@en	
-<https://w3id.org/pmd/co/PMD_0080129>	<http://www.w3.org/2000/01/rdf-schema#label>	"electrical conductance"@en	
-<https://w3id.org/pmd/co/PMD_0080129>	<http://www.w3.org/2000/01/rdf-schema#label>	"elektrischer Leitwert"@de	
 <https://w3id.org/pmd/co/PMD_0000651>	<http://www.w3.org/2000/01/rdf-schema#label>	"forming under shearing conditions"@en	
 <https://w3id.org/pmd/co/PMD_0000651>	<http://www.w3.org/2000/01/rdf-schema#label>	"Schubumformen"@de	
 <http://purl.obolibrary.org/obo/IAO_0000005>	<http://www.w3.org/2000/01/rdf-schema#label>	"objective specification"@en	
-<https://w3id.org/pmd/co/PMD_0080120>	<http://www.w3.org/2000/01/rdf-schema#label>	"magnetische Suszeptibilität"@de	
-<https://w3id.org/pmd/co/PMD_0080120>	<http://www.w3.org/2000/01/rdf-schema#label>	"magnetic susceptibility"@en	
+<https://w3id.org/pmd/co/PMD_0080129>	<http://www.w3.org/2000/01/rdf-schema#label>	"electrical conductance"@en	
+<https://w3id.org/pmd/co/PMD_0080129>	<http://www.w3.org/2000/01/rdf-schema#label>	"elektrischer Leitwert"@de	
 <https://w3id.org/pmd/co/PMD_0000800>	<http://www.w3.org/2000/01/rdf-schema#label>	"ion spectroscopy"@en	
 <https://w3id.org/pmd/co/PMD_0000800>	<http://www.w3.org/2000/01/rdf-schema#label>	"Ionenspektroskopie"@de	
 <https://w3id.org/pmd/co/PMD_0020262>	<http://www.w3.org/2000/01/rdf-schema#label>	"volumetric heat capacity"@en	
-<https://w3id.org/pmd/co/PMD_0080089>	<http://www.w3.org/2000/01/rdf-schema#label>	"radiant energy density"@en	
-<https://w3id.org/pmd/co/PMD_0080089>	<http://www.w3.org/2000/01/rdf-schema#label>	"Strahlungsenergiedichte"@de	
 <https://w3id.org/pmd/co/PMD_0060012>	<http://www.w3.org/2000/01/rdf-schema#label>	"percentage total extension at fracture"@en	
 <https://w3id.org/pmd/co/PMD_0020380>	<http://www.w3.org/2000/01/rdf-schema#label>	"multiaxial strain"@en	
-<https://w3id.org/pmd/co/PMD_0023007>	<http://www.w3.org/2000/01/rdf-schema#label>	"an object aggregates property"@en	
-<https://w3id.org/pmd/co/PMD_0020317>	<http://www.w3.org/2000/01/rdf-schema#label>	"an objects property"@en	
+<https://w3id.org/pmd/co/PMD_0080120>	<http://www.w3.org/2000/01/rdf-schema#label>	"magnetische Suszeptibilität"@de	
+<https://w3id.org/pmd/co/PMD_0080120>	<http://www.w3.org/2000/01/rdf-schema#label>	"magnetic susceptibility"@en	
+<https://w3id.org/pmd/co/PMD_0080089>	<http://www.w3.org/2000/01/rdf-schema#label>	"radiant energy density"@en	
+<https://w3id.org/pmd/co/PMD_0080089>	<http://www.w3.org/2000/01/rdf-schema#label>	"Strahlungsenergiedichte"@de	
 <https://w3id.org/pmd/co/PMD_0020168>	<http://www.w3.org/2000/01/rdf-schema#label>	"magnetische Grenze"@de	
 <https://w3id.org/pmd/co/PMD_0020168>	<http://www.w3.org/2000/01/rdf-schema#label>	"magnetic boundary"@en	
+<https://w3id.org/pmd/co/PMD_0023007>	<http://www.w3.org/2000/01/rdf-schema#label>	"an object aggregates property"@en	
 <https://w3id.org/pmd/co/PMD_0020271>	<http://www.w3.org/2000/01/rdf-schema#label>	"volume per mass"@en	
+<https://w3id.org/pmd/co/PMD_0020317>	<http://www.w3.org/2000/01/rdf-schema#label>	"an objects property"@en	
 <https://w3id.org/pmd/co/PMD_0010027>	<http://www.w3.org/2000/01/rdf-schema#label>	"inorganic composition"@en	
 <https://w3id.org/pmd/co/PMD_0010027>	<http://www.w3.org/2000/01/rdf-schema#label>	"anorganische Zusammensetzung"@de	
 <http://purl.obolibrary.org/obo/CHEBI_32999>	<http://www.w3.org/2000/01/rdf-schema#label>	"europium atom"	
@@ -1042,11 +1042,11 @@
 <https://w3id.org/pmd/co/PMD_0090051>	<http://www.w3.org/2000/01/rdf-schema#label>	"unsaturated polyester resins"@en	
 <https://w3id.org/pmd/co/PMD_0050002>	<http://www.w3.org/2000/01/rdf-schema#label>	"metallische Bindung"@de	
 <https://w3id.org/pmd/co/PMD_0050002>	<http://www.w3.org/2000/01/rdf-schema#label>	"metallic bond"@en	
+<https://w3id.org/pmd/co/PMD_0020216>	<http://www.w3.org/2000/01/rdf-schema#label>	"DEPRECATED order scale value"@en	
 <https://w3id.org/pmd/co/PMD_0000794>	<http://www.w3.org/2000/01/rdf-schema#label>	"injection molding machine"@en	
 <https://w3id.org/pmd/co/PMD_0000794>	<http://www.w3.org/2000/01/rdf-schema#label>	"Spritzgießmaschine"@de	
 <https://w3id.org/pmd/co/PMD_0001039>	<http://www.w3.org/2000/01/rdf-schema#label>	"calibration process"@en	
 <https://w3id.org/pmd/co/PMD_0000114>	<http://www.w3.org/2000/01/rdf-schema#label>	"clay"@en	
-<https://w3id.org/pmd/co/PMD_0020216>	<http://www.w3.org/2000/01/rdf-schema#label>	"DEPRECATED order scale value"@en	
 <http://purl.obolibrary.org/obo/CHEBI_24433>	<http://www.w3.org/2000/01/rdf-schema#label>	"group"	
 <https://w3id.org/pmd/co/PMD_0000849>	<http://www.w3.org/2000/01/rdf-schema#label>	"mechanical property analyzing process"@en	
 <https://w3id.org/pmd/co/PMD_0000849>	<http://www.w3.org/2000/01/rdf-schema#label>	"Mechanische Eigenschaften Analyseverfahren"@de	
@@ -1085,10 +1085,10 @@
 <https://w3id.org/pmd/co/PMD_0000520>	<http://www.w3.org/2000/01/rdf-schema#label>	"Wärmefluss"@de	
 <https://w3id.org/pmd/co/PMD_0001011>	<http://www.w3.org/2000/01/rdf-schema#label>	"welding device"@en	
 <https://w3id.org/pmd/co/PMD_0001011>	<http://www.w3.org/2000/01/rdf-schema#label>	"Schweißgerät"@de	
+<https://w3id.org/pmd/co/PMD_0050008>	<http://www.w3.org/2000/01/rdf-schema#label>	"linear low-density polyethylene"@en	
 <https://w3id.org/pmd/co/PMD_0000821>	<http://www.w3.org/2000/01/rdf-schema#label>	"Maschinelles Lernen"@de	
 <https://w3id.org/pmd/co/PMD_0000821>	<http://www.w3.org/2000/01/rdf-schema#label>	"machine learning"@en	
 <http://purl.obolibrary.org/obo/OBI_0000571>	<http://www.w3.org/2000/01/rdf-schema#label>	"manufacturer role"	
-<https://w3id.org/pmd/co/PMD_0050008>	<http://www.w3.org/2000/01/rdf-schema#label>	"linear low-density polyethylene"@en	
 <https://w3id.org/pmd/co/PMD_0020196>	<http://www.w3.org/2000/01/rdf-schema#label>	"recrystallization"@en	
 <http://purl.obolibrary.org/obo/CHEBI_28073>	<http://www.w3.org/2000/01/rdf-schema#label>	"chromium atom"	
 <http://purl.obolibrary.org/obo/UO_0000000>	<http://www.w3.org/2000/01/rdf-schema#label>	"unit"	
@@ -1171,8 +1171,8 @@
 <http://purl.obolibrary.org/obo/CHEBI_33381>	<http://www.w3.org/2000/01/rdf-schema#label>	"ytterbium atom"	
 <https://w3id.org/pmd/co/PMD_0080074>	<http://www.w3.org/2000/01/rdf-schema#label>	"optische Absorption"@de	
 <https://w3id.org/pmd/co/PMD_0080074>	<http://www.w3.org/2000/01/rdf-schema#label>	"optical absorptance"@en	
-<https://w3id.org/pmd/co/PMD_0050141>	<http://www.w3.org/2000/01/rdf-schema#label>	"chalcogenide glass"@en	
 <https://w3id.org/pmd/co/PMD_0020044>	<http://www.w3.org/2000/01/rdf-schema#label>	"portion of tantalum"@en	
+<https://w3id.org/pmd/co/PMD_0050141>	<http://www.w3.org/2000/01/rdf-schema#label>	"chalcogenide glass"@en	
 <https://w3id.org/pmd/co/PMD_0090019>	<http://www.w3.org/2000/01/rdf-schema#label>	"bio-based chemical"@en	
 <https://w3id.org/pmd/co/PMD_0020311>	<http://www.w3.org/2000/01/rdf-schema#label>	"classical mechanics property"@en	
 <https://w3id.org/pmd/co/PMD_0080196>	<http://www.w3.org/2000/01/rdf-schema#label>	"thermischer Ausdehnungkoeffizient"@de	
@@ -1357,10 +1357,10 @@
 <https://w3id.org/pmd/co/PMD_0090007>	<http://www.w3.org/2000/01/rdf-schema#label>	"copper matrix composite"@en	
 <https://w3id.org/pmd/co/PMD_0080045>	<http://www.w3.org/2000/01/rdf-schema#label>	"Umgebungstemperatur"@de	
 <https://w3id.org/pmd/co/PMD_0080045>	<http://www.w3.org/2000/01/rdf-schema#label>	"environmental temperature"@en	
-<https://w3id.org/pmd/co/PMD_0000868>	<http://www.w3.org/2000/01/rdf-schema#label>	"natural organic material"@en	
 <https://w3id.org/pmd/co/PMD_0000637>	<http://www.w3.org/2000/01/rdf-schema#label>	"fatigue testing machine"@en	
 <https://w3id.org/pmd/co/PMD_0000637>	<http://www.w3.org/2000/01/rdf-schema#label>	"Materialermüdungsprüfmaschine"@de	
 <https://w3id.org/pmd/co/PMD_0000001>	<http://www.w3.org/2000/01/rdf-schema#label>	"portion of matter"@en	
+<https://w3id.org/pmd/co/PMD_0000868>	<http://www.w3.org/2000/01/rdf-schema#label>	"natural organic material"@en	
 <https://w3id.org/pmd/co/PMD_0000772>	<http://www.w3.org/2000/01/rdf-schema#label>	"hardening by forming"@en	
 <https://w3id.org/pmd/co/PMD_0000772>	<http://www.w3.org/2000/01/rdf-schema#label>	"Verfestigen Durch Umformen"@de	
 <https://w3id.org/pmd/co/PMD_0020307>	<http://www.w3.org/2000/01/rdf-schema#label>	"bulk property"@en	
@@ -1419,9 +1419,9 @@
 <https://w3id.org/pmd/co/PMD_0080127>	<http://www.w3.org/2000/01/rdf-schema#label>	"elektrische Kapazität"@de	
 <https://w3id.org/pmd/co/PMD_0080127>	<http://www.w3.org/2000/01/rdf-schema#label>	"electrical capacitance"@en	
 <https://w3id.org/pmd/co/PMD_0050145>	<http://www.w3.org/2000/01/rdf-schema#label>	"45S5 bioglass"@en	
+<http://purl.obolibrary.org/obo/BFO_0000027>	<http://www.w3.org/2000/01/rdf-schema#label>	"object aggregate"@en	
 <https://w3id.org/pmd/co/PMD_0000057>	<http://www.w3.org/2000/01/rdf-schema#label>	"melting function"@en	
 <https://w3id.org/pmd/co/PMD_0000057>	<http://www.w3.org/2000/01/rdf-schema#label>	"Schmelzfunktion"@de	
-<http://purl.obolibrary.org/obo/BFO_0000027>	<http://www.w3.org/2000/01/rdf-schema#label>	"object aggregate"@en	
 <https://w3id.org/pmd/co/PMD_0000942>	<http://www.w3.org/2000/01/rdf-schema#label>	"spezifische Oberfläche"@de	
 <https://w3id.org/pmd/co/PMD_0000942>	<http://www.w3.org/2000/01/rdf-schema#label>	"specific surface area"@en	
 <https://w3id.org/pmd/co/PMD_0050000>	<http://www.w3.org/2000/01/rdf-schema#label>	"Bindung"@de	
@@ -1481,9 +1481,9 @@
 <https://w3id.org/pmd/co/PMD_0020194>	<http://www.w3.org/2000/01/rdf-schema#label>	"diffusion"@en	
 <https://w3id.org/pmd/co/PMD_0000607>	<http://www.w3.org/2000/01/rdf-schema#label>	"Differenzthermoanalyse-Verfahren"@de	
 <https://w3id.org/pmd/co/PMD_0000607>	<http://www.w3.org/2000/01/rdf-schema#label>	"differential thermal analysis process"@en	
+<https://w3id.org/pmd/co/PMD_0090053>	<http://www.w3.org/2000/01/rdf-schema#label>	"polychloropren"@en	
 <https://w3id.org/pmd/co/PMD_0025003>	<http://www.w3.org/2000/01/rdf-schema#label>	"metallische Kornstruktur"@de	
 <https://w3id.org/pmd/co/PMD_0025003>	<http://www.w3.org/2000/01/rdf-schema#label>	"OBSOLETE metallic grain structure"@en	
-<https://w3id.org/pmd/co/PMD_0090053>	<http://www.w3.org/2000/01/rdf-schema#label>	"polychloropren"@en	
 <https://w3id.org/pmd/co/PMD_0080030>	<http://www.w3.org/2000/01/rdf-schema#label>	"engineering strain"@en	
 <https://w3id.org/pmd/co/PMD_0080030>	<http://www.w3.org/2000/01/rdf-schema#label>	"technische Dehnung"@de	
 <http://purl.obolibrary.org/obo/COB_0000082>	<http://www.w3.org/2000/01/rdf-schema#label>	"planned process"@en	
@@ -1520,13 +1520,13 @@
 <https://w3id.org/pmd/co/PMD_0000579>	<http://www.w3.org/2000/01/rdf-schema#label>	"Compoundiermaschine"@de	
 <https://w3id.org/pmd/co/PMD_0000905>	<http://www.w3.org/2000/01/rdf-schema#label>	"primary shaping from the ionized state"@en	
 <https://w3id.org/pmd/co/PMD_0000905>	<http://www.w3.org/2000/01/rdf-schema#label>	"Urformen Aus DemIonisierten Zustand"@de	
+<http://purl.obolibrary.org/obo/OBI_0000379>	<http://www.w3.org/2000/01/rdf-schema#label>	"mechanical function"@en	
 <https://w3id.org/pmd/co/PMD_0080105>	<http://www.w3.org/2000/01/rdf-schema#label>	"DEPRECATED volume mix ratio"@en	
 <https://w3id.org/pmd/co/PMD_0080105>	<http://www.w3.org/2000/01/rdf-schema#label>	"DEPRECATED Mischengehaltverhältnis"@de	
-<http://purl.obolibrary.org/obo/OBI_0000379>	<http://www.w3.org/2000/01/rdf-schema#label>	"mechanical function"@en	
 <http://purl.obolibrary.org/obo/CHEBI_33357>	<http://www.w3.org/2000/01/rdf-schema#label>	"hassium atom"	
 <http://purl.obolibrary.org/obo/CHEBI_33359>	<http://www.w3.org/2000/01/rdf-schema#label>	"rhodium atom"	
-<http://purl.obolibrary.org/obo/CHEBI_33250>	<http://www.w3.org/2000/01/rdf-schema#label>	"atom"	
 <https://w3id.org/pmd/co/PMD_0020234>	<http://www.w3.org/2000/01/rdf-schema#label>	"screw dislocation"@en	
+<http://purl.obolibrary.org/obo/CHEBI_33250>	<http://www.w3.org/2000/01/rdf-schema#label>	"atom"	
 <https://w3id.org/pmd/co/PMD_0020092>	<http://www.w3.org/2000/01/rdf-schema#label>	"portion of palladium"@en	
 <http://purl.obolibrary.org/obo/CHEBI_22927>	<http://www.w3.org/2000/01/rdf-schema#label>	"bromine atom"	
 <http://purl.obolibrary.org/obo/CHEBI_33393>	<http://www.w3.org/2000/01/rdf-schema#label>	"einsteinium atom"	
@@ -1576,8 +1576,8 @@
 <https://w3id.org/pmd/co/PMD_0000981>	<http://www.w3.org/2000/01/rdf-schema#label>	"thermische Eigenschaft"@de	
 <https://w3id.org/pmd/co/PMD_0080057>	<http://www.w3.org/2000/01/rdf-schema#label>	"Geruch"@de	
 <https://w3id.org/pmd/co/PMD_0080057>	<http://www.w3.org/2000/01/rdf-schema#label>	"odor"@en	
-<https://w3id.org/pmd/co/PMD_0023046>	<http://www.w3.org/2000/01/rdf-schema#label>	"relaxation"@en	
 <https://w3id.org/pmd/co/PMD_0050085>	<http://www.w3.org/2000/01/rdf-schema#label>	"magnetic ceramic"@en	
+<https://w3id.org/pmd/co/PMD_0023046>	<http://www.w3.org/2000/01/rdf-schema#label>	"relaxation"@en	
 <https://w3id.org/pmd/co/PMD_0020098>	<http://www.w3.org/2000/01/rdf-schema#label>	"Naturkonstante"@de	
 <https://w3id.org/pmd/co/PMD_0020098>	<http://www.w3.org/2000/01/rdf-schema#label>	"nature constant"@en	
 <https://w3id.org/pmd/co/PMD_0080050>	<http://www.w3.org/2000/01/rdf-schema#label>	"entropy"@en	
@@ -1599,10 +1599,10 @@
 <https://w3id.org/pmd/co/PMD_0000817>	<http://www.w3.org/2000/01/rdf-schema#label>	"Laserschneider"@de	
 <https://w3id.org/pmd/co/PMD_0020172>	<http://www.w3.org/2000/01/rdf-schema#label>	"sheet"@en	
 <https://w3id.org/pmd/co/PMD_0000661>	<http://www.w3.org/2000/01/rdf-schema#label>	"glass"@en	
-<https://w3id.org/pmd/co/PMD_0080093>	<http://www.w3.org/2000/01/rdf-schema#label>	"birefringence"@en	
-<https://w3id.org/pmd/co/PMD_0080093>	<http://www.w3.org/2000/01/rdf-schema#label>	"Doppelbrechung"@de	
 <https://w3id.org/pmd/co/PMD_0080139>	<http://www.w3.org/2000/01/rdf-schema#label>	"Schlagenergie"@de	
 <https://w3id.org/pmd/co/PMD_0080139>	<http://www.w3.org/2000/01/rdf-schema#label>	"impact energy"@en	
+<https://w3id.org/pmd/co/PMD_0080093>	<http://www.w3.org/2000/01/rdf-schema#label>	"birefringence"@en	
+<https://w3id.org/pmd/co/PMD_0080093>	<http://www.w3.org/2000/01/rdf-schema#label>	"Doppelbrechung"@de	
 <https://w3id.org/pmd/co/PMD_0000810>	<http://www.w3.org/2000/01/rdf-schema#label>	"joining by welding"@en	
 <https://w3id.org/pmd/co/PMD_0000810>	<http://www.w3.org/2000/01/rdf-schema#label>	"Fügen Durch Schweißen"@de	
 <https://w3id.org/pmd/co/PMD_0000552>	<http://www.w3.org/2000/01/rdf-schema#label>	"chemical composition analyzing process"@en	
@@ -1626,8 +1626,8 @@
 <http://purl.obolibrary.org/obo/IAO_0020000>	<http://www.w3.org/2000/01/rdf-schema#label>	"identifier"@en	
 <https://w3id.org/pmd/co/PMD_0060015>	<http://www.w3.org/2000/01/rdf-schema#label>	"extensometer gauge length"@en	
 <https://w3id.org/pmd/co/PMD_0020029>	<http://www.w3.org/2000/01/rdf-schema#label>	"portion of chromium"@en	
-<https://w3id.org/pmd/co/PMD_0090011>	<http://www.w3.org/2000/01/rdf-schema#label>	"natural fiber composite"@en	
 <https://w3id.org/pmd/co/PMD_0090013>	<http://www.w3.org/2000/01/rdf-schema#label>	"biological composite"@en	
+<https://w3id.org/pmd/co/PMD_0090011>	<http://www.w3.org/2000/01/rdf-schema#label>	"natural fiber composite"@en	
 <http://purl.obolibrary.org/obo/CHEBI_33377>	<http://www.w3.org/2000/01/rdf-schema#label>	"dysprosium atom"	
 <https://w3id.org/pmd/co/PMD_0080123>	<http://www.w3.org/2000/01/rdf-schema#label>	"deformation speed"@en	
 <https://w3id.org/pmd/co/PMD_0080123>	<http://www.w3.org/2000/01/rdf-schema#label>	"Deformationsgeschwindigkeit"@de	
@@ -1727,12 +1727,12 @@
 <https://w3id.org/pmd/co/PMD_0000903>	<http://www.w3.org/2000/01/rdf-schema#label>	"Urformen Aus Dem Gasförmigen Oder Dampfförmigen Zustand"@de	
 <https://w3id.org/pmd/co/PMD_0000621>	<http://www.w3.org/2000/01/rdf-schema#label>	"DEPRECATED elektrische Eigenschaft"@de	
 <https://w3id.org/pmd/co/PMD_0000621>	<http://www.w3.org/2000/01/rdf-schema#label>	"DEPRECATED electrical property"@en	
+<http://purl.obolibrary.org/obo/CHEBI_33355>	<http://www.w3.org/2000/01/rdf-schema#label>	"bohrium atom"	
 <https://w3id.org/pmd/co/PMD_0080103>	<http://www.w3.org/2000/01/rdf-schema#label>	"DEPRECATED volume concentration"@en	
 <https://w3id.org/pmd/co/PMD_0080103>	<http://www.w3.org/2000/01/rdf-schema#label>	"DEPRECATED Volumenkonzentration"@de	
-<http://purl.obolibrary.org/obo/CHEBI_33355>	<http://www.w3.org/2000/01/rdf-schema#label>	"bohrium atom"	
-<https://w3id.org/pmd/co/PMD_0020374>	<http://www.w3.org/2000/01/rdf-schema#label>	"thermal potential"@en	
 <https://w3id.org/pmd/co/PMD_0000586>	<http://www.w3.org/2000/01/rdf-schema#label>	"absorption of corpuscular radiation"@en	
 <https://w3id.org/pmd/co/PMD_0000586>	<http://www.w3.org/2000/01/rdf-schema#label>	"Absorption von Korpuskularstrahlung"@de	
+<https://w3id.org/pmd/co/PMD_0020374>	<http://www.w3.org/2000/01/rdf-schema#label>	"thermal potential"@en	
 <http://purl.obolibrary.org/obo/CHEBI_27214>	<http://www.w3.org/2000/01/rdf-schema#label>	"uranium atom"	
 <https://w3id.org/pmd/co/PMD_0025036>	<http://www.w3.org/2000/01/rdf-schema#label>	"area fraction"@en	
 <http://purl.obolibrary.org/obo/CHEBI_22984>	<http://www.w3.org/2000/01/rdf-schema#label>	"calcium atom"	
@@ -1907,9 +1907,9 @@
 <https://w3id.org/pmd/co/PMD_0060020>	<http://www.w3.org/2000/01/rdf-schema#label>	"assay duration"@en	
 <http://purl.obolibrary.org/obo/CHEBI_33839>	<http://www.w3.org/2000/01/rdf-schema#label>	"macromolecule"	
 <https://w3id.org/pmd/co/PMD_0010101>	<http://www.w3.org/2000/01/rdf-schema#label>	"compound semiconductor"@en	
-<https://w3id.org/pmd/co/PMD_0020045>	<http://www.w3.org/2000/01/rdf-schema#label>	"portion of antimony"@en	
 <https://w3id.org/pmd/co/PMD_0080197>	<http://www.w3.org/2000/01/rdf-schema#label>	"volumetric thermal expansion coefficient"@en	
 <https://w3id.org/pmd/co/PMD_0080197>	<http://www.w3.org/2000/01/rdf-schema#label>	"thermischer Volumenausdehnungskoeffizient"@de	
+<https://w3id.org/pmd/co/PMD_0020045>	<http://www.w3.org/2000/01/rdf-schema#label>	"portion of antimony"@en	
 <https://w3id.org/pmd/co/PMD_0020189>	<http://www.w3.org/2000/01/rdf-schema#label>	"titanium alloy"@en	
 <https://w3id.org/pmd/co/PMD_0000890>	<http://www.w3.org/2000/01/rdf-schema#label>	"connected material entity aggregate"@en	
 <https://w3id.org/pmd/co/PMD_0050041>	<http://www.w3.org/2000/01/rdf-schema#label>	"silicate ceramic"@en	
@@ -1918,12 +1918,12 @@
 <https://w3id.org/pmd/co/PMD_0020054>	<http://www.w3.org/2000/01/rdf-schema#label>	"portion of copper"@en	
 <http://purl.obolibrary.org/obo/OBI_0000835>	<http://www.w3.org/2000/01/rdf-schema#label>	"manufacturer"	
 <https://w3id.org/pmd/co/PMD_0010022>	<http://www.w3.org/2000/01/rdf-schema#label>	"containing magnetic species"@en	
-<https://w3id.org/pmd/co/PMD_0080025>	<http://www.w3.org/2000/01/rdf-schema#label>	"magnetic flux"@en	
-<https://w3id.org/pmd/co/PMD_0080025>	<http://www.w3.org/2000/01/rdf-schema#label>	"magnetischer Fluss"@de	
-<https://w3id.org/pmd/co/PMD_0000617>	<http://www.w3.org/2000/01/rdf-schema#label>	"dynamic mechanical analyzer"@en	
-<https://w3id.org/pmd/co/PMD_0000617>	<http://www.w3.org/2000/01/rdf-schema#label>	"Dynamischer mechanischer Analysator"@de	
 <https://w3id.org/pmd/co/PMD_0000504>	<http://www.w3.org/2000/01/rdf-schema#label>	"ab initio molecular dynamics simulation"@en	
 <https://w3id.org/pmd/co/PMD_0000504>	<http://www.w3.org/2000/01/rdf-schema#label>	"Ab Initio MD Simulation"@de	
+<https://w3id.org/pmd/co/PMD_0000617>	<http://www.w3.org/2000/01/rdf-schema#label>	"dynamic mechanical analyzer"@en	
+<https://w3id.org/pmd/co/PMD_0000617>	<http://www.w3.org/2000/01/rdf-schema#label>	"Dynamischer mechanischer Analysator"@de	
+<https://w3id.org/pmd/co/PMD_0080025>	<http://www.w3.org/2000/01/rdf-schema#label>	"magnetic flux"@en	
+<https://w3id.org/pmd/co/PMD_0080025>	<http://www.w3.org/2000/01/rdf-schema#label>	"magnetischer Fluss"@de	
 <https://w3id.org/pmd/co/PMD_0000626>	<http://www.w3.org/2000/01/rdf-schema#label>	"electron spectroscopy"@en	
 <https://w3id.org/pmd/co/PMD_0000626>	<http://www.w3.org/2000/01/rdf-schema#label>	"Elektronenspektroskopie"@de	
 <https://w3id.org/pmd/co/PMD_0020088>	<http://www.w3.org/2000/01/rdf-schema#label>	"portion of tin"@en	
@@ -1942,9 +1942,9 @@
 <https://w3id.org/pmd/co/PMD_0020025>	<http://www.w3.org/2000/01/rdf-schema#label>	"Hindernisrolle"@de	
 <https://w3id.org/pmd/co/PMD_0000878>	<http://www.w3.org/2000/01/rdf-schema#label>	"optical property analyzing process"@en	
 <https://w3id.org/pmd/co/PMD_0000878>	<http://www.w3.org/2000/01/rdf-schema#label>	"Optische Eigenschaften Analyseverfahren"@de	
+<http://purl.obolibrary.org/obo/CHEBI_49648>	<http://www.w3.org/2000/01/rdf-schema#label>	"holmium atom"	
 <https://w3id.org/pmd/co/PMD_0080177>	<http://www.w3.org/2000/01/rdf-schema#label>	"kinematische Viskosität"@de	
 <https://w3id.org/pmd/co/PMD_0080177>	<http://www.w3.org/2000/01/rdf-schema#label>	"kinematic viscosity"@en	
-<http://purl.obolibrary.org/obo/CHEBI_49648>	<http://www.w3.org/2000/01/rdf-schema#label>	"holmium atom"	
 <http://purl.obolibrary.org/obo/IAO_0000129>	<http://www.w3.org/2000/01/rdf-schema#label>	"version number"@en	
 <https://w3id.org/pmd/co/PMD_0001018>	<http://www.w3.org/2000/01/rdf-schema#label>	"Röntgen-Mikroanalyse"@de	
 <https://w3id.org/pmd/co/PMD_0001018>	<http://www.w3.org/2000/01/rdf-schema#label>	"x-ray microanalysis"@en	
@@ -1989,61 +1989,61 @@
 <https://w3id.org/pmd/co/PMD_0000121>	<http://www.w3.org/2000/01/rdf-schema#label>	"polymer matrix composite"@en	
 <http://purl.obolibrary.org/obo/CHEBI_53284>	<http://www.w3.org/2000/01/rdf-schema#label>	"polyurethane macromolecule"	
 <https://w3id.org/pmd/co/PMD_0050075>	<http://www.w3.org/2000/01/rdf-schema#label>	"oxide-oxide composite"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000007>	<http://www.w3.org/2000/01/rdf-schema#label>	"fictive temperature"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000014>	<http://www.w3.org/2000/01/rdf-schema#label>	"Knoop hardness"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000019>	<http://www.w3.org/2000/01/rdf-schema#label>	"absorbance"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000050>	<http://www.w3.org/2000/01/rdf-schema#label>	"resonant frequency and damping analysis"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000041>	<http://www.w3.org/2000/01/rdf-schema#label>	"Photocatalytic activity analyzing process"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000046>	<http://www.w3.org/2000/01/rdf-schema#label>	"Surface roughness testing process"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000053>	<http://www.w3.org/2000/01/rdf-schema#label>	"beam bending viscometry"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000036>	<http://www.w3.org/2000/01/rdf-schema#label>	"Color analyzing process"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000005>	<http://www.w3.org/2000/01/rdf-schema#label>	"dilatometric softening temperature"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000012>	<http://www.w3.org/2000/01/rdf-schema#label>	"crystal growth rate"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000025>	<http://www.w3.org/2000/01/rdf-schema#label>	"specific volume"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000017>	<http://www.w3.org/2000/01/rdf-schema#label>	"molar volume"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000009>	<http://www.w3.org/2000/01/rdf-schema#label>	"Internal friction"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000039>	<http://www.w3.org/2000/01/rdf-schema#label>	"Gloss measurement analyzing process"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000040>	<http://www.w3.org/2000/01/rdf-schema#label>	"Light transmission analyzing process"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000004>	<http://www.w3.org/2000/01/rdf-schema#label>	"critical cooling rate"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000011>	<http://www.w3.org/2000/01/rdf-schema#label>	"loss angle"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000034>	<http://www.w3.org/2000/01/rdf-schema#label>	"Abrasion resistance testing process"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000047>	<http://www.w3.org/2000/01/rdf-schema#label>	"Thermal diffusivity analyzing process"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000054>	<http://www.w3.org/2000/01/rdf-schema#label>	"parallel plate viscometry"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000023>	<http://www.w3.org/2000/01/rdf-schema#label>	"electrical resistivity"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000028>	<http://www.w3.org/2000/01/rdf-schema#label>	"quality control"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000002>	<http://www.w3.org/2000/01/rdf-schema#label>	"sound absorption"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000018>	<http://www.w3.org/2000/01/rdf-schema#label>	"crystal nucleation rate"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000033>	<http://www.w3.org/2000/01/rdf-schema#label>	"tempering"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000022>	<http://www.w3.org/2000/01/rdf-schema#label>	"relaxation time"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000045>	<http://www.w3.org/2000/01/rdf-schema#label>	"Specific surface area analyzing process"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000052>	<http://www.w3.org/2000/01/rdf-schema#label>	"dilatometry"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000031>	<http://www.w3.org/2000/01/rdf-schema#label>	"crystal nucleation"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000016>	<http://www.w3.org/2000/01/rdf-schema#label>	"molar mass"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000029>	<http://www.w3.org/2000/01/rdf-schema#label>	"recycling"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000003>	<http://www.w3.org/2000/01/rdf-schema#label>	"compressibility"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000015>	<http://www.w3.org/2000/01/rdf-schema#label>	"molar extinction coefficient"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000008>	<http://www.w3.org/2000/01/rdf-schema#label>	"glass homogeneity"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000038>	<http://www.w3.org/2000/01/rdf-schema#label>	"Gas permeability analyzing process"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000051>	<http://www.w3.org/2000/01/rdf-schema#label>	"calorimetry"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000044>	<http://www.w3.org/2000/01/rdf-schema#label>	"Refractive index analyzing process"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000027>	<http://www.w3.org/2000/01/rdf-schema#label>	"surface electrical conductivity"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000020>	<http://www.w3.org/2000/01/rdf-schema#label>	"mean dispersion"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000010>	<http://www.w3.org/2000/01/rdf-schema#label>	"liquidus temperature"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000042>	<http://www.w3.org/2000/01/rdf-schema#label>	"Polariscopic analyzing process"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000037>	<http://www.w3.org/2000/01/rdf-schema#label>	"Density analyzing process"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000001>	<http://www.w3.org/2000/01/rdf-schema#label>	"Abbe number"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000006>	<http://www.w3.org/2000/01/rdf-schema#label>	"elastic constant"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000013>	<http://www.w3.org/2000/01/rdf-schema#label>	"microhardness"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000026>	<http://www.w3.org/2000/01/rdf-schema#label>	"stress-optic coefficient"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000049>	<http://www.w3.org/2000/01/rdf-schema#label>	"Water absorption analyzing process"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000032>	<http://www.w3.org/2000/01/rdf-schema#label>	"cutting"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000021>	<http://www.w3.org/2000/01/rdf-schema#label>	"quality factor"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000056>	<http://www.w3.org/2000/01/rdf-schema#label>	"glass ion diffusion"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000030>	<http://www.w3.org/2000/01/rdf-schema#label>	"crystal growth"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000043>	<http://www.w3.org/2000/01/rdf-schema#label>	"Porosity analyzing process"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000035>	<http://www.w3.org/2000/01/rdf-schema#label>	"Chemical durability analyzing process"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000055>	<http://www.w3.org/2000/01/rdf-schema#label>	"rotational viscometry"@en	
-<https://w3id.org/pmd/glass-ontology/glasso_0000048>	<http://www.w3.org/2000/01/rdf-schema#label>	"Thermal shock resistance analyzing process"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000042>	<http://www.w3.org/2000/01/rdf-schema#label>	"Porosity analyzing process"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000055>	<http://www.w3.org/2000/01/rdf-schema#label>	"glass ion diffusion"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000031>	<http://www.w3.org/2000/01/rdf-schema#label>	"cutting"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000001>	<http://www.w3.org/2000/01/rdf-schema#label>	"Abbe number"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000014>	<http://www.w3.org/2000/01/rdf-schema#label>	"Knoop hardness"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000006>	<http://www.w3.org/2000/01/rdf-schema#label>	"elastic constant"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000019>	<http://www.w3.org/2000/01/rdf-schema#label>	"absorbance"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000026>	<http://www.w3.org/2000/01/rdf-schema#label>	"surface electrical conductivity"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000050>	<http://www.w3.org/2000/01/rdf-schema#label>	"calorimetry"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000049>	<http://www.w3.org/2000/01/rdf-schema#label>	"resonant frequency and damping analysis"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000038>	<http://www.w3.org/2000/01/rdf-schema#label>	"Gloss measurement analyzing process"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000021>	<http://www.w3.org/2000/01/rdf-schema#label>	"quality factor"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000053>	<http://www.w3.org/2000/01/rdf-schema#label>	"parallel plate viscometry"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000043>	<http://www.w3.org/2000/01/rdf-schema#label>	"Refractive index analyzing process"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000048>	<http://www.w3.org/2000/01/rdf-schema#label>	"Water absorption analyzing process"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000012>	<http://www.w3.org/2000/01/rdf-schema#label>	"crystal growth rate"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000017>	<http://www.w3.org/2000/01/rdf-schema#label>	"molar volume"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000024>	<http://www.w3.org/2000/01/rdf-schema#label>	"specific volume"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000037>	<http://www.w3.org/2000/01/rdf-schema#label>	"Gas permeability analyzing process"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000007>	<http://www.w3.org/2000/01/rdf-schema#label>	"fictive temperature"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000032>	<http://www.w3.org/2000/01/rdf-schema#label>	"tempering"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000011>	<http://www.w3.org/2000/01/rdf-schema#label>	"loss angle"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000041>	<http://www.w3.org/2000/01/rdf-schema#label>	"Polariscopic analyzing process"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000054>	<http://www.w3.org/2000/01/rdf-schema#label>	"rotational viscometry"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000046>	<http://www.w3.org/2000/01/rdf-schema#label>	"Thermal diffusivity analyzing process"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000030>	<http://www.w3.org/2000/01/rdf-schema#label>	"crystal nucleation"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000035>	<http://www.w3.org/2000/01/rdf-schema#label>	"Color analyzing process"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000005>	<http://www.w3.org/2000/01/rdf-schema#label>	"dilatometric softening temperature"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000018>	<http://www.w3.org/2000/01/rdf-schema#label>	"crystal nucleation rate"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000025>	<http://www.w3.org/2000/01/rdf-schema#label>	"stress-optic coefficient"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000009>	<http://www.w3.org/2000/01/rdf-schema#label>	"Internal friction"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000040>	<http://www.w3.org/2000/01/rdf-schema#label>	"Photocatalytic activity analyzing process"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000052>	<http://www.w3.org/2000/01/rdf-schema#label>	"beam bending viscometry"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000004>	<http://www.w3.org/2000/01/rdf-schema#label>	"critical cooling rate"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000047>	<http://www.w3.org/2000/01/rdf-schema#label>	"Thermal shock resistance analyzing process"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000016>	<http://www.w3.org/2000/01/rdf-schema#label>	"molar mass"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000023>	<http://www.w3.org/2000/01/rdf-schema#label>	"electrical resistivity"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000036>	<http://www.w3.org/2000/01/rdf-schema#label>	"Density analyzing process"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000028>	<http://www.w3.org/2000/01/rdf-schema#label>	"recycling"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000002>	<http://www.w3.org/2000/01/rdf-schema#label>	"sound absorption"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000015>	<http://www.w3.org/2000/01/rdf-schema#label>	"molar extinction coefficient"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000051>	<http://www.w3.org/2000/01/rdf-schema#label>	"dilatometry"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000039>	<http://www.w3.org/2000/01/rdf-schema#label>	"Light transmission analyzing process"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000010>	<http://www.w3.org/2000/01/rdf-schema#label>	"liquidus temperature"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000022>	<http://www.w3.org/2000/01/rdf-schema#label>	"relaxation time"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000045>	<http://www.w3.org/2000/01/rdf-schema#label>	"Surface roughness testing process"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000034>	<http://www.w3.org/2000/01/rdf-schema#label>	"Chemical durability analyzing process"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000013>	<http://www.w3.org/2000/01/rdf-schema#label>	"microhardness"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000029>	<http://www.w3.org/2000/01/rdf-schema#label>	"crystal growth"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000003>	<http://www.w3.org/2000/01/rdf-schema#label>	"compressibility"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000008>	<http://www.w3.org/2000/01/rdf-schema#label>	"glass homogeneity"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000044>	<http://www.w3.org/2000/01/rdf-schema#label>	"Specific surface area analyzing process"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000027>	<http://www.w3.org/2000/01/rdf-schema#label>	"quality control"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000020>	<http://www.w3.org/2000/01/rdf-schema#label>	"mean dispersion"@en	
+<https://w3id.org/pmd/glass-ontology/GLASSO_0000033>	<http://www.w3.org/2000/01/rdf-schema#label>	"Abrasion resistance testing process"@en	
 <http://purl.obolibrary.org/obo/UO_0000076>	<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym>	"chi"	
 <http://purl.obolibrary.org/obo/UO_0000076>	<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym>	"(x)"	
 <http://purl.obolibrary.org/obo/UO_0000169>	<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym>	"ppm"	
